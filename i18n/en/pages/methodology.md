@@ -4,7 +4,7 @@ This page explains which places the guide covers, where its numbers come from, h
 
 ## Which places are covered
 
-The guide is organized by prosecutor jurisdiction, the area that elects one District Attorney or equivalent officer. In most states this is a county. In Virginia, one Commonwealth's Attorney can serve a county together with independent cities. In some states, such as Massachusetts, Georgia and Florida, one prosecutor serves a district of several counties. Cities are shown only as background, because prosecutors are not elected by city.
+The guide is organized by prosecutor jurisdiction, the area that elects one District Attorney or equivalent officer. In most states this is a county. In Virginia, one Commonwealth's Attorney can serve a county together with independent cities. In some states, such as Massachusetts, Georgia and Florida, one prosecutor serves a district of several counties. Most cities are shown only as background, because prosecutors are usually not elected by city. The exception is described under "City prosecutors" below.
 
 A jurisdiction is included if it meets either rule:
 
@@ -16,6 +16,12 @@ The population figures come from the American Community Survey (ACS) 5-year esti
 New Jersey, Connecticut, Delaware, Alaska and Rhode Island do not elect local prosecutors, so they are not covered. The [areas not covered](../not-covered/) page explains why.
 
 Detailed election research starts with the largest jurisdictions and those with the highest Asian American share, and with places where an election is near. Other jurisdictions show Census figures, the office title and state election links, with election details marked as data pending until they have been checked.
+
+### City prosecutors
+
+In a few cities, voters elect a City Attorney or City Prosecutor who prosecutes misdemeanors committed in that city. Felonies there are still prosecuted by the county's District Attorney. The guide has a separate page for such a city when two things are confirmed from official sources: the office is filled by election, and it prosecutes misdemeanors. The city must also be on the list of places described above, with at least 25,000 residents, at least 10% of whom are Asian alone. Elected city attorneys who handle only civil matters are not included.
+
+A city page shows the city election and a summary of the county election, because voters in that city vote in both. Its population and eligible-voter figures are for the city. Its calendar feed carries the dates of both elections.
 
 ### Full guide and basic information
 
@@ -105,6 +111,7 @@ The index places candidates on a scale from 1 (more lenient approach) to 5 (stri
 - The same kinds of sources are searched for every candidate in a race.
 - Draft assessments are prepared with the help of an automated process and are never shown as numbers. They appear as "assessment pending review" until a maintainer has checked every piece of evidence.
 - Candidates and readers can report errors and send sources through the link on each candidate card.
+- City prosecutors handle misdemeanors only. For those offices the index leaves out two topics that arise only in felony cases: the death penalty and the transfer of minors to adult court.
 
 {{rubric}}
 

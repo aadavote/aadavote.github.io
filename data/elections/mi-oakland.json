@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mi-oakland",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mi-const-vii-4"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Karen McDonald",
+      "src": [
+        "oak-g24"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mi-oakland-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "oak-g24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Karen McDonald",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 420317,
+                "src": [
+                  "oak-g24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Scott Farida",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 307862,
+                "src": [
+                  "oak-g24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 729209,
+            "src": [
+              "oak-g24"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 777890,
+            "src": [
+              "oak-g24"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1065964,
+            "src": [
+              "oak-g24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mi-const-vii-4",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-4",
+      "title": "Michigan Constitution, Article VII, Section 4",
+      "publisher": "Michigan Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "oak-g24",
+      "url": "https://results.enr.clarityelections.com/MI/Oakland/122321/web.345435/#/summary?category=C_4",
+      "title": "November 5, 2024 General Election, Official Results (County contests)",
+      "publisher": "Oakland County, Michigan",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

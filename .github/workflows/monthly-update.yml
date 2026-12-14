@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Steps to run (comma-separated: dates,candidates,evidence,scores,translate). Empty = all."
+        description: "Steps to run (comma-separated: promote,dates,candidates,evidence,scores,translate). Empty = all."
         required: false
         default: ""
       ids:

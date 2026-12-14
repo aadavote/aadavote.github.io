@@ -97,3 +97,29 @@ Drawn at random (seed 20261213) from the 18 values added in this package, then f
 2. `structure.v` has no enum in the plan. The validator accepts `single_county`, `county_plus_cities`, `multi_county_district` and `consolidated_city_county`.
 3. Extra fields written beyond the plan's schema: `excluded.json` has a top-level `acs_vintage` and a `rule` per qualifying county. Nothing in the plan forbids them.
 4. Minnesota county attorney races are nonpartisan with a primary that nominates the top two; this is stored as `election_system = top_two_primary`, `primary_access = nonpartisan`. If WP4 renders `top_two_primary` as a Washington-style party-preference primary, MN may need `other`.
+
+## City prosecutor records (r3-census, 2026-12-14)
+
+The input is the `city_offices` array in `scripts/census/crosswalk.json`. It was copied from the final JSON block of `docs/data-notes/round3-city-screen.md`, together with that block's 11 source objects and their retrieval dates. Each place GEOID was checked against the 2024 Geos file. This package did no new research and made no fetches.
+
+Each entry becomes a record with `unit_type = city`, placed after every county-level record (plan-round3 2.3):
+
+- The census block covers the whole place (summary level 160) and uses the same five tables as a county. Asian CVAP and its MOE are computed exactly as for a county.
+- `counties` lists every county that holds part of the place (summary level 155). `tz` is taken from the `parent_id` record.
+- `case_scope` is `misdemeanor_only`. `structure` is `city`, verified, with the sources from the screen. `inclusion` is `city_prosecutor` with one qualifying place.
+- `priority.tier` is null, `phase1` is false and `research_pkg` is null. Ranks continue after the last county rank (102), ordered by Asian CVAP, descending, then by place GEOID.
+- `major_city` is null and `places` is empty.
+
+The build stops with an error if any of the following holds: the GEOID is not in the ACS data or lies in another state; `parent_id` is not a county-level record on the list; the city's part in the parent jurisdiction has fewer than 25,000 residents or an Asian alone share below 10%; another listed jurisdiction holds more of the city's residents than the parent; or the id is already used by a county record, an appointed office or another city. The 102 county-level records and `data/excluded.json` are unchanged. With an empty `city_offices` the output is byte-identical to the earlier files.
+
+`--list-places` prints every qualifying place part, not only the 12 per jurisdiction kept in `places`, as tab-separated rows (jurisdiction id, GEOID, name, population in the jurisdiction, Asian alone share). For the 2024 vintage it lists 399 place parts in 100 jurisdictions, matching Appendix A of `docs/plan-round3.md`. It writes nothing.
+
+| Rank | id | `parent_id` | Total population | Asian alone share | Asian CVAP ± MOE |
+|---|---|---|---|---|---|
+| 103 | `ca-los-angeles-city` | `ca-los-angeles` | 3,857,263 | 0.1214 | 313,467 ± 4,199 |
+| 104 | `ca-san-diego-city` | `ca-san-diego` | 1,389,526 | 0.1761 | 157,923 ± 2,997 |
+| 105 | `wa-seattle-city` | `wa-king` | 754,195 | 0.1765 | 77,219 ± 2,208 |
+| 106 | `ca-long-beach-city` | `ca-los-angeles` | 455,548 | 0.1311 | 42,346 ± 1,601 |
+| 107 | `ca-redondo-beach-city` | `ca-los-angeles` | 69,291 | 0.1774 | 7,733 ± 695 |
+
+All five cities lie within a single county. Their pages show as pending until `r3-city-data` writes their `elections`, `voting` and `candidates` files.

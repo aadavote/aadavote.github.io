@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "oh-franklin",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "oh-orc-309-01"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Shayla D. Favor",
+      "src": [
+        "fr-can24"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2025-01-06",
+      "src": [
+        "oh-orc-309-01",
+        "fr-can24"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "fr-can24"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "oh-franklin-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "fr-can24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Shayla D. Favor",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 348698,
+                "src": [
+                  "fr-can24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "John P. M. Rutan",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 206273,
+                "src": [
+                  "fr-can24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 608855,
+            "src": [
+              "fr-can24"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 903470,
+            "src": [
+              "fr-can24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "oh-orc-309-01",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-309.01",
+      "title": "Ohio Revised Code 309.01 Election of prosecuting attorney",
+      "publisher": "Ohio Laws",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "fr-can24",
+      "url": "https://vote.franklincountyohio.gov/getmedia/fc484d4d-46a0-43a9-9d28-4b695a13e033/Franklin-s-Official-Canvass-Franklin-Only_amended",
+      "title": "Official Results (AMENDED), Franklin County Only: 2024 General Election, November 5, 2024",
+      "publisher": "Franklin County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

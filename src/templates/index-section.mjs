@@ -2,7 +2,7 @@
 // Numbers and the bar appear only for reviewed scores. Drafts show a fixed
 // "pending review" text with no number, bar or position.
 
-import { html, join, bdi, code, dataPending, isUrl, coverageOf, notResearched } from './parts.mjs';
+import { html, join, bdi, code, dataPending, isUrl, coverageOf, notResearched, scopeNotApplicable } from './parts.mjs';
 
 export function surname(c, jid, cycle) {
   const prefix = `${jid}-${cycle}-`;
@@ -50,7 +50,11 @@ function bar(ctx, rubric, value) {
 function dimRows(ctx, rubric, score, group) {
   const { L, fmt } = ctx;
   const dims = rubric.dimensions.filter((d) => d.group === group);
+  // Dimensions that do not apply to this office's case scope (plan-round3 2.7)
+  // are shown as such whatever the score file holds.
+  const na = scopeNotApplicable(ctx.j);
   return dims.map((d) => {
+    if (na.has(d.code)) return html`<tr><th scope="row">${L.pickHtml(d.name)}</th><td>${L.t('index.na_scope')}</td><td>–</td><td>–</td></tr>`;
     const s = (score.dimensions || {})[d.code];
     let val;
     if (!s) val = L.t('index.dim_null');
@@ -105,13 +109,16 @@ ${score.reviewed && score.reviewed.date ? html`<p class="note">${L.t('index.revi
 export function indexSection(ctx, section) {
   const { ca, L } = ctx;
   const basic = coverageOf(ctx.el) === 'basic';
-  if (!ca) return section(ctx, 'index', basic ? notResearched(ctx) : dataPending(ctx));
+  // plan-round3 2.7: an office that prosecutes misdemeanors only leaves two topics out.
+  const scopeNote = scopeNotApplicable(ctx.j).size ? html`<p class="note scope-note">${L.t('index.city_note')}</p>` : '';
+  if (!ca) return section(ctx, 'index', html`${basic ? notResearched(ctx) : dataPending(ctx)}${scopeNote}`);
   const rubric = L.rubric();
   const list = sortCandidates(ca);
-  if (!list.length && basic) return section(ctx, 'index', notResearched(ctx));
+  if (!list.length && basic) return section(ctx, 'index', html`${notResearched(ctx)}${scopeNote}`);
   return section(ctx, 'index', html`
 <p class="ix-neutral"><strong>${L.t('index.neutral')}</strong></p>
 <p>${L.t('index.intro')} <a href="${ctx.link('methodology/')}#rubric">${L.t('index.method_link')}</a></p>
-${rubric ? '' : html`<p class="note">${L.t('index.rubric_pending')}</p>`}
+${scopeNote ? html`${scopeNote}
+` : ''}${rubric ? '' : html`<p class="note">${L.t('index.rubric_pending')}</p>`}
 ${list.length ? html`<ul class="cards">${list.map((c) => card(ctx, rubric, c))}</ul>` : html`<p>${L.t('cand.none')}</p>`}`);
 }

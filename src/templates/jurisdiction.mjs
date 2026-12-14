@@ -3,9 +3,11 @@
 import {
   html, join, bdi, cite, sv, svOk, svLink, bool, code, codeText, notVerified, secondaryMark,
   officeTitle, officeTitleText, jurName, contestLabel, partyLabel, dataPending, isUrl, coverageOf, notResearched, cycleYear,
+  isCity, factsState, caseScopeOf, nextCycleText,
 } from './parts.mjs';
 import { reportLinks } from './layout.mjs';
 import { computeVotes } from '../../build/lib/votes.mjs';
+import { isIsoDate } from '../../build/lib/format.mjs';
 import { indexSection, sortCandidates } from './index-section.mjs';
 
 export const SECTIONS = ['overview', 'dates', 'how_to_vote', 'calendar', 'votes', 'candidates', 'index', 'sources'];
@@ -45,7 +47,8 @@ export function officialLanguageMatches(siteCode, officialCodes) {
   return (officialCodes || []).some((c) => want.includes(String(c).toLowerCase().split('-')[0]) || want.includes(String(c).toLowerCase()));
 }
 
-// Primary access: elections file first, then the state file.
+// Primary access: elections file first, then the state file. Pass
+// factsState(j, st) so a city never takes the state's value.
 export function primaryAccessOf(el, st) {
   const a = el && el.office && el.office.primary_access;
   if (svOk(a)) return a.v;
@@ -53,10 +56,118 @@ export function primaryAccessOf(el, st) {
   return svOk(b) ? b.v : null;
 }
 
+function findContest(el, id) {
+  for (const h of (el && el.history) || []) for (const c of h.contests || []) if (c.contest_id === id) return c;
+  return null;
+}
+
+// Who holds the office on `today` (plan-round3 3.2). A winner recorded in
+// incumbent_elect is shown as the officeholder once today (UTC) is on or after
+// a verified takes_office date, before the data file itself is updated;
+// until then the page shows one line about the winner.
+//   incumbent: {name, since, how} sourced values to show, or null
+//   elect: {name, takesOffice, electionDate, contest} for the line, or null
+export function officeholderView(el, today) {
+  const inc = (el && el.incumbent) || null;
+  const ie = el && el.incumbent_elect;
+  if (!ie || typeof ie !== 'object') return { incumbent: inc, elect: null, promoted: false };
+  const name = ie.name;
+  const named = !!name && name.status === 'verified' && typeof name.v === 'string' && name.v.trim() !== '';
+  const to = ie.takes_office;
+  const start = to && to.status === 'verified' && isIsoDate(to.v) ? to.v : null;
+  if (!named) return { incumbent: inc, elect: null, promoted: false };
+  if (start && typeof today === 'string' && today >= start) {
+    return {
+      incumbent: { name, since: to, how: { v: 'elected', src: name.src || [], status: 'verified' } },
+      elect: null,
+      promoted: true,
+    };
+  }
+  const contest = findContest(el, ie.contest_id);
+  const electionDate = contest && contest.date && contest.date.status === 'verified' && isIsoDate(contest.date.v) ? contest.date.v : null;
+  if (!electionDate) return { incumbent: inc, elect: null, promoted: false };
+  return { incumbent: inc, elect: { name, takesOffice: start ? to : null, electionDate, contest }, promoted: false };
+}
+
+function officeholderRows(ctx, el, facts) {
+  const { L, fmt } = ctx;
+  const view = officeholderView(el, ctx.today);
+  const inc = view.incumbent;
+  if (inc) {
+    facts.push(row(L.t('jur.incumbent.name'), sv(ctx, inc.name, 'el', el.sources, (v) => bdi(ctx, v))));
+    if (inc.since) facts.push(row(L.t('jur.incumbent.since'), sv(ctx, inc.since, 'el', el.sources, (v) => bdi(ctx, fmt.date(v)))));
+    if (inc.how) facts.push(row(L.t('jur.incumbent.how'), sv(ctx, inc.how, 'el', el.sources, (v) => code(ctx, 'how', v))));
+  }
+  const e = view.elect;
+  if (e) {
+    const params = { name: bdi(ctx, e.name.v), election_date: bdi(ctx, fmt.date(e.electionDate)) };
+    const ids = [...(e.name.src || []), ...((e.takesOffice && e.takesOffice.src) || [])];
+    const line = e.takesOffice
+      ? L.t('jur.incumbent_elect.line', { ...params, date: bdi(ctx, fmt.date(e.takesOffice.v)) })
+      : L.t('jur.incumbent_elect.line_no_date', params);
+    facts.push(html`<tr class="incumbent-elect"><th scope="row">${L.t('jur.incumbent_elect.label')}</th><td>${line}${cite(ctx, 'el', el.sources, [...new Set(ids)])}</td></tr>`);
+  }
+}
+
+// ---- city and county blocks (plan-round3 2.5) ------------------------------------
+
+// Next election of the county office: the first verified contest date from
+// today on, otherwise the election year.
+function countyNext(ctx, pel) {
+  const { L, fmt } = ctx;
+  if (!pel) return L.t('status.not_yet_verified');
+  const dated = (((pel.next_election || {}).contests) || [])
+    .filter((c) => c && c.date && c.date.status === 'verified' && isIsoDate(c.date.v) && c.date.v >= ctx.today)
+    .sort((a, b) => a.date.v.localeCompare(b.date.v));
+  if (dated.length) {
+    const c = dated[0];
+    return html`${bdi(ctx, fmt.date(c.date.v))}${cite(ctx, 'pe', pel.sources, c.date.src)}<br><span class="note">${contestLabel(ctx, c)}</span>`;
+  }
+  return nextCycleText(ctx, pel);
+}
+
+function cityBlocks(ctx) {
+  const { j, st, L } = ctx;
+  const parent = ctx.parent;
+  if (!parent) return '';
+  const pj = parent.j;
+  const countyOffice = officeTitle(ctx, pj, parent.st);
+  const county = bdi(ctx, jurName(pj));
+  const cityName = bdi(ctx, j.name_en || jurName(j));
+  const view = parent.el ? officeholderView(parent.el, ctx.today) : { incumbent: null };
+  const pinc = view.incumbent;
+  const rows = [
+    row(L.t('jur.overview.office'), countyOffice),
+    row(L.t('jur.incumbent.name'), pinc ? sv(ctx, pinc.name, 'pe', parent.el.sources, (v) => bdi(ctx, v)) : notVerified(ctx)),
+    row(L.t('jur.city.county_next', { county_office: countyOffice }), countyNext(ctx, parent.el)),
+    row(L.t('places.col.data'), L.t(`places.status.${coverageOf(parent.el)}`)),
+  ];
+  return html`<p class="scope-note">${L.t('jur.city.scope_note', { office: officeTitle(ctx, j, st), city: cityName, county_office: countyOffice, county })}</p>
+<div class="county-race">
+<h3>${L.t('jur.city.county_heading')}</h3>
+<p>${L.t('jur.city.county_intro', { city: cityName, county_office: countyOffice, county })}</p>
+<table class="facts"><caption class="visually-hidden">${L.t('jur.city.county_heading')}</caption><tbody>${rows}</tbody></table>
+<p><a href="${ctx.link(`j/${pj.id}/`)}">${L.t('jur.city.county_link', { county })}</a></p>
+</div>`;
+}
+
+function countyCitiesBlock(ctx) {
+  const { j, st, L, data } = ctx;
+  const cities = (data.citiesByParent && data.citiesByParent.get(j.id)) || [];
+  if (!cities.length) return '';
+  return html`<div class="county-cities">
+<h3>${L.t('jur.county.cities_heading')}</h3>
+<p>${L.t('jur.county.cities_intro', { office: officeTitle(ctx, j, st) })}</p>
+<ul class="links">${cities.map((c) => html`<li><a href="${ctx.link(`j/${c.id}/`)}">${bdi(ctx, jurName(c))}</a> (${officeTitle(ctx, c, null)})</li>`)}</ul>
+</div>`;
+}
+
 // ---- overview ----------------------------------------------------------------
 
 function overview(ctx) {
   const { j, st, el, L, fmt } = ctx;
+  const city = isCity(j);
+  const ost = factsState(j, st);
   const c = j.census || {};
   const n = (x) => bdi(ctx, fmt.int(x));
   const p = (x) => bdi(ctx, fmt.pct(x));
@@ -71,11 +182,13 @@ function overview(ctx) {
   }
   if (j.structure) facts.push(row(L.t('jur.overview.structure'), sv(ctx, j.structure, 'ju', j.sources, (v) => code(ctx, 'structure', v))));
   facts.push(row(L.t('jur.overview.inclusion'), code(ctx, 'inclusion', j.inclusion && j.inclusion.rule)));
+  if (city || j.case_scope) facts.push(row(L.t('jur.overview.case_scope'), code(ctx, 'case_scope', caseScopeOf(j))));
 
-  // Office facts: elections file overrides the state file.
+  // Office facts: the elections file overrides the state file. City pages use
+  // only their own elections file (plan-round3 2.5).
   const office = (el && el.office) || {};
   const fact = (key, label, render) => {
-    const v = svOk(office[key]) ? [office[key], 'el', el.sources] : st && st[key] ? [st[key], 'st', st.sources] : [office[key], 'el', el && el.sources];
+    const v = svOk(office[key]) ? [office[key], 'el', el.sources] : ost && ost[key] ? [ost[key], 'st', ost.sources] : [office[key], 'el', el && el.sources];
     facts.push(row(label, sv(ctx, v[0], v[1], v[2], render)));
   };
   fact('term_years', L.t('jur.office.term_years'), (v) => L.tp('jur.office.years', v, { n: bdi(ctx, fmt.int(v)) }));
@@ -85,15 +198,10 @@ function overview(ctx) {
   if (office.term_limit_code) facts.push(row(L.t('jur.office.term_limit'), sv(ctx, office.term_limit_code, 'el', el.sources, (v) => code(ctx, 'term_limit', v))));
   // The cycle note is a state-level default. It is left out when this
   // jurisdiction's own next election year contradicts it (for example a
-  // charter county on a different cycle).
-  if (st && st.cycle_note_code && cycleNoteFits(st.cycle_note_code, el)) facts.push(row(L.t('jur.office.cycle_note'), code(ctx, 'cycle_note', st.cycle_note_code)));
+  // charter county on a different cycle), and on city pages.
+  if (ost && ost.cycle_note_code && cycleNoteFits(ost.cycle_note_code, el)) facts.push(row(L.t('jur.office.cycle_note'), code(ctx, 'cycle_note', ost.cycle_note_code)));
 
-  if (el && el.incumbent) {
-    const inc = el.incumbent;
-    facts.push(row(L.t('jur.incumbent.name'), sv(ctx, inc.name, 'el', el.sources, (v) => bdi(ctx, v))));
-    if (inc.since) facts.push(row(L.t('jur.incumbent.since'), sv(ctx, inc.since, 'el', el.sources, (v) => bdi(ctx, fmt.date(v)))));
-    if (inc.how) facts.push(row(L.t('jur.incumbent.how'), sv(ctx, inc.how, 'el', el.sources, (v) => code(ctx, 'how', v))));
-  }
+  if (el) officeholderRows(ctx, el, facts);
 
   const census = [
     row(L.t('census.total_pop'), n(c.total_pop)),
@@ -104,14 +212,16 @@ function overview(ctx) {
   ];
   const acs = ctx.data.acs;
   const places = j.places || [];
-  return section(ctx, 'overview', html`
-<table class="facts"><caption>${L.t('jur.overview.facts_caption')}</caption><tbody>${facts}</tbody></table>
-<h3>${L.t('jur.places.heading')}</h3>
+  // A city page has no list of places inside it; it shows the county race instead.
+  const placesBlock = city ? '' : html`<h3>${L.t('jur.places.heading')}</h3>
 ${places.length ? html`<div class="table-wrap"><table>
 <thead><tr><th scope="col">${L.t('jur.places.col.place')}</th><th scope="col">${L.t('jur.places.col.pop')}</th><th scope="col">${L.t('jur.places.col.share')}</th></tr></thead>
 <tbody>${places.map((pl) => html`<tr><th scope="row">${bdi(ctx, pl.name_en)}</th><td>${n(pl.pop_in_jurisdiction)}</td><td>${p(pl.asian_alone_share)}</td></tr>`)}</tbody>
-</table></div>` : html`<p>${L.t('jur.places.none')}</p>`}
-<h3>${L.t('census.heading')}</h3>
+</table></div>` : html`<p>${L.t('jur.places.none')}</p>`}`;
+  return section(ctx, 'overview', html`
+<table class="facts"><caption>${L.t('jur.overview.facts_caption')}</caption><tbody>${facts}</tbody></table>
+${join([city ? cityBlocks(ctx) : countyCitiesBlock(ctx), placesBlock].filter((x) => x).map((x) => html`${x}
+`), '')}<h3>${L.t('census.heading')}</h3>
 <table class="facts"><caption class="visually-hidden">${L.t('census.heading')}</caption><tbody>${census}</tbody></table>
 <p class="note">${L.t('census.note', { period: bdi(ctx, (acs && acs.period) || ''), tables: bdi(ctx, ((acs && acs.tables) || []).join(', ')) })}${acs && acs.source_url ? html` <a href="${acs.source_url}" data-link-kind="source">${L.t('census.source_link')}</a>` : ''}</p>`);
 }
@@ -216,9 +326,11 @@ function calendar(ctx) {
   const { L, j } = ctx;
   const href = `${ctx.root}cal/${L.code}/${j.id}.ics`;
   const name = ctx.calName;
+  const parent = ctx.parent;
   return section(ctx, 'calendar', html`
 <p>${L.t('cal.intro')}</p>
-${ctx.verifiedCount ? '' : html`<p class="note">${L.t('cal.no_dates')}</p>`}
+${parent ? html`<p>${L.t('cal.city_intro', { county_office: officeTitle(ctx, parent.j, parent.st), county: bdi(ctx, jurName(parent.j)) })}</p>
+` : ''}${ctx.verifiedCount ? '' : html`<p class="note">${L.t('cal.no_dates')}</p>`}
 <div class="cal-buttons" data-ics="${href}" data-cal-name="${name}">
 <a class="button" href="${href}" download="${j.id}.ics" data-cal-action="download">${L.t('cal.download')}</a>
 <a class="button" hidden data-cal-action="apple" href="${href}">${L.t('cal.apple')}</a>
@@ -238,6 +350,8 @@ function votes(ctx) {
   const n = (x) => bdi(ctx, fmt.int(x));
   const p = (x) => bdi(ctx, fmt.pct(x));
   const parts = [];
+  // Census figures on a city page are for the city (plan-round3 2.5).
+  if (isCity(j)) parts.push(html`<p class="note">${L.t('votes.city_note')}</p>`);
   const shareCells = (sh) => sh ? html`<td>${p(sh.s)}</td><td>${sh.hi === null ? L.t('votes.range_open', { lo: p(sh.lo) }) : L.t('votes.range', { lo: p(sh.lo), hi: p(sh.hi) })}</td>` : html`<td>–</td><td>–</td>`;
 
   if (r.uncontested) {
@@ -310,11 +424,6 @@ function totalDerivedNote(ctx) {
   return html`<p class="note total-derived">${ctx.L.t('votes.note.total_derived')}</p>`;
 }
 
-function findContest(el, id) {
-  for (const h of el.history || []) for (const c of h.contests || []) if (c.contest_id === id) return c;
-  return null;
-}
-
 function resultsTable(ctx, c, label, f) {
   const { L, fmt, el } = ctx;
   const cands = (c.candidates || []).slice().sort((a, b) => ((b.votes && b.votes.v) || 0) - ((a.votes && a.votes.v) || 0));
@@ -340,7 +449,8 @@ function candidates(ctx) {
   if (!ca) return section(ctx, 'candidates', coverageOf(el) === 'basic' ? notResearched(ctx) : dataPending(ctx));
   const list = sortCandidates(ca);
   if (!list.length && coverageOf(el) === 'basic') return section(ctx, 'candidates', notResearched(ctx));
-  const partisan = el && el.office && svOk(el.office.partisan) ? el.office.partisan.v : (ctx.st && svOk(ctx.st.partisan) ? ctx.st.partisan.v : null);
+  const ost = factsState(ctx.j, ctx.st);
+  const partisan = el && el.office && svOk(el.office.partisan) ? el.office.partisan.v : (ost && svOk(ost.partisan) ? ost.partisan.v : null);
   const contests = new Map((((el && el.next_election) || {}).contests || []).map((c) => [c.contest_id, c]));
   const ordered = list.length && list.every((c) => Number.isInteger(c.ballot_order));
   return section(ctx, 'candidates', html`
@@ -380,7 +490,7 @@ ${isUrl(src.archived_url) ? html` <a href="${src.archived_url}" data-link-kind="
 
 export function jurisdictionPage(ctx) {
   const { j, st, el, L } = ctx;
-  ctx.votes = el ? computeVotes(el.history || [], j.census || {}, primaryAccessOf(el, st)) : null;
+  ctx.votes = el ? computeVotes(el.history || [], j.census || {}, primaryAccessOf(el, factsState(j, st))) : null;
   const office = officeTitle(ctx, j, st);
   const pending = !el;
   const toc = html`<nav class="toc" aria-label="${L.text('jur.toc_label')}"><ul>${SECTIONS.map((s) => html`<li><a href="#${s}">${L.t(`section.${s}`)}</a></li>`)}</ul></nav>`;

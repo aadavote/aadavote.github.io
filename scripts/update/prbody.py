@@ -57,6 +57,7 @@ def build_pr_body(log: RunLog, usage: dict, notes: list[str] | None = None) -> s
     lines.append("### Summary")
     lines.append("")
     summary = [
+        ("Officeholder changes", len(log.officeholder_changes)),
         ("Dates newly verified", len(log.verified_dates)),
         ("Dates changed", len(log.changed_dates)),
         ("Needs manual check", len(log.manual_checks)),
@@ -69,6 +70,19 @@ def build_pr_body(log: RunLog, usage: dict, notes: list[str] | None = None) -> s
     ]
     lines += _table(["Item", "Count"], [[k, str(v)] for k, v in summary])
     lines.append("")
+
+    if log.officeholder_changes:
+        lines.append("### Officeholder changes")
+        lines.append("")
+        lines.append("The new term has started for these offices, so the winner was moved from `incumbent_elect` to "
+                     "`incumbent`. Before merging, open each office's official page and confirm that the new "
+                     "officeholder has taken office.")
+        lines.append("")
+        lines += _table(["Jurisdiction", "Office", "Previous officeholder", "New officeholder", "Term started", "Sources"],
+                        [[code(c.get("jurisdiction")), clean(c.get("office"), 160), code(c.get("old")) or "none",
+                          code(c.get("new")), code(c.get("since")), " ".join(link(u) for u in c.get("urls") or []) or "none"]
+                         for c in log.officeholder_changes])
+        lines.append("")
 
     if log.changed_dates:
         lines.append("### Dates changed (check these first)")

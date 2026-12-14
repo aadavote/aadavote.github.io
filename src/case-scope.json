@@ -1,0 +1,8 @@
+{
+  "description": "Rubric dimensions that do not apply to an office, by the case_scope of its jurisdiction record (plan-round3 2.7). A missing case_scope means felony_and_misdemeanor. The site templates, scripts/update/scoring.py and the score-drafting step all read this file; data/rubric.json stays unchanged.",
+  "default": "felony_and_misdemeanor",
+  "not_applicable": {
+    "felony_and_misdemeanor": [],
+    "misdemeanor_only": ["death_penalty", "juvenile"]
+  }
+}

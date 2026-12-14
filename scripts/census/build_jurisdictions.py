@@ -4,12 +4,19 @@ table-based Summary File (no API key needed).
 
 Usage:
   python scripts/census/build_jurisdictions.py --vintage <YYYY|auto> [--cache-dir <dir>] [--check]
+  python scripts/census/build_jurisdictions.py --vintage <YYYY|auto> --list-places
 
 Downloads go to the OS temp directory by default, never into the project.
 The county-to-jurisdiction mapping, office titles, structure sources, time
 zones, the fixed phase-1 list, appointed local offices (written to the
-"jurisdictions" array of data/excluded.json) and counties that belong to no
-jurisdiction live in scripts/census/crosswalk.json.
+"jurisdictions" array of data/excluded.json), counties that belong to no
+jurisdiction and elected city prosecutors (city_offices, written as records
+with unit_type "city" after every county-level record) live in
+scripts/census/crosswalk.json.
+
+--list-places prints every place part that meets the 25,000 and 10% test in
+a listed jurisdiction (plan 6.1 (b), without the MAX_PLACES cut) and writes
+nothing.
 
 Standard library only.
 """
@@ -287,6 +294,23 @@ def load_acs(paths):
     return assemble(data, geos)
 
 
+def census_fields(data, geo_id):
+    """The counts behind a census block for one geography (a county or a
+    whole place): totals, Asian alone, Asian alone or in combination, CVAP,
+    Asian CVAP and the sum of the squared Asian CVAP cell MOEs."""
+    acv = data["B05003D"].get(geo_id, {})
+    moes = [acv.get("B05003D_M%s" % c) for c in CVAP_CELLS]
+    return {
+        "total_pop": data["B01003"][geo_id]["B01003_E001"],
+        "asian_alone": data["B02001"].get(geo_id, {}).get("B02001_E005"),
+        "asian_aoic": data["B02011"].get(geo_id, {}).get("B02011_E001"),
+        "cvap_total": _sum_cells(data["B05003"].get(geo_id, {}), "B05003_E"),
+        "asian_cvap": _sum_cells(acv, "B05003D_E"),
+        "asian_cvap_moe_sq": (None if any(m is None for m in moes)
+                              else sum(m * m for m in moes)),
+    }
+
+
 def assemble(data, geos):
     counties, parts, totals = {}, {}, {}
     pop = data["B01003"]
@@ -299,29 +323,17 @@ def assemble(data, geos):
         asian = data["B02001"].get(geo_id, {}).get("B02001_E005")
         if g["sumlevel"] == "050":
             fips = g["state"] + g["county"]
-            aoic = data["B02011"].get(geo_id, {}).get("B02011_E001")
-            cv = data["B05003"].get(geo_id, {})
-            acv = data["B05003D"].get(geo_id, {})
-            cvap = _sum_cells(cv, "B05003_E")
-            acvap = _sum_cells(acv, "B05003D_E")
-            moes = [acv.get("B05003D_M%s" % c) for c in CVAP_CELLS]
-            counties[fips] = {
-                "fips": fips,
-                "state": STATE_FIPS[g["state"]],
-                "name_en": clean_county_name(g["name"]),
-                "total_pop": total,
-                "asian_alone": asian,
-                "asian_aoic": aoic,
-                "cvap_total": cvap,
-                "asian_cvap": acvap,
-                "asian_cvap_moe_sq": (None if any(m is None for m in moes)
-                                      else sum(m * m for m in moes)),
-            }
+            rec = {"fips": fips, "state": STATE_FIPS[g["state"]],
+                   "name_en": clean_county_name(g["name"])}
+            rec.update(census_fields(data, geo_id))
+            counties[fips] = rec
         elif g["sumlevel"] == "155":
             key = (g["state"] + g["place"], g["state"] + g["county"])
             parts[key] = {"pop": total, "asian": asian, "name_en": clean_place_name(g["name"])}
         elif g["sumlevel"] == "160":
-            totals[g["state"] + g["place"]] = {"pop": total, "name_en": clean_place_name(g["name"])}
+            # "census" feeds city prosecutor records (whole place, level 160).
+            totals[g["state"] + g["place"]] = {"pop": total, "name_en": clean_place_name(g["name"]),
+                                               "census": census_fields(data, geo_id)}
     return counties, parts, totals
 
 
@@ -644,6 +656,122 @@ def finish_unit(u, counties, crosswalk, sources_by_id):
     return out
 
 
+CITY_OFFICE_TITLES = ("city_attorney", "city_prosecutor")
+
+
+def compute_cities(records, counties, parts, totals, crosswalk, sources_by_id):
+    """City prosecutor records (plan-round3 2.3 and 2.4).
+
+    records: the county-level records in rank order. Each crosswalk
+    city_offices entry becomes one record. Its census block is the whole
+    place (summary level 160); its counties are every county holding part of
+    the place (level 155); its time zone is the parent's. The city's part in
+    the parent must pass the place test of plan 6.1 (b), and the parent must
+    be the listed jurisdiction holding most of the city's residents. Cities
+    are ranked after the last county rank by Asian CVAP, descending, then
+    place GEOID. Returns (city records, problems)."""
+    by_id = {r["id"]: r for r in records}
+    taken = set(by_id) | {e["id"] for e in crosswalk.get("appointed_offices", [])}
+    built, problems = [], []
+    for e in crosswalk.get("city_offices", []):
+        cid, geoid, parent_id = e["id"], e["place_geoid"], e["parent_id"]
+        if cid in taken:
+            problems.append("city %s: id is already used by another record" % cid)
+            continue
+        taken.add(cid)
+        place = totals.get(geoid)
+        if place is None or place.get("census") is None:
+            problems.append("city %s: place GEOID %s is not in the ACS data" % (cid, geoid))
+            continue
+        if STATE_FIPS.get(geoid[:2]) != e["state"]:
+            problems.append("city %s: place GEOID %s is not in %s" % (cid, geoid, e["state"]))
+            continue
+        if e["office_title_code"] not in CITY_OFFICE_TITLES:
+            problems.append("city %s: office_title_code must be one of %s"
+                            % (cid, ", ".join(CITY_OFFICE_TITLES)))
+            continue
+        parent = by_id.get(parent_id)
+        if parent is None:
+            problems.append("city %s: parent_id %s is not on the jurisdiction list" % (cid, parent_id))
+            continue
+        if parent["state"] != e["state"]:
+            problems.append("city %s: parent_id %s is in another state" % (cid, parent_id))
+            continue
+        parent_fips = [c["fips"] for c in parent["counties"]]
+        part = next((p for p in jurisdiction_places(parent_fips, parts, totals)
+                     if p["geoid"] == geoid), None)
+        if part is None or not is_qualifying_place(part):
+            pop = part["pop_in_jurisdiction"] if part else 0
+            share = ratio(part["asian_in_jurisdiction"], pop) if part else None
+            problems.append("city %s: its part in %s (population %s, Asian alone share %s) fails "
+                            "the test of at least 25,000 residents and 10%% Asian alone"
+                            % (cid, parent_id, pop, share))
+            continue
+        in_unit = {}
+        for r in records:
+            n = sum((parts.get((geoid, c["fips"])) or {}).get("pop") or 0 for c in r["counties"])
+            if n:
+                in_unit[r["id"]] = n
+        most = max(in_unit.values())
+        if in_unit[parent_id] < most:
+            other = min(k for k, v in in_unit.items() if v == most)
+            problems.append("city %s: more of its residents live in %s (%d) than in parent_id %s (%d)"
+                            % (cid, other, most, parent_id, in_unit[parent_id]))
+            continue
+        src = list(e.get("src", []))
+        unknown = [s for s in src if s not in sources_by_id]
+        if not src or unknown:
+            problems.append("city %s: needs official sources; unknown source ids: %s"
+                            % (cid, ", ".join(unknown) or "none listed"))
+            continue
+        fips = sorted(c for (pl, c), p in parts.items() if pl == geoid and p["pop"])
+        if any(f not in counties for f in fips):
+            problems.append("city %s: a county of place %s is not in the ACS data" % (cid, geoid))
+            continue
+        built.append({
+            "id": cid,
+            "state": e["state"],
+            "name_en": e["name_en"],
+            "display_name_en": e["display_name_en"],
+            "office_title_code": e["office_title_code"],
+            "unit_type": "city",
+            "case_scope": "misdemeanor_only",
+            "parent_id": parent_id,
+            "place": {"geoid": geoid, "name_en": place["name_en"]},
+            "district_name_en": None,
+            "counties": [{"fips": f, "name_en": counties[f]["name_en"]} for f in fips],
+            "structure": {"v": "city", "src": src, "status": "verified"},
+            "tz": parent["tz"],
+            "inclusion": {"rule": "city_prosecutor", "qualifying_places": 1},
+            "priority": {"tier": None, "rank": None, "phase1": False, "research_pkg": None},
+            "census": aggregate_census([place["census"]]),
+            "major_city": None,
+            "places": [],
+            "sources": [sources_by_id[s] for s in src],
+        })
+    built.sort(key=lambda r: (-(r["census"]["asian_cvap"] if r["census"]["asian_cvap"] is not None
+                                else -1), r["place"]["geoid"], r["id"]))
+    for i, r in enumerate(built, start=len(records) + 1):
+        r["priority"]["rank"] = i
+    return built, problems
+
+
+def list_places(counties, parts, totals, crosswalk):
+    """Every qualifying place part of every listed jurisdiction, without the
+    MAX_PLACES cut. Rows are (jurisdiction id, geoid, name, population in the
+    jurisdiction, Asian alone share), ordered by state, jurisdiction rank and
+    population. Returns (rows, number of jurisdictions, problems)."""
+    ordered, problems = qualifying_units(counties, parts, totals, crosswalk)
+    rows, units = [], 0
+    for u in sorted(ordered, key=lambda u: (u["id"][:2], u["_rank"])):
+        if u["_qualifying_places"]:
+            units += 1
+        for p in u["_qualifying_places"]:
+            rows.append((u["id"], p["geoid"], p["name_en"], p["pop_in_jurisdiction"],
+                         ratio(p["asian_in_jurisdiction"], p["pop_in_jurisdiction"])))
+    return rows, units, problems
+
+
 def compute_appointed(counties, crosswalk):
     """Appointed local offices -> (records for excluded.json, problems).
 
@@ -679,10 +807,11 @@ def compute_appointed(counties, crosswalk):
     return out, problems
 
 
-def compute(counties, parts, totals, crosswalk):
-    """Return (jurisdiction records, excluded records, problems)."""
-    excluded_cfg = {e["state"]: e for e in crosswalk["excluded_states"]}
-    units, problems = build_units(counties, crosswalk, set(excluded_cfg))
+def qualifying_units(counties, parts, totals, crosswalk):
+    """Group counties into units, aggregate, apply plan 6.1 and rank by 6.2.
+    Returns (ordered qualifying units, problems)."""
+    excluded_states = {e["state"] for e in crosswalk["excluded_states"]}
+    units, problems = build_units(counties, crosswalk, excluded_states)
     qualifying = []
     for u in units:
         if any(f not in counties for f in u["_fips"]):
@@ -697,7 +826,16 @@ def compute(counties, parts, totals, crosswalk):
         u["_places"] = jurisdiction_places(u["_fips"], parts, totals)
         if u["census"]["total_pop"] and classify(u):
             qualifying.append(u)
-    ordered = rank_units(qualifying)
+    return rank_units(qualifying), problems
+
+
+def compute(counties, parts, totals, crosswalk):
+    """Return (jurisdiction records, excluded records, problems).
+
+    County-level records come first in rank order; city prosecutor records
+    from crosswalk city_offices follow them (plan-round3 2.3)."""
+    excluded_cfg = {e["state"]: e for e in crosswalk["excluded_states"]}
+    ordered, problems = qualifying_units(counties, parts, totals, crosswalk)
     sources_by_id = {s["id"]: s for s in crosswalk["sources"]}
     records = [finish_unit(u, counties, crosswalk, sources_by_id) for u in ordered]
     ids = {r["id"] for r in records}
@@ -712,6 +850,9 @@ def compute(counties, parts, totals, crosswalk):
             problems.append("%s: no time zone" % r["id"])
         if r["office_title_code"] is None:
             problems.append("%s: no office title" % r["id"])
+    cities, more = compute_cities(records, counties, parts, totals, crosswalk, sources_by_id)
+    problems += more
+    records = records + cities
     # Excluded states: county-level test.
     excluded = []
     for st in sorted(excluded_cfg):
@@ -802,6 +943,8 @@ def main(argv=None):
     ap.add_argument("--data", default=os.path.join(ROOT, "data"), help=argparse.SUPPRESS)
     ap.add_argument("--crosswalk", default=CROSSWALK_PATH, help=argparse.SUPPRESS)
     ap.add_argument("--report", action="store_true", help="print a summary table")
+    ap.add_argument("--list-places", action="store_true",
+                    help="print every qualifying place part as tab-separated rows; write nothing")
     args = ap.parse_args(argv)
 
     cache = args.cache_dir or default_cache_dir()
@@ -812,6 +955,15 @@ def main(argv=None):
     paths = ensure_files(vintage, cache)
     counties, parts, totals = load_acs(paths)
     crosswalk = load_crosswalk(args.crosswalk)
+    if args.list_places:
+        rows, units, problems = list_places(counties, parts, totals, crosswalk)
+        for p in problems:
+            print("error: " + p, file=sys.stderr)
+        print("jurisdiction_id\tgeoid\tname_en\tpop_in_jurisdiction\tasian_alone_share")
+        for jid, geoid, name, pop, share in rows:
+            print("%s\t%s\t%s\t%d\t%.4f" % (jid, geoid, name, pop, share))
+        print("%d place parts in %d jurisdictions" % (len(rows), units), file=sys.stderr)
+        return 1 if problems else 0
     records, excluded, problems = compute(counties, parts, totals, crosswalk)
     appointed, more = compute_appointed(counties, crosswalk)
     problems += more
@@ -825,12 +977,14 @@ def main(argv=None):
     old_j = read_text(jpath)
     retrieved = previous_retrieved(old_j, vintage) or datetime.date.today().isoformat()
     jtext, etext = render(vintage, records, excluded, retrieved, appointed)
+    cities = [r for r in records if r["unit_type"] == "city"]
 
     if args.report:
         for r in records:
             c = r["census"]
-            print("%3d T%d %-26s %-14s %9d %5.1f%% cvap %7s +- %5s %s" % (
-                r["priority"]["rank"], r["priority"]["tier"], r["id"], r["inclusion"]["rule"],
+            tier = r["priority"]["tier"]
+            print("%3d %-2s %-26s %-14s %9d %5.1f%% cvap %7s +- %5s %s" % (
+                r["priority"]["rank"], "T%d" % tier if tier else "C", r["id"], r["inclusion"]["rule"],
                 c["total_pop"], 100 * c["asian_alone_share"], c["asian_cvap"],
                 c["asian_cvap_moe"], "P1" if r["priority"]["phase1"] else ""))
 
@@ -840,16 +994,18 @@ def main(argv=None):
             for p in changed:
                 print("would change: %s" % os.path.relpath(p, ROOT), file=sys.stderr)
             return 1
-        print("up to date: %d jurisdictions, %d excluded states, %d appointed offices" % (
-            len(records), len(excluded), len(appointed)))
+        print("up to date: %d jurisdictions (%d city offices), %d excluded states, "
+              "%d appointed offices" % (len(records), len(cities), len(excluded), len(appointed)))
         return 0
     write_text(jpath, jtext)
     write_text(epath, etext)
     tiers = {}
     for r in records:
-        tiers[r["priority"]["tier"]] = tiers.get(r["priority"]["tier"], 0) + 1
-    print("wrote %d jurisdictions (tiers %s), %d excluded states, %d appointed offices, ACS %d" % (
-        len(records), dict(sorted(tiers.items())), len(excluded), len(appointed), vintage))
+        if r["priority"]["tier"] is not None:
+            tiers[r["priority"]["tier"]] = tiers.get(r["priority"]["tier"], 0) + 1
+    print("wrote %d jurisdictions (tiers %s, %d city offices), %d excluded states, "
+          "%d appointed offices, ACS %d" % (len(records), dict(sorted(tiers.items())), len(cities),
+                                            len(excluded), len(appointed), vintage))
     return 0
 
 

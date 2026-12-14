@@ -22,6 +22,8 @@ Each jurisdiction page has one of three levels, shown in the Election data colum
 - **Basic information**: the most recent contested election and the votes-needed comparison based on it, the current officeholder and official voting links. Candidates have not been researched, and the page says so. These pages have `"coverage": "basic"` in `data/elections/<id>.json`; the monthly pipeline only checks their dates.
 - **Pending**: Census figures, the office title, state election links and the calendar feed only.
 
+A few cities elect their own City Attorney or City Prosecutor, who prosecutes misdemeanors committed in the city while the county-level DA prosecutes felonies. Where at least 10% of a city's residents are Asian American, the city has its own page (id `<state>-<city>-city`), listed right after its county. The city page summarizes the county DA race and links to it, and the city's calendar feed also carries the county's dates. Two rubric dimensions, the death penalty and the transfer of minors to adult court, do not apply to these offices; the rule is kept in `src/case-scope.json`.
+
 ## Nonpartisan statement
 
 This guide does not recommend, endorse or rank candidates and does not tell anyone how to vote. Candidates are listed in ballot order, or alphabetically by surname when there is no official order. The candidate position index describes documented positions on a scale from "more lenient approach" to "stricter approach"; a higher or lower value is not better or worse. A score appears only after a maintainer has reviewed the evidence behind it. Official election offices are the authority on all dates and rules, and every page links to them.
@@ -42,6 +44,8 @@ node --test worker/test/                         # analytics Worker tests
 python -m unittest discover -s scripts -p "test_*.py"
 python scripts/update/run.py --dry-run --fixtures scripts/update/fixtures --out-dir <temp dir>/update
 ```
+
+`validate_data.py` and `build.mjs` both take `--today YYYY-MM-DD` to fix the date they treat as today. The build uses it to decide whether a winner recorded in `incumbent_elect` has taken office. The monthly pipeline's first step, `promote`, moves such winners into `incumbent` once the new term has started (`python scripts/update/run.py --only promote`); `docs/operations.md` explains the review.
 
 Write build output to a temporary directory when the working copy sits in a synced folder. The build uses the site address in `config/site.json`; set `SITE_BASE_URL` (and `GITHUB_REPOSITORY` for the correction links) to build for another address.
 

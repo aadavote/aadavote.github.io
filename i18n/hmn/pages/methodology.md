@@ -4,7 +4,7 @@ Nplooj ntawv no piav tias phau qhia suav nrog cov chaw twg, cov lej los qhov twg
 
 ## Cov chaw twg suav nrog
 
-Phau qhia teeb raws li cheeb tsam tswj hwm ntawm cov kws lij choj foob neeg, uas yog thaj chaw uas xaiv ib tug kws lij choj hauv cheeb tsam (District Attorney) los yog tus tub ceev xwm uas muaj lub luag haujlwm zoo sib xws. Hauv feem coob ntawm cov xeev, qhov no yog ib lub county. Hauv Virginia, ib tug kws lij choj ntawm Commonwealth (Commonwealth's Attorney) tuaj yeem pab ib lub county ua ke nrog cov nroog ywj pheej. Hauv qee lub xeev, xws li Massachusetts, Georgia thiab Florida, ib tug kws lij choj foob neeg pab ib cheeb tsam uas muaj ntau lub county. Cov nroog qhia ua keeb kwm xwb, vim tias cov kws lij choj foob neeg tsis raug xaiv raws li lub nroog.
+Phau qhia teeb raws li cheeb tsam tswj hwm ntawm cov kws lij choj foob neeg, uas yog thaj chaw uas xaiv ib tug kws lij choj hauv cheeb tsam (District Attorney) los yog tus tub ceev xwm uas muaj lub luag haujlwm zoo sib xws. Hauv feem coob ntawm cov xeev, qhov no yog ib lub county. Hauv Virginia, ib tug kws lij choj ntawm Commonwealth (Commonwealth's Attorney) tuaj yeem pab ib lub county ua ke nrog cov nroog ywj pheej. Hauv qee lub xeev, xws li Massachusetts, Georgia thiab Florida, ib tug kws lij choj foob neeg pab ib cheeb tsam uas muaj ntau lub county. Feem coob ntawm cov nroog qhia ua keeb kwm xwb, vim tias feem ntau cov kws lij choj foob neeg tsis raug xaiv raws li lub nroog. Qhov tshwj xeeb tau piav hauv ntu "Cov kws lij choj foob neeg hauv nroog" hauv qab no.
 
 Ib lub cheeb tsam tswj hwm suav nrog yog nws ncav cuag ib txoj cai twg:
 
@@ -16,6 +16,12 @@ Cov lej pej xeem los ntawm kev kwv yees 5 xyoo ntawm American Community Survey (
 New Jersey, Connecticut, Delaware, Alaska thiab Rhode Island tsis xaiv cov kws lij choj foob neeg hauv zos, yog li tsis suav nrog. Nplooj ntawv [cov cheeb tsam uas tsis suav nrog](../not-covered/) piav txog vim li cas.
 
 Kev tshawb nrhiav txog kev xaiv tsa kom ntxaws pib nrog cov cheeb tsam tswj hwm loj tshaj plaws thiab cov uas muaj feem neeg Es Xias Meskas siab tshaj plaws, thiab cov chaw uas kev xaiv tsa nyob ze. Lwm cov cheeb tsam tswj hwm qhia cov lej suav pej xeem, lub npe txoj haujlwm thiab cov kev txuas xaiv tsa ntawm lub xeev, thiab cov ntsiab lus xaiv tsa cim tias tseem tos cov ntaub ntawv mus txog thaum xyuas lawm.
+
+### Cov kws lij choj foob neeg hauv nroog
+
+Hauv ob peb lub nroog, cov neeg pov npav xaiv ib tug kws lij choj hauv nroog (City Attorney) los yog ib tug kws lij choj foob neeg hauv nroog (City Prosecutor) uas foob cov kev ua txhaum me uas tshwm sim hauv lub nroog ntawd. Cov kev ua txhaum loj nyob ntawd tseem yog tus kws lij choj hauv cheeb tsam (District Attorney) ntawm lub county foob. Phau qhia muaj ib nplooj ntawv cais rau lub nroog zoo li no thaum muaj ob yam tau lees paub los ntawm cov chaw raug cai: txoj haujlwm no raug sau los ntawm kev xaiv tsa, thiab nws foob cov kev ua txhaum me. Lub nroog kuj yuav tsum nyob hauv daim ntawv teev cov chaw uas piav saum toj no, nrog tsawg kawg 25,000 tus neeg nyob, uas tsawg kawg 10% yog Es Xias xwb. Cov kws lij choj hauv nroog uas raug xaiv tab sis tsuas saib xyuas cov teeb meem pej xeem tsis suav nrog.
+
+Nplooj ntawv nroog qhia kev xaiv tsa hauv nroog thiab cov ntsiab lus luv luv ntawm kev xaiv tsa hauv county, vim tias cov neeg pov npav hauv lub nroog ntawd pov npav ob qho. Cov naj npawb pej xeem thiab cov neeg muaj cai pov npav yog rau lub nroog. Nws daim ntawv hnub teev tseg muaj hnub ntawm ob qho kev xaiv tsa.
 
 ### Phau qhia tag nrho thiab cov ntaub ntawv yooj yim
 
@@ -105,6 +111,7 @@ Daim ntawv qhia muab cov neeg sib tw tso rau ntawm daim ntaub ntsuas txij li 1 (
 - Tshawb nrhiav tib hom chaw los rau txhua tus neeg sib tw hauv ib qho kev sib tw.
 - Cov kev ntsuam xyuas qauv npaj nrog kev pab ntawm txoj kev ua haujlwm tsis siv neeg thiab yeej tsis qhia ua tus lej. Lawv tshwm sim ua "kev ntsuam xyuas tseem tos tshuaj xyuas" mus txog thaum tus neeg saib xyuas tau xyuas txhua daim pov thawj.
 - Cov neeg sib tw thiab cov neeg nyeem qhia tau txog qhov yuam kev thiab xa qhov chaw los ntawm qhov kev txuas ntawm txhua daim npav neeg sib tw.
+- Cov kws lij choj foob neeg hauv nroog saib xyuas cov kev ua txhaum me xwb. Rau cov haujlwm ntawd, tus ntsuas tsis muaj ob lub ntsiab lus uas tshwm sim hauv cov rooj plaub kev ua txhaum loj xwb: txim tuag thiab kev hloov cov menyuam yaus mus rau tsev hais plaub rau neeg laus.
 
 {{rubric}}
 

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-long-beach-city",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "lb-gs-2026"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "lb-gs-2026",
+        "lb-pr-120326"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Doug Haubert",
+      "src": [
+        "lb-gs-2026",
+        "lb-pr-120326"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "la-2022p-svc"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-long-beach-city-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-long-beach-city-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-long-beach-city-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "la-2022p-svc"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Doug Haubert",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 39812,
+                "src": [
+                  "la-2022p-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "George Moyer",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 15953,
+                "src": [
+                  "la-2022p-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Nick Liddi III",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 14923,
+                "src": [
+                  "la-2022p-svc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 80322,
+            "src": [
+              "la-2022p-svc"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 273598,
+            "src": [
+              "la-2022p-svc"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-2022p-svc",
+      "url": "https://content.lavote.gov/docs/rrcc/svc/4269_final_svc_district_zbc.pdf",
+      "title": "June 7, 2022 Statewide Direct Primary Election: Final Official Statement of Votes Cast by District",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "lb-gs-2026",
+      "url": "https://longbeach.gov/globalassets/city-clerk/media-library/documents/elections/2026/2026-getting-started-candidate-information-06-02-2026_final",
+      "title": "Beginner's Guide for Prospective Candidates: Primary Nominating Election, June 2, 2026",
+      "publisher": "City of Long Beach, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "lb-pr-120326",
+      "url": "https://longbeach.gov/press-releases/long-beach-to-host-inauguration-of-nine-elected-officials-dec.-15/",
+      "title": "Long Beach to Host Inauguration of Nine Elected Officials Dec. 15 (Press Release #120326-03)",
+      "publisher": "City of Long Beach, Public Information Office",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

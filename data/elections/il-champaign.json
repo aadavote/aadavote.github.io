@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "il-champaign",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "il-const-vi"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Julia R. Rietz",
+      "src": [
+        "champ-g24"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-champaign-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "champ-g24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Julia R. Rietz",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 70209,
+                "src": [
+                  "champ-g24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 70209,
+            "src": [
+              "champ-g24"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 91038,
+            "src": [
+              "champ-g24"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 136827,
+            "src": [
+              "champ-g24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-champaign-2020-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2020-11-03",
+            "src": [
+              "champ-g20"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Julia R. Rietz",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 76331,
+                "src": [
+                  "champ-g20"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 96185,
+            "src": [
+              "champ-g20"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2016,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-champaign-2016-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2016-11-08",
+            "src": [
+              "champ-g16"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Julia R. Rietz",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 49103,
+                "src": [
+                  "champ-g16"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "George Vargas",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 36471,
+                "src": [
+                  "champ-g16"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 85574,
+            "src": [
+              "champ-g16"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 92842,
+            "src": [
+              "champ-g16"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 134352,
+            "src": [
+              "champ-g16"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "il-const-vi",
+      "url": "https://lrb.ilga.gov/Commission/lrb/con6.htm",
+      "title": "Illinois Constitution, Article VI, Section 19",
+      "publisher": "Illinois General Assembly, Legislative Reference Bureau",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "champ-g24",
+      "url": "https://d2laeqrqzxb20k.cloudfront.net/results/modern/2024-11-05_2024G_summary.txt",
+      "title": "Summary Report, Group Detail: General Election, November 5, 2024 (Official Results), Champaign County, IL",
+      "publisher": "Champaign County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "champ-g20",
+      "url": "https://d2laeqrqzxb20k.cloudfront.net/results/2020/docs/nov/SUMMARY.HTM",
+      "title": "Summary Report: General Election, November 3, 2020, Champaign County, IL",
+      "publisher": "Champaign County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "champ-g16",
+      "url": "https://ccco-results.s3.us-east-2.amazonaws.com/2016/docs/nov/SUMMARY.HTM",
+      "title": "Summary Report: General Election, November 8, 2016 (Official Results, run 11/22/16), Champaign County, IL",
+      "publisher": "Champaign County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

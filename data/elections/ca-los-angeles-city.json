@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-los-angeles-city",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "la-clerk-2026-info"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "two_terms",
+      "src": [
+        "la-clerk-2026-info"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Marissa Roy",
+      "src": [
+        "la-2026g-svc"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2026-12-14",
+      "src": [
+        "la-clerk-2026-info"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "la-2026g-svc"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-los-angeles-city-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-los-angeles-city-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-los-angeles-city-2026-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2026-06-02",
+            "src": [
+              "la-2026p-svc"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Marissa Roy",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 320771,
+                "src": [
+                  "la-2026p-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "John McKinney",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 212754,
+                "src": [
+                  "la-2026p-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Hydee Feldstein Soto",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 133799,
+                "src": [
+                  "la-2026p-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Aida Ashouri",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 76546,
+                "src": [
+                  "la-2026p-svc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 874716,
+            "src": [
+              "la-2026p-svc"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 2223035,
+            "src": [
+              "la-2026p-svc"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ca-los-angeles-city-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "la-2026g-svc"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Marissa Roy",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 713139,
+                "src": [
+                  "la-2026g-svc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "John McKinney",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 327065,
+                "src": [
+                  "la-2026g-svc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 1200970,
+            "src": [
+              "la-2026g-svc"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 2223862,
+            "src": [
+              "la-2026g-svc"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-2026g-svc",
+      "url": "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf",
+      "title": "November 3, 2026 General Election: Final Official Statement of Votes Cast by District",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "la-2026p-svc",
+      "url": "https://content.lavote.gov/docs/rrcc/svc/4338_final_svc_districts_v3.pdf",
+      "title": "June 2, 2026 Statewide Direct Primary Election: Final Official Statement of Votes Cast by District",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "la-clerk-2026-info",
+      "url": "https://cityclerk.lacity.org/election/General_Info_Municipal_Election_Candidates_2026.pdf",
+      "title": "General Information for Candidates: City of Los Angeles Municipal Elections 2026",
+      "publisher": "Office of the Los Angeles City Clerk, Election Division",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

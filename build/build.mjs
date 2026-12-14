@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Static site generator. Zero dependencies; Node 22 or later.
-// Usage: node build/build.mjs [--out <dir>] [--data <dir>] [--langs <a,b>] [--strict]
+// Usage: node build/build.mjs [--out <dir>] [--data <dir>] [--langs <a,b>] [--strict] [--today <YYYY-MM-DD>]
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, copyFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -8,9 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { loadData, DataError } from './lib/load.mjs';
 import { loadI18n, loadLanguages, forLang, PAGE_SLUGS } from './lib/i18n.mjs';
 import { makeFormatter, intlProblems } from './lib/format.mjs';
-import { buildCalendar, verifiedKeyDates } from './lib/ics.mjs';
+import { isIsoDate } from './lib/format.mjs';
+import { buildCalendar, verifiedKeyDates, mergeCityCounty } from './lib/ics.mjs';
 import { layout } from '../src/templates/layout.mjs';
-import { sourceRegistry, codeText, officeTitleText, jurName, contestLabel, svOk, isUrl } from '../src/templates/parts.mjs';
+import { sourceRegistry, codeText, officeTitleText, jurName, contestLabel, svOk, isUrl, isCity } from '../src/templates/parts.mjs';
 import { jurisdictionPage } from '../src/templates/jurisdiction.mjs';
 import { homePage, placesPage, mdPage, notFoundBody, rootPage, PAGE_TYPES } from '../src/templates/pages.mjs';
 
@@ -19,13 +20,17 @@ const CONSENT_MODES = new Set(['none', 'notice', 'opt-in']);
 export const ISSUE_TEMPLATES = { error: 'data-error.yml', translation: 'translation-error.yml' };
 
 export function parseArgs(argv) {
-  const args = { out: 'dist', data: 'data', langs: null, strict: false };
+  const args = { out: 'dist', data: 'data', langs: null, strict: false, today: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--out') args.out = argv[++i];
     else if (a === '--data') args.data = argv[++i];
     else if (a === '--langs') args.langs = String(argv[++i] || '').split(',').map((s) => s.trim()).filter(Boolean);
     else if (a === '--strict') args.strict = true;
+    else if (a === '--today') {
+      args.today = argv[++i];
+      if (!isIsoDate(args.today)) throw new Error('--today needs a date YYYY-MM-DD');
+    }
     else if (a === '--help' || a === '-h') args.help = true;
     else throw new Error(`unknown argument: ${a}`);
   }
@@ -104,13 +109,14 @@ function officialFor(site, vo, st) {
   return null;
 }
 
-function icsFor(ctx, el, vo) {
-  const { L, j, st, site } = ctx;
+// Calendar events for one jurisdiction's verified key dates (plan section 11).
+function icsEvents(ctx, j, st, el, vo) {
+  const { L, site } = ctx;
   const office = officeTitleText(ctx, j, st);
   const name = jurName(j);
   const official = officialFor(site, vo, st);
   const contests = new Map(((el && el.next_election && el.next_election.contests) || []).map((c) => [c.contest_id, c]));
-  const events = verifiedKeyDates(el).map((k) => {
+  return verifiedKeyDates(el).map((k) => {
     const srcUrl = (k.date.src || []).map((id) => (el.sources || []).find((s) => s.id === id)).find((s) => s && s.tier === 'official' && isUrl(s.url));
     const lines = [];
     if (contests.has(k.contest_id)) lines.push(contestLabel(ctx, contests.get(k.contest_id)));
@@ -127,12 +133,34 @@ function icsFor(ctx, el, vo) {
       url: srcUrl ? srcUrl.url : official ? official.url : null,
     };
   });
+}
+
+// The parent county-level record of a city, with its files (plan-round3 2.5, 2.6).
+export function parentOf(data, j) {
+  if (!isCity(j)) return null;
+  const p = data.byId && data.byId.get(j.parent_id);
+  if (!p || isCity(p)) return null;
+  return { j: p, st: data.states[p.state] || null, el: data.elections.get(p.id) || null, vo: data.voting.get(p.id) || null };
+}
+
+// A county feed holds its own events. A city feed adds the parent county's
+// events unchanged (same UID, SEQUENCE and SUMMARY), sorted by date with the
+// city's events first on the same day (plan-round3 2.6).
+function icsFor(ctx, el, vo) {
+  const { L, j, st, site } = ctx;
+  let events = icsEvents(ctx, j, st, el, vo);
+  if (ctx.parent) events = mergeCityCounty(events, icsEvents(ctx, ctx.parent.j, ctx.parent.st, ctx.parent.el, ctx.parent.vo));
   return buildCalendar({
     prodid: `-//${site.uid_suffix}//${L.code}//EN`,
-    name: L.text('cal.name', { office, jurisdiction: name }),
+    name: ctx.calName,
     stamp: ctx.stamp,
     events,
   });
+}
+
+export function calendarName(ctx, j, st) {
+  if (isCity(j)) return ctx.L.text('cal.name_city', { city: j.name_en || jurName(j) });
+  return ctx.L.text('cal.name', { office: officeTitleText(ctx, j, st), jurisdiction: jurName(j) });
 }
 
 export function build(opts = {}, env = process.env) {
@@ -152,6 +180,10 @@ export function build(opts = {}, env = process.env) {
     languages = allLangs.filter((l) => opts.langs.includes(l.code));
   }
   const { stamp, date: buildDate } = buildDateFrom(env);
+  // The date that decides what is current, for example whether an elected
+  // winner has taken office (plan-round3 3.2). Defaults to the build date (UTC).
+  if (opts.today !== undefined && opts.today !== null && !isIsoDate(opts.today)) throw new Error('--today needs a date YYYY-MM-DD');
+  const today = opts.today || buildDate;
   const data = loadData(dataDir);
   warnings.push(...data.warnings);
   const I = loadI18n({ root: ROOT, dataDir, languages });
@@ -167,7 +199,7 @@ export function build(opts = {}, env = process.env) {
       const depth = 1 + pagePath.split('/').filter(Boolean).length;
       const root = '../'.repeat(depth);
       return {
-        L, fmt, site, data, languages, allLanguages: allLangs, buildDate, stamp, pagePath, root,
+        L, fmt, site, data, languages, allLanguages: allLangs, buildDate, today, stamp, pagePath, root,
         link: (p) => `${root}${lang.code}/${p}`,
         asset: (n) => `${root}assets/${n}`,
         issueUrl: (kind, title) => `${site.repo_url}/issues/new?template=${ISSUE_TEMPLATES[kind]}&title=${encodeURIComponent(title)}`,
@@ -192,8 +224,10 @@ export function build(opts = {}, env = process.env) {
       const el = data.elections.get(j.id) || null;
       const vo = data.voting.get(j.id) || null;
       const ca = data.candidates.get(j.id) || null;
-      ctx = mk(`j/${j.id}/`, { j, st, el, vo, ca, official: officialFor(site, vo, st), verifiedCount: verifiedKeyDates(el).length });
-      ctx.calName = L.text('cal.name', { office: officeTitleText(ctx, j, st), jurisdiction: jurName(j) });
+      const parent = parentOf(data, j);
+      const verifiedCount = verifiedKeyDates(el).length + (parent ? verifiedKeyDates(parent.el).length : 0);
+      ctx = mk(`j/${j.id}/`, { j, st, el, vo, ca, parent, official: officialFor(site, vo, st), verifiedCount });
+      ctx.calName = calendarName(ctx, j, st);
       page(`j/${j.id}/`, 'jurisdiction', { ...jurisdictionPage(ctx), ctx }, j.id);
       write(out, `cal/${lang.code}/${j.id}.ics`, icsFor(ctx, el, vo));
     }
@@ -204,7 +238,7 @@ export function build(opts = {}, env = process.env) {
   const Len = forLang(I, en);
   const fmtEn = makeFormatter(en);
   const baseCtx = (root, pagePath) => ({
-    L: Len, fmt: fmtEn, site, data, languages, allLanguages: allLangs, buildDate, stamp, pagePath, root,
+    L: Len, fmt: fmtEn, site, data, languages, allLanguages: allLangs, buildDate, today, stamp, pagePath, root,
     link: (p) => `${root}${languages.some((l) => l.code === 'en') ? 'en' : languages[0].code}/${p}`,
     asset: (n) => `${root}assets/${n}`,
     issueUrl: (kind, title) => `${site.repo_url}/issues/new?template=${ISSUE_TEMPLATES[kind]}&title=${encodeURIComponent(title)}`,
@@ -240,6 +274,7 @@ export function build(opts = {}, env = process.env) {
 
   const report = {
     built: buildDate,
+    ...(today !== buildDate ? { today } : {}),
     languages_built: languages.map((l) => l.code),
     en_missing_keys: [...I.enMissing].sort(),
     languages: Object.fromEntries(languages.map((l) => [l.code, I.report.languages[l.code]])),
@@ -260,7 +295,7 @@ function main() {
   let args;
   try { args = parseArgs(process.argv.slice(2)); } catch (e) { console.error(e.message); process.exit(2); }
   if (args.help) {
-    console.log('node build/build.mjs [--out <dir>] [--data <dir>] [--langs <a,b>] [--strict]');
+    console.log('node build/build.mjs [--out <dir>] [--data <dir>] [--langs <a,b>] [--strict] [--today <YYYY-MM-DD>]');
     return;
   }
   try {

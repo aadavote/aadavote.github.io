@@ -238,7 +238,33 @@
       "tier": "official",
       "retrieved": "2026-12-13",
       "archived_url": null
+    },
+    {
+      "id": "md-const-v-sec7",
+      "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+      "title": "Maryland Constitution, Article V, Section 7: State's Attorney holds office four years from the first Monday in January next ensuing the election",
+      "publisher": "Maryland State Archives",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
     }
   ],
-  "last_reviewed": "2026-12-13"
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Sarah R. David",
+      "src": [
+        "md4g26"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-04",
+      "src": [
+        "md-const-v-sec7"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "md-baltimore-2026-general"
+  }
 }

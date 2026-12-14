@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-diego-city",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ca-sd-charter-2025"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6",
+        "sd-cim-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "ca-sd-charter-2025"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6",
+        "sd-cim-2026"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "two_terms",
+      "src": [
+        "ca-sd-charter-2025"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Heather Ferbert",
+      "src": [
+        "sd-ca-about",
+        "sd-2024g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2024-12-10",
+      "src": [
+        "ca-sd-charter-2025",
+        "sd-2024g"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "sd-ca-about",
+        "sd-2024g"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-sd-charter-2025"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-san-diego-city-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-san-diego-city-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-diego-city-2024-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2024-03-05",
+            "src": [
+              "sd-2024p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Heather Ferbert",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 122894,
+                "src": [
+                  "sd-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Brian Maienschein",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 108264,
+                "src": [
+                  "sd-2024p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 231158,
+            "src": [
+              "sd-2024p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "registered_voters": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ca-san-diego-city-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "sd-2024g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Heather Ferbert",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 282912,
+                "src": [
+                  "sd-2024g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Brian Maienschein",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 214872,
+                "src": [
+                  "sd-2024g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 497784,
+            "src": [
+              "sd-2024g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "registered_voters": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sd-charter-2025",
+      "url": "https://www.sandiego.gov/sites/default/files/2025-02/city-of-san-diego-charter-2025-online.pdf",
+      "title": "Charter of the City of San Diego (2025 edition)",
+      "publisher": "City of San Diego, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "sd-2024g",
+      "url": "https://www.sdvote.com/content/dam/rov/en/archive/202411bull.pdf",
+      "title": "November 5, 2024 Presidential General Election: Official Results",
+      "publisher": "San Diego County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "sd-2024p",
+      "url": "https://www.sdvote.com/content/dam/rov/en/archive/Official%20Results%20202403.pdf",
+      "title": "March 5, 2024 Presidential Primary Election: Official Results",
+      "publisher": "San Diego County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "sd-ca-about",
+      "url": "https://www.sandiego.gov/city-attorney/about",
+      "title": "About the City Attorney",
+      "publisher": "City of San Diego, Office of the City Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "sd-cim-2026",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/candidate-information-manual-2026.pdf",
+      "title": "Candidate Information Manual 2026",
+      "publisher": "City of San Diego, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

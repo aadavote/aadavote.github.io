@@ -300,7 +300,33 @@
       "tier": "official",
       "retrieved": "2026-12-13",
       "archived_url": null
+    },
+    {
+      "id": "ma-mgl-12-12-term",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section12",
+      "title": "M.G.L. c. 12, section 12: district attorney serves four years beginning the first Wednesday of January after election",
+      "publisher": "Massachusetts Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
     }
   ],
-  "last_reviewed": "2026-12-13"
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Djuna Elizabeth Perkins",
+      "src": [
+        "m173608"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-06",
+      "src": [
+        "ma-mgl-12-12-term"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "ma-norfolk-2026-general"
+  }
 }

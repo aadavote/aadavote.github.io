@@ -11,7 +11,30 @@ import hashlib
 import json
 from typing import Any
 
-from .common import hostname
+from .common import REPO_ROOT, hostname
+
+# Shared with the site templates (src/templates/parts.mjs): one definition of the
+# rubric dimensions that do not apply to an office, keyed by case_scope.
+CASE_SCOPE_FILE = REPO_ROOT / "src" / "case-scope.json"
+NA_DEATH_PENALTY_STATE = "Not applicable: the death penalty is not legal in this state."
+NA_SCOPE = "Not applicable: this office prosecutes misdemeanors only."
+
+
+def load_case_scope() -> dict:
+    with open(CASE_SCOPE_FILE, "r", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def case_scope_of(jurisdiction: dict | None) -> str:
+    """The jurisdiction's case_scope, or the default when the field is absent."""
+    table = load_case_scope()
+    return (jurisdiction or {}).get("case_scope") or table["default"]
+
+
+def scope_not_applicable(jurisdiction: dict | None) -> set[str]:
+    """Rubric dimensions that do not apply to this office because of its case scope."""
+    table = load_case_scope()
+    return set(table["not_applicable"].get(case_scope_of(jurisdiction), []))
 
 
 def scoring_evidence(items: list[dict]) -> list[dict]:
@@ -58,17 +81,22 @@ def _pass_map(pass_data: Any) -> dict:
     return out
 
 
-def combine_passes(pass1: Any, pass2: Any, rubric: dict, items: list[dict], not_applicable: set[str]) -> dict:
-    """Return the `dimensions` object of a score file plus per-dimension diagnostics."""
+def combine_passes(pass1: Any, pass2: Any, rubric: dict, items: list[dict], not_applicable) -> dict:
+    """Return the `dimensions` object of a score file plus per-dimension diagnostics.
+
+    not_applicable is a set of dimension codes, or a dict from code to the
+    rationale to record. Those dimensions get no score and stay out of the composite.
+    """
     p1, p2 = _pass_map(pass1), _pass_map(pass2)
     valid_ids = {it["id"]: it for it in items}
+    reasons = not_applicable if isinstance(not_applicable, dict) else {}
     dims: dict = {}
     diag: dict = {}
     for dim in rubric["dimensions"]:
         code = dim["code"]
         if code in not_applicable:
             dims[code] = {"score": None, "na": True, "confidence": None, "evidence_ids": [],
-                          "rationale_en": "Not applicable: the death penalty is not legal in this state."}
+                          "rationale_en": reasons.get(code) or NA_DEATH_PENALTY_STATE}
             diag[code] = {"group": dim["group"], "scored": False, "diff": None, "has_ab": False, "conflict": False}
             continue
         gate = dimension_gate(items, code)

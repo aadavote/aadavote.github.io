@@ -19,7 +19,8 @@ RE_JURISDICTION_ID = re.compile(r"^[a-z]{2}-[a-z0-9-]{1,40}$")
 RE_CANDIDATE_ID = re.compile(r"^[a-z]{2}-[a-z0-9-]{1,40}-\d{4}-[a-z0-9-]+$")
 RE_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-STEPS = ("dates", "candidates", "evidence", "scores", "translate")
+# "promote" is deterministic (no model, no network) and runs first (plan-round3 3.4).
+STEPS = ("promote", "dates", "candidates", "evidence", "scores", "translate")
 
 KEY_DATE_KINDS = (
     "registration_deadline", "registration_deadline_online", "party_change_deadline",
@@ -217,6 +218,7 @@ class RunLog:
     evidence_added: list[dict] = field(default_factory=list)
     score_drafts: list[dict] = field(default_factory=list)
     translations: list[dict] = field(default_factory=list)
+    officeholder_changes: list[dict] = field(default_factory=list)
     skipped: list[dict] = field(default_factory=list)
     errors: list[dict] = field(default_factory=list)
     validation: list[dict] = field(default_factory=list)

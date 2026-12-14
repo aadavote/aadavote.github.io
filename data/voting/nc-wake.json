@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "nc-wake",
+  "election_office": {
+    "name_en": "Wake County Board of Elections",
+    "url": {
+      "v": "https://www.wake.gov/departments-government/board-elections",
+      "src": [
+        "wake-boe"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.ncsbe.gov/registering/how-register",
+      "src": [
+        "nc-register"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://vt.ncsbe.gov/RegLkup/",
+      "src": [
+        "nc-lookup"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.wake.gov/departments-government/board-elections/data-reports/past-election-results",
+      "src": [
+        "wake-results"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "nc-register"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "nc-register"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "nc-register",
+      "url": "https://www.ncsbe.gov/registering/how-register",
+      "title": "How to Register",
+      "publisher": "North Carolina State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "nc-lookup",
+      "url": "https://vt.ncsbe.gov/RegLkup/",
+      "title": "Voter Search",
+      "publisher": "North Carolina State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wake-boe",
+      "url": "https://www.wake.gov/departments-government/board-elections",
+      "title": "Wake County Board of Elections",
+      "publisher": "Wake County Government",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wake-results",
+      "url": "https://www.wake.gov/departments-government/board-elections/data-reports/past-election-results",
+      "title": "Past Election Results",
+      "publisher": "Wake County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

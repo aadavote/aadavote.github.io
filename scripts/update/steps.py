@@ -1,4 +1,5 @@
-"""The five model-assisted steps of plan section 13.
+"""The steps of plan section 13: the deterministic promote step (plan-round3 3.4)
+and the five model-assisted steps.
 
 Every value the model proposes from the web is checked against a fresh fetch of the
 cited page before it is written as verified. Model output is never executed.
@@ -14,7 +15,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from . import masking, scoring
-from .common import (CANDIDATE_STATUSES, CONTEST_TYPES, DIMENSIONS, EVIDENCE_TYPES, KEY_DATE_KINDS, NOTE_CODES,
+from .common import (CANDIDATE_STATUSES, CONTEST_TYPES, DIMENSIONS, EVIDENCE_TYPES, KEY_DATE_KINDS, NOTE_CODES, RE_DATE,
                      Paths, RunLog, add_source, candidate_id, contest_id, host_allowed, hostname, sv_value)
 from .textcheck import date_appears, name_appears, normalize_text, quote_check, strip_outer_quotes, word_count
 
@@ -153,6 +154,63 @@ def _party_code(party: str) -> str | None:
     if p.upper() in PARTY_CODES:
         return p.upper()
     return "OTH"
+
+
+# ---------------------------------------------------------------- step 0: promote
+
+def _selected(jid: str, ids: list[str] | None) -> bool:
+    return not ids or any(i == jid or i.startswith(jid + "-") for i in ids)
+
+
+def step_promote(ctx: Ctx, ids: list[str] | None = None) -> None:
+    """Move an elected winner into `incumbent` once the new term has started.
+
+    Deterministic: no model call and no network. Every elections file takes part,
+    full or basic coverage, whatever its next election year. A record is promoted
+    when incumbent_elect.takes_office is verified and not later than today; the
+    winner's name and sources become the incumbent, incumbent_elect is removed and
+    last_reviewed is set to today. The PR body lists every change for a person to
+    check against the office's official page.
+    """
+    folder = ctx.paths.data_in / "elections"
+    stems = sorted(p.stem for p in folder.glob("*.json")) if folder.is_dir() else []
+    for jid in stems:
+        if not _selected(jid, ids):
+            continue
+        rel = f"elections/{jid}.json"
+        elections = ctx.paths.read_data(rel)
+        if not isinstance(elections, dict) or not isinstance(elections.get("incumbent_elect"), dict):
+            continue
+        elect = elections["incumbent_elect"]
+        name = elect.get("name") if isinstance(elect.get("name"), dict) else {}
+        start = elect.get("takes_office") if isinstance(elect.get("takes_office"), dict) else {}
+        start_v = start.get("v")
+        if start.get("status") != "verified" or not isinstance(start_v, str) or not RE_DATE.fullmatch(start_v):
+            ctx.log.skipped.append({"item": f"promote {jid}", "reason": "incumbent_elect: the start of the new term is "
+                                    "not verified; check the official page and promote by hand when it has passed"})
+            continue
+        if start_v > ctx.today:
+            continue
+        if name.get("status") != "verified" or not isinstance(name.get("v"), str) or not name["v"].strip():
+            ctx.log.manual_checks.append({"item": f"incumbent_elect {jid}", "value": name.get("v"),
+                                          "reason": "the new term has started but the winner's name is not verified; "
+                                                    "not promoted"})
+            continue
+        old = elections.get("incumbent") if isinstance(elections.get("incumbent"), dict) else {}
+        elections["incumbent"] = {
+            "name": {"v": name["v"], "src": list(name.get("src") or []), "status": "verified"},
+            "since": {"v": start_v, "src": list(start.get("src") or []), "status": "verified"},
+            "how": {"v": "elected", "src": list(name.get("src") or []), "status": "verified"},
+        }
+        del elections["incumbent_elect"]
+        elections["last_reviewed"] = ctx.today
+        ctx.log.files_written.append(ctx.paths.write_data(rel, elections))
+        by_id = {s.get("id"): s for s in elections.get("sources") or [] if isinstance(s, dict)}
+        urls = [by_id[i].get("url") for i in dict.fromkeys(list(name.get("src") or []) + list(start.get("src") or []))
+                if i in by_id]
+        ctx.log.officeholder_changes.append({
+            "jurisdiction": jid, "office": f"{office_title(ctx, jid)}, {jurisdiction_label(ctx, jid)}",
+            "old": sv_value(old.get("name")), "new": name["v"], "since": start_v, "urls": urls})
 
 
 # ---------------------------------------------------------------- step 1: dates
@@ -592,14 +650,24 @@ SCORE_SYSTEM = (
 )
 
 
-def not_applicable_dims(ctx: Ctx, jid: str, rubric: dict) -> set[str]:
+def not_applicable_dims(ctx: Ctx, jid: str, rubric: dict) -> dict[str, str]:
+    """Dimensions that are not scored for this jurisdiction, with the reason recorded for each.
+
+    Two rules: the state has no death penalty (config death_penalty_states), and
+    the office's case_scope leaves dimensions out (src/case-scope.json, shared
+    with the site templates).
+    """
+    jur = ctx.jurisdictions.get(jid, {})
+    codes = {d["code"] for d in rubric["dimensions"]}
+    out: dict[str, str] = {}
     states = ctx.config.get("death_penalty_states")
-    if states is None:
-        return set()
-    state = ctx.jurisdictions.get(jid, {}).get("state", "")
-    if state in states:
-        return set()
-    return {d["code"] for d in rubric["dimensions"] if d.get("applies") == "death_penalty_states"}
+    if states is not None and jur.get("state", "") not in states:
+        for d in rubric["dimensions"]:
+            if d.get("applies") == "death_penalty_states":
+                out[d["code"]] = scoring.NA_DEATH_PENALTY_STATE
+    for code in sorted(scoring.scope_not_applicable(jur) & codes):
+        out[code] = scoring.NA_SCOPE
+    return out
 
 
 def score_prompt(rubric: dict, items: list[dict], na: set[str]) -> str:

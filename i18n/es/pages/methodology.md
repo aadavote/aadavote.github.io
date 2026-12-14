@@ -4,7 +4,7 @@ Esta página explica qué lugares abarca la guía, de dónde provienen sus cifra
 
 ## Qué lugares se cubren
 
-La guía está organizada por jurisdicción de fiscales, es decir, el área que elige a un Fiscal de Distrito o a un funcionario equivalente. En la mayoría de los estados es un condado. En Virginia, un Fiscal de la Mancomunidad puede servir a un condado junto con ciudades independientes. En algunos estados, como Massachusetts, Georgia y Florida, un fiscal sirve a un distrito de varios condados. Las ciudades se muestran solo como información de contexto, porque los fiscales no se eligen por ciudad.
+La guía está organizada por jurisdicción de fiscales, es decir, el área que elige a un Fiscal de Distrito o a un funcionario equivalente. En la mayoría de los estados es un condado. En Virginia, un Fiscal de la Mancomunidad puede servir a un condado junto con ciudades independientes. En algunos estados, como Massachusetts, Georgia y Florida, un fiscal sirve a un distrito de varios condados. Casi todas las ciudades se muestran solo como información de contexto, porque los fiscales normalmente no se eligen por ciudad. La excepción se describe más adelante, en "Fiscales de la ciudad".
 
 Una jurisdicción se incluye si cumple cualquiera de estas dos reglas:
 
@@ -16,6 +16,12 @@ Las cifras de población provienen de las estimaciones a 5 años de la Encuesta 
 Nueva Jersey, Connecticut, Delaware, Alaska y Rhode Island no eligen fiscales locales, por lo que no están cubiertos. La página de [zonas no cubiertas](../not-covered/) explica por qué.
 
 La investigación electoral detallada comienza con las jurisdicciones más grandes y las de mayor proporción de asiático-americanos, y con los lugares donde se acerca una elección. Las demás jurisdicciones muestran las cifras del Censo, el título del cargo y los enlaces electorales del estado, con los detalles electorales marcados como datos pendientes hasta que se hayan comprobado.
+
+### Fiscales de la ciudad
+
+En algunas ciudades, los votantes eligen a un Abogado de la Ciudad (City Attorney) o a un Fiscal de la Ciudad (City Prosecutor) que procesa los delitos menores cometidos en esa ciudad. Los delitos graves allí los sigue procesando el Fiscal de Distrito (District Attorney) del condado. La guía tiene una página aparte para una ciudad así cuando dos cosas están confirmadas por fuentes oficiales: el cargo se ocupa por elección y procesa delitos menores. Además, la ciudad debe estar en la lista de lugares descrita arriba, con al menos 25 000 residentes, de los cuales al menos el 10 % son solo asiáticos. No se incluyen los abogados de ciudad electos que se ocupan únicamente de asuntos civiles.
+
+Una página de ciudad muestra la elección de la ciudad y un resumen de la elección del condado, porque los votantes de esa ciudad votan en ambas. Las cifras de población y de votantes elegibles corresponden a la ciudad. Su calendario incluye las fechas de ambas elecciones.
 
 ### Guía completa e información básica
 
@@ -105,6 +111,7 @@ El índice ubica a los candidatos en una escala de 1 (enfoque más indulgente) a
 - Se buscan los mismos tipos de fuentes para todos los candidatos de una contienda.
 - Las evaluaciones en borrador se preparan con ayuda de un proceso automatizado y nunca se muestran como números. Aparecen como "evaluación pendiente de revisión" hasta que un encargado del mantenimiento haya comprobado todas las pruebas.
 - Los candidatos y los lectores pueden informar de errores y enviar fuentes mediante el enlace de cada ficha de candidato.
+- Los fiscales de la ciudad se ocupan solo de delitos menores. Para esos cargos, el índice omite dos temas que surgen únicamente en casos de delitos graves: la pena de muerte y el traslado de menores a un tribunal de adultos.
 
 {{rubric}}
 

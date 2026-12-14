@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-redondo-beach-city",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Joy Ford",
+      "src": [
+        "ca-rb-ca-about"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "ca-rb-ca-about"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2025,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-redondo-beach-city-2025-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2025-03-04",
+            "src": [
+              "rb-2025",
+              "ca-rb-ca-about"
+            ],
+            "status": "verified"
+          },
+          "system": "rcv",
+          "candidates": [
+            {
+              "name": "Joy Ford",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 8226,
+                "src": [
+                  "rb-cert-2025"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Steve Colin",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 2503,
+                "src": [
+                  "rb-cert-2025"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 10729,
+            "src": [
+              "rb-cert-2025"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 11244,
+            "src": [
+              "rb-cert-2025"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 49491,
+            "src": [
+              "rb-cert-2025"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": true,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-rb-ca-about",
+      "url": "https://www.redondo.org/departments/city_attorney/about_the_city_attorney.php",
+      "title": "About the City Attorney",
+      "publisher": "City of Redondo Beach",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "rb-2025",
+      "url": "https://redondo.org/departments/city_clerk/elections/local_election-_march_2025.php",
+      "title": "General Municipal Election - March 4, 2025",
+      "publisher": "City of Redondo Beach, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "rb-cert-2025",
+      "url": "https://www.redondo.org/City%20Clerk%27s%20Office/Certified%20Results%20-%20March%204,%202025.pdf?t=202606041804250",
+      "title": "City Clerk's Certificate of Canvass: Official Election Results, General Municipal Election (March 2025)",
+      "publisher": "City of Redondo Beach, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

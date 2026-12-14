@@ -54,6 +54,16 @@ class DryRunTests(unittest.TestCase):
             evidence = json.loads((out / "evidence" / "xx-example-2027-doe-jane.json").read_text(encoding="utf-8"))
             checks = {e["quote"]: e["quote_check"] for e in evidence["items"]}
             self.assertEqual(checks["We will end the use of sentence enhancements"], "failed")
+            # plan-round3 3.4: the promote step moves a winner whose term has started into incumbent.
+            later = json.loads((out / "elections" / "xx-later.json").read_text(encoding="utf-8"))
+            self.assertNotIn("incumbent_elect", later)
+            self.assertEqual(later["incumbent"]["name"]["v"], "Lee Newcomer")
+            self.assertEqual(later["incumbent"]["since"], {"v": "2026-12-07", "src": ["s3"], "status": "verified"})
+            self.assertEqual(later["incumbent"]["how"], {"v": "elected", "src": ["s2"], "status": "verified"})
+            self.assertEqual(later["last_reviewed"], "2026-12-13")
+            self.assertIn("### Officeholder changes", body)
+            self.assertIn("`Pat Former` | `Lee Newcomer` | `2026-12-07`", body)
+            self.assertIn("`promote`", body)
         self.assertEqual(snapshot(REPO_ROOT / "data"), before_data)
         self.assertEqual(snapshot(REPO_ROOT / "i18n"), before_i18n)
 

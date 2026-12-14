@@ -261,7 +261,33 @@
       "tier": "official",
       "retrieved": "2026-12-13",
       "archived_url": null
+    },
+    {
+      "id": "mn-stat-382-01-term",
+      "url": "https://www.revisor.mn.gov/statutes/cite/382.01",
+      "title": "Minnesota Statutes 382.01: county attorney terms begin the first Monday in January next succeeding the election",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
     }
   ],
-  "last_reviewed": "2026-12-13"
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Cedrick Frazier",
+      "src": [
+        "mn26"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-04",
+      "src": [
+        "mn-stat-382-01-term"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "mn-hennepin-2026-general"
+  }
 }

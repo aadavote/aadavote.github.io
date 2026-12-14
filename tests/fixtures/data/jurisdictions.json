@@ -470,6 +470,69 @@
           "archived_url": null
         }
       ]
+    },
+    {
+      "id": "xx-harbor-point-city",
+      "state": "XX",
+      "name_en": "Harbor Point",
+      "display_name_en": "City of Harbor Point",
+      "office_title_code": "city_attorney",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "xx-alpha",
+      "place": {
+        "geoid": "9910002",
+        "name_en": "Harbor Point"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99001",
+          "name_en": "Alpha County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 8,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 150000,
+        "asian_alone": 36000,
+        "asian_alone_share": 0.24,
+        "asian_aoic": 41000,
+        "asian_aoic_share": 0.2733,
+        "cvap_total": 98000,
+        "asian_cvap": 21000,
+        "asian_cvap_moe": 900,
+        "asian_cvap_share": 0.2143
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://cityhall.example.org/harbor-point/charter",
+          "title": "City Charter, Article on the City Attorney",
+          "publisher": "City of Harbor Point",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
     }
   ]
 }

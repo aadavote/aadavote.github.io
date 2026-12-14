@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "oh-franklin",
+  "election_office": {
+    "name_en": "Franklin County Board of Elections",
+    "url": {
+      "v": "https://vote.franklincountyohio.gov/",
+      "src": [
+        "fr-info"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-614-525-3100",
+      "src": [
+        "fr-info"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://vote.franklincountyohio.gov/voters/register-to-vote",
+      "src": [
+        "fr-info"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": "https://vote.franklincountyohio.gov/voters/find-my-polling-location",
+      "src": [
+        "fr-info"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://vote.franklincountyohio.gov/voters/absentee-and-early-voting",
+      "src": [
+        "fr-abs"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://vote.franklincountyohio.gov/voters/absentee-and-early-voting",
+      "src": [
+        "fr-abs"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://vote.franklincountyohio.gov/election-info/2024",
+      "src": [
+        "fr-info"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "fr-abs"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "fr-abs"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "fr-abs"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "fr-info",
+      "url": "https://vote.franklincountyohio.gov/election-info/2024",
+      "title": "2024 - Franklin County Board of Elections",
+      "publisher": "Franklin County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "fr-abs",
+      "url": "https://vote.franklincountyohio.gov/voters/absentee-and-early-voting",
+      "title": "Absentee and Early Voting",
+      "publisher": "Franklin County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ut-salt-lake",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Sim Gill",
+      "src": [
+        "slco-da-bio"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "slco-da-bio"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ut-salt-lake-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "slco-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sim Gill",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 245053,
+                "src": [
+                  "slco-2026g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Kent Davis",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 136653,
+                "src": [
+                  "slco-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 381706,
+            "src": [
+              "slco-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "slco-2026g",
+      "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf",
+      "title": "Final Official Election Results, 2026 General Election (canvass documents; county clerk certification, report dated 11/17/2026)",
+      "publisher": "Salt Lake County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "slco-da-bio",
+      "url": "https://www.saltlakecounty.gov/district-attorney/district-attorney-sim-gill/",
+      "title": "District Attorney Sim Gill",
+      "publisher": "Salt Lake County District Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

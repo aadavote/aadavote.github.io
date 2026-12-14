@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-seattle-city",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "wa-sea-clerk-terms"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "wa-rcw-29a-52"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "wa-rcw-29a-36-170",
+        "wa-rcw-29a-52"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "wa-rcw-29a-52"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Erika Evans",
+      "src": [
+        "wa-sea-clerk-terms",
+        "king-2025g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "wa-sea-clerk-terms",
+        "king-2025g"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2029,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "wa-seattle-city-2029-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "wa-seattle-city-2029-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2025,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-seattle-city-2025-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2025-08-05",
+            "src": [
+              "king-2025p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Erika Evans",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 106254,
+                "src": [
+                  "king-2025p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Ann Davison",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 63587,
+                "src": [
+                  "king-2025p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Rory O'Sullivan",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10973,
+                "src": [
+                  "king-2025p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Nathan Rouse",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 9073,
+                "src": [
+                  "king-2025p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 198071,
+            "src": [
+              "king-2025p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 501438,
+            "src": [
+              "king-2025p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "wa-seattle-city-2025-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2025-11-04",
+            "src": [
+              "king-2025g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Erika Evans",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 178470,
+                "src": [
+                  "king-2025g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Ann Davison",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 87886,
+                "src": [
+                  "king-2025g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 280375,
+            "src": [
+              "king-2025g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 505393,
+            "src": [
+              "king-2025g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "king-2025g",
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2025/11/2025nov-results-final.pdf?rev=a66e093e25c24c11b61e08c49ad00495&hash=C26251B388BCE79FDF2F536A3A2933D1",
+      "title": "November 4, 2025 General Election: Official Final Election Results",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "king-2025p",
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2025/08/2025aug-results-final.pdf?rev=03ac18b8a5c64b839353d0968292f205&hash=D5C32FC300361C7E0BE1615AE101AE71",
+      "title": "August 5, 2025 Primary Election: Official Final Election Results",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wa-rcw-29a-36-170",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=29A.36.170",
+      "title": "RCW 29A.36.170: Top two candidates qualified for general election",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wa-rcw-29a-52",
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=29a.52&full=true",
+      "title": "Chapter 29A.52 RCW: Primaries and elections (RCW 29A.52.210, 29A.52.220, 29A.52.231)",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sea-clerk-terms",
+      "url": "https://www.seattle.gov/city-clerk/agendas-and-legislative-resources/terms-of-office-for-elected-officials",
+      "title": "Terms of Office for Elected Officials",
+      "publisher": "City of Seattle, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

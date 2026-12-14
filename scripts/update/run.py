@@ -4,8 +4,9 @@ Usage:
     python scripts/update/run.py [--dry-run] [--fixtures <dir>] [--out-dir <dir>]
                                  [--only <steps>] [--ids <id,...>] [--open-pr]
 
-Steps: dates, candidates, evidence, scores, translate. With --fixtures the run is
-offline and does not need the anthropic package. --dry-run requires --out-dir and
+Steps: promote, dates, candidates, evidence, scores, translate. promote needs no
+model and no network. With --fixtures the run is offline and does not need the
+anthropic package. --dry-run requires --out-dir and
 writes nothing under data/ or i18n/. In CI, use `python -I` and --open-pr.
 """
 

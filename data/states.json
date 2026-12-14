@@ -642,9 +642,11 @@
           "status": "verified"
         },
         "polling_place_lookup": {
-          "v": null,
-          "src": [],
-          "status": "unverified"
+          "v": "https://ova.elections.il.gov/PollingPlaceLookup.aspx",
+          "src": [
+            "il-sbe"
+          ],
+          "status": "verified"
         }
       },
       "sources": [
@@ -681,7 +683,7 @@
           "title": "Illinois State Board of Elections",
           "publisher": "Illinois State Board of Elections",
           "tier": "official",
-          "retrieved": "2026-12-13",
+          "retrieved": "2026-12-14",
           "archived_url": null
         }
       ]

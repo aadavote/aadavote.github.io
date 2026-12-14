@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-clark",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "wa-rcw-36-16-020"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "wa-lawbook-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "wa-top2-faq"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "top_two",
+      "src": [
+        "wa-top2-faq"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Tony Golik",
+      "src": [
+        "cl-pa"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-clark-2026-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2026-08-04",
+            "src": [
+              "cl-2026p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Laurel Smith",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 90589,
+                "src": [
+                  "cl-2026p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "wa-clark-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "cl-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Laurel Smith",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 144142,
+                "src": [
+                  "cl-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-clark-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "cl-2022g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Tony Golik",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 125206,
+                "src": [
+                  "cl-2022g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-clark-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "cl-2018g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Tony Golik",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 133503,
+                "src": [
+                  "cl-2018g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2014,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-clark-2014-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2014-11-04",
+            "src": [
+              "cl-2014g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Tony Golik",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 63955,
+                "src": [
+                  "cl-2014g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Josie Townsend",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 53705,
+                "src": [
+                  "cl-2014g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 117660,
+            "src": [
+              "cl-2014g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wa-lawbook-2026",
+      "url": "https://www.sos.wa.gov/sites/default/files/2026-09/2026%20Law%20Book%20-%2009222026.pdf",
+      "title": "Washington Election Law Book 2026 (RCW 29A.04.110)",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-rcw-36-16-020",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.16.020",
+      "title": "RCW 36.16.020: Term of county and precinct officers",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-top2-faq",
+      "url": "https://www.sos.wa.gov/elections/voters/helpful-information/top-two-primary-faqs-voters",
+      "title": "Top Two Primary: FAQs for Voters",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rcw-29a-60-280",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=29A.60.280",
+      "title": "RCW 29A.60.280: Term of office commences immediately after December 31 following the election (county offices)",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-2026g",
+      "url": "https://clark.wa.gov/sites/default/files/media/document/2026-11/final_report-11-24-2026_11-44-09_am.pdf",
+      "title": "Final Report, November 3, 2026 General and Special Election (Official Results)",
+      "publisher": "Clark County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-2026p",
+      "url": "https://clark.wa.gov/sites/default/files/media/document/2026-08/final_report-8-18-2026_11-29-04_am.pdf",
+      "title": "Final Report, August 4, 2026 Primary and Special Election (Official Results)",
+      "publisher": "Clark County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-2022g",
+      "url": "https://clark.wa.gov/sites/default/files/2022-11/Final%20Report-11-29-2022%2002-33-05%20PM.pdf",
+      "title": "Final Report, November 8, 2022 General and Special Election (Official Results)",
+      "publisher": "Clark County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-pa",
+      "url": "https://clark.wa.gov/prosecuting-attorney",
+      "title": "Prosecuting Attorney",
+      "publisher": "Clark County, Washington",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-2018g",
+      "url": "https://results.vote.wa.gov/results/20181106/clark/",
+      "title": "Clark County Auditor | Elections | November 6, 2018 General Election (certified 11/27/2018)",
+      "publisher": "Washington Secretary of State, results for Clark County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "cl-2014g",
+      "url": "https://results.vote.wa.gov/results/20141104/clark",
+      "title": "Clark County Auditor | Elections | November 4, 2014 General Election (certified 11/25/2014)",
+      "publisher": "Washington Secretary of State, results for Clark County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Laurel Smith",
+      "src": [
+        "cl-2026g"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-01",
+      "src": [
+        "rcw-29a-60-280"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "wa-clark-2026-general"
+  }
+}

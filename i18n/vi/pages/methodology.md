@@ -4,7 +4,7 @@ Trang này giải thích hướng dẫn đề cập đến những địa phươ
 
 ## Những địa phương nào được đề cập
 
-Hướng dẫn được tổ chức theo khu vực tài phán của công tố viên, tức là khu vực bầu ra một Biện lý Quận hoặc viên chức tương đương. Ở hầu hết các tiểu bang, đó là một hạt. Tại Virginia, một Biện lý Khối Thịnh vượng chung có thể phục vụ một hạt cùng với các thành phố độc lập. Ở một số tiểu bang, như Massachusetts, Georgia và Florida, một công tố viên phục vụ một quận gồm nhiều hạt. Các thành phố chỉ được hiển thị làm thông tin nền, vì công tố viên không được bầu theo thành phố.
+Hướng dẫn được tổ chức theo khu vực tài phán của công tố viên, tức là khu vực bầu ra một Biện lý Quận hoặc viên chức tương đương. Ở hầu hết các tiểu bang, đó là một hạt. Tại Virginia, một Biện lý Khối Thịnh vượng chung có thể phục vụ một hạt cùng với các thành phố độc lập. Ở một số tiểu bang, như Massachusetts, Georgia và Florida, một công tố viên phục vụ một quận gồm nhiều hạt. Phần lớn các thành phố chỉ được hiển thị làm thông tin nền, vì công tố viên thường không được bầu theo thành phố. Trường hợp ngoại lệ được mô tả bên dưới, trong mục "Công tố viên thành phố".
 
 Một khu vực tài phán được đưa vào nếu đáp ứng một trong hai quy tắc:
 
@@ -16,6 +16,12 @@ Số liệu dân số lấy từ các ước tính 5 năm của Khảo sát Cộ
 New Jersey, Connecticut, Delaware, Alaska và Rhode Island không bầu công tố viên địa phương, vì vậy không được đề cập. Trang [các khu vực không được đề cập](../not-covered/) giải thích lý do.
 
 Việc nghiên cứu chi tiết về bầu cử bắt đầu với các khu vực tài phán lớn nhất và những nơi có tỷ lệ người Mỹ gốc Á cao nhất, cũng như những nơi sắp có bầu cử. Các khu vực tài phán khác hiển thị số liệu điều tra dân số, tên chức vụ và các liên kết bầu cử của tiểu bang, còn thông tin chi tiết về bầu cử được đánh dấu là dữ liệu đang chờ cập nhật cho đến khi được kiểm tra.
+
+### Công tố viên thành phố
+
+Ở một số thành phố, cử tri bầu một Luật sư Thành phố (City Attorney) hoặc Công tố viên Thành phố (City Prosecutor) truy tố các tội nhẹ xảy ra tại thành phố đó. Các trọng tội ở đó vẫn do Biện lý Quận (District Attorney) của hạt truy tố. Hướng dẫn có một trang riêng cho thành phố như vậy khi hai điều được xác nhận từ nguồn chính thức: chức vụ này được lấp bằng bầu cử, và chức vụ này truy tố các tội nhẹ. Thành phố cũng phải nằm trong danh sách các địa phương đã mô tả ở trên, với ít nhất 25.000 cư dân, trong đó ít nhất 10% thuộc nhóm chỉ riêng gốc Á. Các luật sư thành phố do dân bầu nhưng chỉ xử lý các vấn đề dân sự thì không được đưa vào.
+
+Trang thành phố hiển thị cuộc bầu cử của thành phố và phần tóm tắt cuộc bầu cử của hạt, vì cử tri thành phố bỏ phiếu ở cả hai. Số liệu dân số và cử tri hội đủ điều kiện là của thành phố. Nguồn cấp lịch của trang gồm ngày của cả hai cuộc bầu cử.
 
 ### Hướng dẫn đầy đủ và thông tin cơ bản
 
@@ -105,6 +111,7 @@ Chỉ số đặt các ứng cử viên trên một thang điểm từ 1 (cách 
 - Cùng các loại nguồn được tìm kiếm cho mọi ứng cử viên trong một cuộc tranh cử.
 - Các đánh giá bản nháp được chuẩn bị với sự hỗ trợ của một quy trình tự động và không bao giờ được hiển thị dưới dạng số. Chúng xuất hiện là "đánh giá đang chờ xem xét" cho đến khi một người bảo trì đã kiểm tra mọi bằng chứng.
 - Ứng cử viên và người đọc có thể báo lỗi và gửi nguồn qua liên kết trên mỗi thẻ ứng cử viên.
+- Công tố viên thành phố chỉ xử lý các tội nhẹ. Đối với các chức vụ này, chỉ số bỏ qua hai chủ đề chỉ phát sinh trong các vụ trọng tội: án tử hình và việc chuyển trẻ vị thành niên sang tòa án dành cho người lớn.
 
 {{rubric}}
 

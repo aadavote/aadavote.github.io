@@ -107,6 +107,19 @@ export function loadData(dataDir) {
     if (statesFile && !(statesFile.states || {})[j.state]) warn(`${j.id}: state ${j.state} not in states.json`);
   }
 
+  // City prosecutor records (plan-round3 2.3) and the county-level record each
+  // one belongs to. A city whose parent is missing is still built, without the
+  // county summary and the county dates in its feed.
+  const byIdMap = new Map(list.map((j) => [j.id, j]));
+  const citiesByParent = new Map();
+  for (const j of list) {
+    if (j.unit_type !== 'city') continue;
+    const parent = byIdMap.get(j.parent_id);
+    if (!parent || parent.unit_type === 'city') { warn(`${j.id}: parent_id ${JSON.stringify(j.parent_id)} is not a county-level jurisdiction; county summary left out`); continue; }
+    if (!citiesByParent.has(parent.id)) citiesByParent.set(parent.id, []);
+    citiesByParent.get(parent.id).push(j);
+  }
+
   return {
     acs: jur.acs || null,
     jurisdictions: list,
@@ -117,6 +130,7 @@ export function loadData(dataDir) {
       .filter((x) => x && typeof x === 'object' && x.name_en),
     rubric,
     elections, voting, candidates, evidence, scores,
+    byId: byIdMap, citiesByParent,
     warnings,
   };
 }

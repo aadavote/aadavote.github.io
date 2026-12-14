@@ -6,7 +6,8 @@
     "states.<XX>.default = null means the state uses districts or circuits; every qualifying county there must be listed explicitly, otherwise its structure is written as unverified.",
     "tz null at state level marks a state with more than one time zone; tz_by_county must then cover each qualifying county.",
     "appointed_offices lists local prosecutor offices that are filled by appointment, not by election. Their counties are left out of data/jurisdictions.json and written to the jurisdictions array of data/excluded.json.",
-    "skip_counties lists counties that belong to no prosecutor jurisdiction in this guide. They are dropped before grouping and appear in neither output file."
+    "skip_counties lists counties that belong to no prosecutor jurisdiction in this guide. They are dropped before grouping and appear in neither output file.",
+    "city_offices lists elected city prosecutors that passed the plan-round3 2.2 screen (docs/data-notes/round3-city-screen.md). Each entry becomes a record with unit_type city, placed after every county-level record and built from the whole place (summary level 160); parent_id names the county-level jurisdiction that holds most of the city's residents."
   ],
   "sources": [
     {
@@ -43,6 +44,78 @@
       "publisher": "California Legislative Information",
       "tier": "official",
       "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-la-cao-about",
+      "url": "https://cityattorney.lacity.gov/about",
+      "title": "About - LA City Attorney's Office",
+      "publisher": "Office of the Los Angeles City Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-la-cf-26-0489",
+      "url": "https://cityclerk.lacity.org/onlinedocs/2026/26-0489_misc_pc_CA_4-30-26.pdf",
+      "title": "Re: Possible Charter Changes to the Structure of the City Attorney's Office (Council File 26-0489)",
+      "publisher": "Office of the Los Angeles City Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-lada-faq",
+      "url": "https://da.lacounty.gov/about/office-faqs?zoom_highlight=DO",
+      "title": "Office FAQs",
+      "publisher": "Los Angeles County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-lb-cp-reso-2026",
+      "url": "https://longbeach.gov/globalassets/city-clerk/media-library/documents/elections/2026/appointment-of-doug-haubert-to-the-office-of-city-prosecutor",
+      "title": "Resolution providing for the appointment of Douglas P. Haubert to the office of City Prosecutor",
+      "publisher": "City of Long Beach, City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-lb-fy27-cp",
+      "url": "https://www.longbeach.gov/globalassets/finance/media-library/documents/city-budget-and-finances/budget/budget-documents/fy-27-proposed-budget/16-city-prosecutor",
+      "title": "FY 27 Proposed Budget: City Prosecutor",
+      "publisher": "City of Long Beach",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-rb-ca-about",
+      "url": "https://www.redondo.org/departments/city_attorney/about_the_city_attorney.php",
+      "title": "About the City Attorney",
+      "publisher": "City of Redondo Beach",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sd-charter-2025",
+      "url": "https://www.sandiego.gov/sites/default/files/2025-02/city-of-san-diego-charter-2025-online.pdf",
+      "title": "Charter of the City of San Diego (2025 edition)",
+      "publisher": "City of San Diego, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sd-iba-23-28",
+      "url": "https://www.sandiego.gov/sites/default/files/23-28_initial_review_of_ballot_measure_to_divide_the_city_attorneys_office.pdf",
+      "title": "IBA Report 23-28: Initial Analysis of a Ballot Proposal to Divide the City Attorney's Office",
+      "publisher": "City of San Diego, Office of the Independent Budget Analyst",
+      "tier": "official",
+      "retrieved": "2026-12-14",
       "archived_url": null
     },
     {
@@ -331,6 +404,33 @@
       "publisher": "Washington State Legislature",
       "tier": "official",
       "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sea-archives-ca",
+      "url": "https://www.seattle.gov/city-archives/seattle-facts/city-officials/corporation-counselcity-attorney/history",
+      "title": "History of the Office of City Attorney/Corporation Counsel",
+      "publisher": "Seattle Municipal Archives",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sea-cao-about",
+      "url": "https://www.seattle.gov/cityattorney/about-us",
+      "title": "About Us - Seattle City Attorney's Office",
+      "publisher": "City of Seattle",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sea-clerk-terms",
+      "url": "https://www.seattle.gov/city-clerk/agendas-and-legislative-resources/terms-of-office-for-elected-officials",
+      "title": "Terms of Office for Elected Officials",
+      "publisher": "City of Seattle, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
       "archived_url": null
     },
     {
@@ -1138,6 +1238,78 @@
       "state": "RI",
       "reason_code": "statewide_prosecution",
       "source_id": "ri-ag-criminal"
+    }
+  ],
+  "city_offices": [
+    {
+      "id": "ca-los-angeles-city",
+      "state": "CA",
+      "place_geoid": "0644000",
+      "name_en": "Los Angeles",
+      "display_name_en": "City of Los Angeles",
+      "office_title_code": "city_attorney",
+      "parent_id": "ca-los-angeles",
+      "src": [
+        "ca-la-cao-about",
+        "ca-la-cf-26-0489",
+        "ca-lada-faq"
+      ]
+    },
+    {
+      "id": "ca-san-diego-city",
+      "state": "CA",
+      "place_geoid": "0666000",
+      "name_en": "San Diego",
+      "display_name_en": "City of San Diego",
+      "office_title_code": "city_attorney",
+      "parent_id": "ca-san-diego",
+      "src": [
+        "ca-sd-charter-2025",
+        "ca-sd-iba-23-28"
+      ]
+    },
+    {
+      "id": "wa-seattle-city",
+      "state": "WA",
+      "place_geoid": "5363000",
+      "name_en": "Seattle",
+      "display_name_en": "City of Seattle",
+      "office_title_code": "city_attorney",
+      "parent_id": "wa-king",
+      "src": [
+        "wa-sea-clerk-terms",
+        "wa-sea-archives-ca",
+        "wa-sea-cao-about"
+      ]
+    },
+    {
+      "id": "ca-long-beach-city",
+      "state": "CA",
+      "place_geoid": "0643000",
+      "name_en": "Long Beach",
+      "display_name_en": "City of Long Beach",
+      "office_title_code": "city_prosecutor",
+      "parent_id": "ca-los-angeles",
+      "src": [
+        "ca-lb-cp-reso-2026",
+        "ca-lb-fy27-cp",
+        "ca-lada-faq",
+        "ca-sd-iba-23-28"
+      ]
+    },
+    {
+      "id": "ca-redondo-beach-city",
+      "state": "CA",
+      "place_geoid": "0660018",
+      "name_en": "Redondo Beach",
+      "display_name_en": "City of Redondo Beach",
+      "office_title_code": "city_attorney",
+      "parent_id": "ca-los-angeles",
+      "src": [
+        "ca-rb-ca-about",
+        "ca-lada-faq",
+        "ca-sd-iba-23-28"
+      ]
     }
   ]
 }

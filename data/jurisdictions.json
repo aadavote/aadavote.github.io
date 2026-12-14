@@ -8229,6 +8229,421 @@
           "archived_url": null
         }
       ]
+    },
+    {
+      "id": "ca-los-angeles-city",
+      "state": "CA",
+      "name_en": "Los Angeles",
+      "display_name_en": "City of Los Angeles",
+      "office_title_code": "city_attorney",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "ca-los-angeles",
+      "place": {
+        "geoid": "0644000",
+        "name_en": "Los Angeles"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "06037",
+          "name_en": "Los Angeles County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "ca-la-cao-about",
+          "ca-la-cf-26-0489",
+          "ca-lada-faq"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 103,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 3857263,
+        "asian_alone": 468443,
+        "asian_alone_share": 0.1214,
+        "asian_aoic": 551167,
+        "asian_aoic_share": 0.1429,
+        "cvap_total": 2474305,
+        "asian_cvap": 313467,
+        "asian_cvap_moe": 4199,
+        "asian_cvap_share": 0.1267
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "ca-la-cao-about",
+          "url": "https://cityattorney.lacity.gov/about",
+          "title": "About - LA City Attorney's Office",
+          "publisher": "Office of the Los Angeles City Attorney",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-la-cf-26-0489",
+          "url": "https://cityclerk.lacity.org/onlinedocs/2026/26-0489_misc_pc_CA_4-30-26.pdf",
+          "title": "Re: Possible Charter Changes to the Structure of the City Attorney's Office (Council File 26-0489)",
+          "publisher": "Office of the Los Angeles City Attorney",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-lada-faq",
+          "url": "https://da.lacounty.gov/about/office-faqs?zoom_highlight=DO",
+          "title": "Office FAQs",
+          "publisher": "Los Angeles County District Attorney's Office",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "ca-san-diego-city",
+      "state": "CA",
+      "name_en": "San Diego",
+      "display_name_en": "City of San Diego",
+      "office_title_code": "city_attorney",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "ca-san-diego",
+      "place": {
+        "geoid": "0666000",
+        "name_en": "San Diego"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "06073",
+          "name_en": "San Diego County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "ca-sd-charter-2025",
+          "ca-sd-iba-23-28"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 104,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 1389526,
+        "asian_alone": 244686,
+        "asian_alone_share": 0.1761,
+        "asian_aoic": 294784,
+        "asian_aoic_share": 0.2121,
+        "cvap_total": 997704,
+        "asian_cvap": 157923,
+        "asian_cvap_moe": 2997,
+        "asian_cvap_share": 0.1583
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "ca-sd-charter-2025",
+          "url": "https://www.sandiego.gov/sites/default/files/2025-02/city-of-san-diego-charter-2025-online.pdf",
+          "title": "Charter of the City of San Diego (2025 edition)",
+          "publisher": "City of San Diego, Office of the City Clerk",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sd-iba-23-28",
+          "url": "https://www.sandiego.gov/sites/default/files/23-28_initial_review_of_ballot_measure_to_divide_the_city_attorneys_office.pdf",
+          "title": "IBA Report 23-28: Initial Analysis of a Ballot Proposal to Divide the City Attorney's Office",
+          "publisher": "City of San Diego, Office of the Independent Budget Analyst",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "wa-seattle-city",
+      "state": "WA",
+      "name_en": "Seattle",
+      "display_name_en": "City of Seattle",
+      "office_title_code": "city_attorney",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "wa-king",
+      "place": {
+        "geoid": "5363000",
+        "name_en": "Seattle"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "53033",
+          "name_en": "King County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "wa-sea-clerk-terms",
+          "wa-sea-archives-ca",
+          "wa-sea-cao-about"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 105,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 754195,
+        "asian_alone": 133100,
+        "asian_alone_share": 0.1765,
+        "asian_aoic": 166117,
+        "asian_aoic_share": 0.2203,
+        "cvap_total": 571618,
+        "asian_cvap": 77219,
+        "asian_cvap_moe": 2208,
+        "asian_cvap_share": 0.1351
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "wa-sea-clerk-terms",
+          "url": "https://www.seattle.gov/city-clerk/agendas-and-legislative-resources/terms-of-office-for-elected-officials",
+          "title": "Terms of Office for Elected Officials",
+          "publisher": "City of Seattle, Office of the City Clerk",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "wa-sea-archives-ca",
+          "url": "https://www.seattle.gov/city-archives/seattle-facts/city-officials/corporation-counselcity-attorney/history",
+          "title": "History of the Office of City Attorney/Corporation Counsel",
+          "publisher": "Seattle Municipal Archives",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "wa-sea-cao-about",
+          "url": "https://www.seattle.gov/cityattorney/about-us",
+          "title": "About Us - Seattle City Attorney's Office",
+          "publisher": "City of Seattle",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "ca-long-beach-city",
+      "state": "CA",
+      "name_en": "Long Beach",
+      "display_name_en": "City of Long Beach",
+      "office_title_code": "city_prosecutor",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "ca-los-angeles",
+      "place": {
+        "geoid": "0643000",
+        "name_en": "Long Beach"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "06037",
+          "name_en": "Los Angeles County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "ca-lb-cp-reso-2026",
+          "ca-lb-fy27-cp",
+          "ca-lada-faq",
+          "ca-sd-iba-23-28"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 106,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 455548,
+        "asian_alone": 59723,
+        "asian_alone_share": 0.1311,
+        "asian_aoic": 71417,
+        "asian_aoic_share": 0.1568,
+        "cvap_total": 312342,
+        "asian_cvap": 42346,
+        "asian_cvap_moe": 1601,
+        "asian_cvap_share": 0.1356
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "ca-lb-cp-reso-2026",
+          "url": "https://longbeach.gov/globalassets/city-clerk/media-library/documents/elections/2026/appointment-of-doug-haubert-to-the-office-of-city-prosecutor",
+          "title": "Resolution providing for the appointment of Douglas P. Haubert to the office of City Prosecutor",
+          "publisher": "City of Long Beach, City Clerk",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-lb-fy27-cp",
+          "url": "https://www.longbeach.gov/globalassets/finance/media-library/documents/city-budget-and-finances/budget/budget-documents/fy-27-proposed-budget/16-city-prosecutor",
+          "title": "FY 27 Proposed Budget: City Prosecutor",
+          "publisher": "City of Long Beach",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-lada-faq",
+          "url": "https://da.lacounty.gov/about/office-faqs?zoom_highlight=DO",
+          "title": "Office FAQs",
+          "publisher": "Los Angeles County District Attorney's Office",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sd-iba-23-28",
+          "url": "https://www.sandiego.gov/sites/default/files/23-28_initial_review_of_ballot_measure_to_divide_the_city_attorneys_office.pdf",
+          "title": "IBA Report 23-28: Initial Analysis of a Ballot Proposal to Divide the City Attorney's Office",
+          "publisher": "City of San Diego, Office of the Independent Budget Analyst",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "ca-redondo-beach-city",
+      "state": "CA",
+      "name_en": "Redondo Beach",
+      "display_name_en": "City of Redondo Beach",
+      "office_title_code": "city_attorney",
+      "unit_type": "city",
+      "case_scope": "misdemeanor_only",
+      "parent_id": "ca-los-angeles",
+      "place": {
+        "geoid": "0660018",
+        "name_en": "Redondo Beach"
+      },
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "06037",
+          "name_en": "Los Angeles County"
+        }
+      ],
+      "structure": {
+        "v": "city",
+        "src": [
+          "ca-rb-ca-about",
+          "ca-lada-faq",
+          "ca-sd-iba-23-28"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "city_prosecutor",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": null,
+        "rank": 107,
+        "phase1": false,
+        "research_pkg": null
+      },
+      "census": {
+        "total_pop": 69291,
+        "asian_alone": 12291,
+        "asian_alone_share": 0.1774,
+        "asian_aoic": 16137,
+        "asian_aoic_share": 0.2329,
+        "cvap_total": 49801,
+        "asian_cvap": 7733,
+        "asian_cvap_moe": 695,
+        "asian_cvap_share": 0.1553
+      },
+      "major_city": null,
+      "places": [],
+      "sources": [
+        {
+          "id": "ca-rb-ca-about",
+          "url": "https://www.redondo.org/departments/city_attorney/about_the_city_attorney.php",
+          "title": "About the City Attorney",
+          "publisher": "City of Redondo Beach",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-lada-faq",
+          "url": "https://da.lacounty.gov/about/office-faqs?zoom_highlight=DO",
+          "title": "Office FAQs",
+          "publisher": "Los Angeles County District Attorney's Office",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sd-iba-23-28",
+          "url": "https://www.sandiego.gov/sites/default/files/23-28_initial_review_of_ballot_measure_to_divide_the_city_attorneys_office.pdf",
+          "title": "IBA Report 23-28: Initial Analysis of a Ballot Proposal to Divide the City Attorney's Office",
+          "publisher": "City of San Diego, Office of the Independent Budget Analyst",
+          "tier": "official",
+          "retrieved": "2026-12-14",
+          "archived_url": null
+        }
+      ]
     }
   ]
 }

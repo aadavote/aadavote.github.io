@@ -180,7 +180,33 @@
       "tier": "official",
       "retrieved": "2026-12-13",
       "archived_url": null
+    },
+    {
+      "id": "tx-ag-kp0013",
+      "url": "https://www.oag.state.tx.us/sites/default/files/opinion-files/opinion/2015/kp0013.pdf",
+      "title": "Texas Attorney General Opinion KP-0013 (March 31, 2015), quoting Government Code 601.003: regular term of an elective county office begins January 1 after the general election",
+      "publisher": "Texas Attorney General",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
     }
   ],
-  "last_reviewed": "2026-12-13"
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Tiffany Burks",
+      "src": [
+        "tar-2026g"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-01",
+      "src": [
+        "tx-ag-kp0013"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "tx-tarrant-2026-general"
+  }
 }

@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "nc-wake",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "nc-gs-7a-60"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "wake-2026g"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Lorrin Freeman",
+      "src": [
+        "wake-da"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "nc-gs-7a-60"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "nc-wake-2030-primary-dem",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "nc-wake-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "nc-wake-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-03-03",
+            "src": [
+              "wake-2026p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Wiley Nickel",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 64402,
+                "src": [
+                  "wake-2026p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Sherita Walton",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 40123,
+                "src": [
+                  "wake-2026p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Melanie Shekita",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 27004,
+                "src": [
+                  "wake-2026p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "nc-wake-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "wake-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Wiley Nickel",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 391161,
+                "src": [
+                  "wake-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nc-gs-7a-60",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-60.html",
+      "title": "G.S. 7A-60 District attorneys and prosecutorial districts",
+      "publisher": "North Carolina General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wake-da",
+      "url": "https://www.ncdistrictattorney.org/district-attorney/prosecutorial-district-10/",
+      "title": "District Attorney, Prosecutorial District 10 (Wake County)",
+      "publisher": "North Carolina Conference of District Attorneys",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wake-2026p",
+      "url": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/documents/2026-03/20260303.Canvass_0.pdf",
+      "title": "Numbered Key Canvass, March 3, 2026 Primary Election (Official Results, run 03/25/26), contest 1028 District Attorney D10 - DEM",
+      "publisher": "Wake County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wake-2026g",
+      "url": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/documents/2026-11/261103.Canvass.pdf",
+      "title": "Numbered Key Canvass, November 3, 2026 General Election (Official Results, run 11/13/26), contest 1010 District Attorney D10",
+      "publisher": "Wake County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "wake-results",
+      "url": "https://www.wake.gov/departments-government/board-elections/data-reports/past-election-results",
+      "title": "Past Election Results",
+      "publisher": "Wake County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Wiley Nickel",
+      "src": [
+        "wake-2026g"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-01",
+      "src": [
+        "nc-gs-7a-60"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "nc-wake-2026-general"
+  }
+}

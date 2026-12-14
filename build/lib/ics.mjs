@@ -78,3 +78,15 @@ export function verifiedKeyDates(elections) {
   const kd = (elections && elections.next_election && elections.next_election.key_dates) || [];
   return kd.filter((k) => k && k.date && k.date.status === 'verified' && isIsoDate(k.date.v));
 }
+
+// A city feed (plan-round3 2.6): the city's events and its county's events,
+// sorted by date. On the same date the city's events come first; within one
+// group the original order is kept.
+export function mergeCityCounty(cityEvents, countyEvents) {
+  const tagged = [
+    ...cityEvents.map((ev, i) => ({ ev, g: 0, i })),
+    ...countyEvents.map((ev, i) => ({ ev, g: 1, i })),
+  ];
+  tagged.sort((a, b) => String(a.ev.date).localeCompare(String(b.ev.date)) || a.g - b.g || a.i - b.i);
+  return tagged.map((t) => t.ev);
+}

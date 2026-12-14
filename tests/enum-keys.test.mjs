@@ -11,10 +11,13 @@ const ui = JSON.parse(readFileSync(join(ROOT, 'i18n', 'en', 'ui.json'), 'utf8'))
 export const ENUMS = {
   // 5.2 jurisdictions.json
   office: ['district_attorney', 'states_attorney', 'commonwealths_attorney', 'prosecuting_attorney', 'county_attorney',
-    'criminal_district_attorney', 'state_attorney', 'district_attorney_general', 'other'],
-  unit: ['county', 'county_plus_cities', 'multi_county_district', 'consolidated_city_county'],
-  inclusion: ['jurisdiction_share', 'place_share'],
-  structure: ['single_county'],
+    'criminal_district_attorney', 'state_attorney', 'district_attorney_general', 'other',
+    // plan-round3 2.3 city records
+    'city_attorney', 'city_prosecutor'],
+  unit: ['county', 'county_plus_cities', 'multi_county_district', 'consolidated_city_county', 'city'],
+  inclusion: ['jurisdiction_share', 'place_share', 'city_prosecutor'],
+  structure: ['single_county', 'city'],
+  case_scope: ['felony_and_misdemeanor', 'misdemeanor_only'],
   // 5.1 sourced values and sources
   status: ['verified', 'secondary', 'unverified'],
   tier: ['official', 'secondary'],

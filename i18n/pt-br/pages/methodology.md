@@ -4,7 +4,7 @@ Esta página explica quais locais o guia abrange, de onde vêm os seus números,
 
 ## Quais locais são abrangidos
 
-O guia é organizado por jurisdição de promotores, a área que elege um Promotor Distrital ou autoridade equivalente. Na maioria dos estados, é um condado. Na Virgínia, um Promotor da Commonwealth pode atender a um condado junto com cidades independentes. Em alguns estados, como Massachusetts, Geórgia e Flórida, um promotor atende a um distrito de vários condados. As cidades são exibidas apenas como contexto, porque os promotores não são eleitos por cidade.
+O guia é organizado por jurisdição de promotores, a área que elege um Promotor Distrital ou autoridade equivalente. Na maioria dos estados, é um condado. Na Virgínia, um Promotor da Commonwealth pode atender a um condado junto com cidades independentes. Em alguns estados, como Massachusetts, Geórgia e Flórida, um promotor atende a um distrito de vários condados. A maioria das cidades é exibida apenas como contexto, porque os promotores normalmente não são eleitos por cidade. A exceção é descrita abaixo, em "Promotores de cidade".
 
 Uma jurisdição é incluída se atender a uma destas duas regras:
 
@@ -16,6 +16,12 @@ Os números de população vêm das estimativas de 5 anos da Pesquisa sobre a Co
 Nova Jersey, Connecticut, Delaware, Alasca e Rhode Island não elegem promotores locais, portanto não são abrangidos. A página de [áreas não abrangidas](../not-covered/) explica o motivo.
 
 A pesquisa detalhada sobre as eleições começa pelas maiores jurisdições e pelas de maior proporção de asiático-americanos, e pelos locais onde há uma eleição próxima. As demais jurisdições mostram os números do Censo, o título do cargo e os links eleitorais do estado, com os detalhes da eleição marcados como dados pendentes até serem conferidos.
+
+### Promotores de cidade
+
+Em algumas cidades, os eleitores elegem um Advogado da Cidade (City Attorney) ou um Promotor da Cidade (City Prosecutor) que processa os delitos menores cometidos nessa cidade. Os crimes graves ali continuam sendo processados pelo Promotor Distrital (District Attorney) do condado. O guia tem uma página separada para uma cidade assim quando duas coisas são confirmadas por fontes oficiais: o cargo é preenchido por eleição e processa delitos menores. A cidade também deve constar da lista de locais descrita acima, com pelo menos 25.000 moradores, dos quais pelo menos 10% são somente asiáticos. Advogados de cidade eleitos que cuidam apenas de assuntos cíveis não são incluídos.
+
+A página de uma cidade mostra a eleição da cidade e um resumo da eleição do condado, porque os eleitores dessa cidade votam nas duas. Os números de população e de eleitores elegíveis referem-se à cidade. O feed de calendário da página traz as datas das duas eleições.
 
 ### Guia completo e informações básicas
 
@@ -105,6 +111,7 @@ O índice situa os candidatos em uma escala de 1 (abordagem mais branda) a 5 (ab
 - Os mesmos tipos de fonte são pesquisados para todos os candidatos de uma disputa.
 - As avaliações em rascunho são preparadas com a ajuda de um processo automatizado e nunca são exibidas como números. Elas aparecem como "avaliação pendente de revisão" até que um mantenedor tenha conferido cada evidência.
 - Candidatos e leitores podem informar erros e enviar fontes pelo link de cada cartão de candidato.
+- Os promotores de cidade cuidam apenas de delitos menores. Para esses cargos, o índice deixa de fora dois temas que surgem apenas em casos de crimes graves: a pena de morte e a transferência de menores para o tribunal de adultos.
 
 {{rubric}}
 

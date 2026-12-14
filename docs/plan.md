@@ -1054,3 +1054,4 @@ lead 评审集成结果后作出以下决定。与前文不一致时以本节为
 10. **纠错表单文件名** 为 `.github/ISSUE_TEMPLATE/data-error.yml` 和 `translation-error.yml`。
 11. **所有者已确认（2026-12-13）。** `hi-maui` 退出名单；第一阶段的印度语言为 Hindi、Bengali、Punjabi、Gujarati、Urdu，Telugu 和 Tamil 放到第二阶段；站名为 “District Attorney Election Guide”；代码采用 MIT 许可证，内容采用 CC BY 4.0，版权方写项目名。
 12. **第二轮方案。** 第二轮（改名为 “Asian American DA Vote Guide”、网址 `https://aadavote.github.io/`、新增六种语言、32 个选区的核实、其余选区的 light pass）见 `docs/plan-round2.md`，与本文件不一致时以该文件为准。
+13. **第三轮方案。** 第三轮（选举产生的市检察官、20 个待补选区的 light pass、候任者记录 `incumbent_elect`）见 `docs/plan-round3.md`，与本文件和 `docs/plan-round2.md` 不一致时以该文件为准。

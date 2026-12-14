@@ -183,7 +183,33 @@
       "tier": "official",
       "retrieved": "2026-12-13",
       "archived_url": null
+    },
+    {
+      "id": "wa-rcw-29a-60-280",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=29A.60.280",
+      "title": "RCW 29A.60.280: Term of office commences immediately after December 31 following the election (county offices)",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
     }
   ],
-  "last_reviewed": "2026-12-13"
+  "last_reviewed": "2026-12-14",
+  "incumbent_elect": {
+    "name": {
+      "v": "Coreen Schnepf",
+      "src": [
+        "pie-2026g"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-01",
+      "src": [
+        "wa-rcw-29a-60-280"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "wa-pierce-2026-general"
+  }
 }

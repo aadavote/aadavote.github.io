@@ -3,10 +3,15 @@
 
 Usage:
   python scripts/validate_data.py [--only <kinds>] [--ids <id,...>] [--data <dir>] [--strict]
+                                  [--today <YYYY-MM-DD>]
 
 kinds: jurisdictions,states,excluded,elections,voting,candidates,evidence,scores,rubric
 Exit code 0 on pass, 1 on failure. --strict turns warnings into failures and
 adds the phase-1 file-existence check (only when "elections" is in scope).
+
+Messages come in three levels: errors, warnings and notes. Notes never fail a
+run, not even with --strict (plan-round3 3.3). --today sets the date notes are
+judged against (default: today in UTC); tests use it.
 
 Standard library only.
 """
@@ -46,13 +51,18 @@ SV_STATUS = {"verified", "secondary", "unverified"}
 # Coverage level of an elections file (plan-round2 4.2); absent means "full".
 COVERAGE = {"full", "basic"}
 SOURCE_TIER = {"official", "secondary"}
+# City prosecutor offices (plan-round3 2.3) use their own codes, unit type,
+# structure and inclusion rule.
+CITY_OFFICE_TITLE = {"city_attorney", "city_prosecutor"}
 OFFICE_TITLE = {"district_attorney", "states_attorney", "commonwealths_attorney",
                 "prosecuting_attorney", "county_attorney", "criminal_district_attorney",
-                "state_attorney", "district_attorney_general", "other"}
-UNIT_TYPE = {"county", "county_plus_cities", "multi_county_district", "consolidated_city_county"}
+                "state_attorney", "district_attorney_general", "other"} | CITY_OFFICE_TITLE
+UNIT_TYPE = {"county", "county_plus_cities", "multi_county_district", "consolidated_city_county", "city"}
 STRUCTURE = {"single_county", "county_plus_cities", "multi_county_district",
-             "consolidated_city_county"}
-INCLUSION_RULE = {"jurisdiction_share", "place_share"}
+             "consolidated_city_county", "city"}
+INCLUSION_RULE = {"jurisdiction_share", "place_share", "city_prosecutor"}
+# Optional jurisdiction field; absent means "felony_and_misdemeanor".
+CASE_SCOPE = {"felony_and_misdemeanor", "misdemeanor_only"}
 RESEARCH_PKG = {"west", "east", None}
 ELECTION_SYSTEM = {"partisan_primary_general", "top_two_primary", "nonpartisan_majority_primary",
                    "nonpartisan_general_only", "other"}
@@ -105,15 +115,21 @@ STATE_FIPS = {
 
 
 class Report:
-    def __init__(self):
+    def __init__(self, today=None):
         self.errors = []
         self.warnings = []
+        # Notes point at upkeep that is due; they never fail a run (plan-round3 3.3).
+        self.notes = []
+        self.today = today or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 
     def error(self, where, msg):
         self.errors.append("%s: %s" % (where, msg))
 
     def warn(self, where, msg):
         self.warnings.append("%s: %s" % (where, msg))
+
+    def note(self, where, msg):
+        self.notes.append("%s: %s" % (where, msg))
 
 
 class Ctx:
@@ -130,6 +146,9 @@ class Ctx:
 
     def warn(self, path, msg):
         self.r.warn("%s: %s" % (self.label, path) if path else self.label, msg)
+
+    def note(self, path, msg):
+        self.r.note("%s: %s" % (self.label, path) if path else self.label, msg)
 
 
 # ---- primitive checks ------------------------------------------------------
@@ -376,6 +395,7 @@ def validate_jurisdictions(report, data, label, ids_filter=None):
         return {}
     out = {}
     ranks = []
+    first_city = None
     for i, j in enumerate(arr):
         path = "jurisdictions[%d]" % i
         if not isinstance(j, dict):
@@ -392,6 +412,12 @@ def validate_jurisdictions(report, data, label, ids_filter=None):
         out[jid] = j
         rank = (j.get("priority") or {}).get("rank") if isinstance(j.get("priority"), dict) else None
         ranks.append(rank)
+        # plan-round3 2.3: city records come after every county-level record.
+        if is_city(j):
+            if first_city is None:
+                first_city = jid
+        elif first_city is not None:
+            ctx.error(path, "city records must come after all county-level records (found after %s)" % first_city)
         if ids_filter and jid not in ids_filter:
             continue
         validate_jurisdiction(ctx, j, path, jid)
@@ -401,7 +427,25 @@ def validate_jurisdictions(report, data, label, ids_filter=None):
             ctx.error("jurisdictions", "array must be sorted by priority.rank")
         if sorted(ranks) != list(range(1, len(ranks) + 1)):
             ctx.error("jurisdictions", "priority.rank must run 1..%d without gaps" % len(ranks))
+    # parent_id of a city points at a county-level record in the same state.
+    for jid, j in out.items():
+        if not is_city(j) or (ids_filter and jid not in ids_filter):
+            continue
+        parent = j.get("parent_id")
+        if not isinstance(parent, str):
+            continue
+        path = "jurisdictions[%s].parent_id" % jid
+        if parent not in out:
+            ctx.error(path, "unknown jurisdiction %r (not in jurisdictions.json)" % parent)
+        elif is_city(out[parent]):
+            ctx.error(path, "%s is a city record; parent_id must name a county-level jurisdiction" % parent)
+        elif out[parent].get("state") != j.get("state"):
+            ctx.error(path, "%s is in another state" % parent)
     return out
+
+
+def is_city(j):
+    return isinstance(j, dict) and j.get("unit_type") == "city"
 
 
 def validate_jurisdiction(ctx, j, path, jid):
@@ -423,6 +467,12 @@ def validate_jurisdiction(ctx, j, path, jid):
     if office == "other":
         need(ctx, j, path, "office_title_en", "str")
     unit = need(ctx, j, path, "unit_type", enum=UNIT_TYPE)
+    city = unit == "city"
+    if city and office in OFFICE_TITLE and office not in CITY_OFFICE_TITLE:
+        ctx.error(path + ".office_title_code", "a city record needs city_attorney or city_prosecutor")
+    if not city and office in CITY_OFFICE_TITLE:
+        ctx.error(path + ".office_title_code", "%s is only for records with unit_type city" % office)
+    validate_city_fields(ctx, j, path, city)
     if "district_name_en" not in j:
         ctx.error(path, "missing required field 'district_name_en'")
     elif j["district_name_en"] is not None and not isinstance(j["district_name_en"], str):
@@ -449,7 +499,11 @@ def validate_jurisdiction(ctx, j, path, jid):
             ctx.error(path + ".counties", "unit_type %s needs exactly one county" % unit)
         if unit in ("county_plus_cities", "multi_county_district") and len(counties) < 2:
             ctx.error(path + ".counties", "unit_type %s needs two or more member FIPS codes" % unit)
-    check_sv(jctx, j.get("structure"), path + ".structure", vc_enum(STRUCTURE))
+    structure = check_sv(jctx, j.get("structure"), path + ".structure", vc_enum(STRUCTURE))
+    if city and structure is not None and structure != "city":
+        ctx.error(path + ".structure.v", "a city record has structure 'city'")
+    if not city and structure == "city":
+        ctx.error(path + ".structure.v", "structure 'city' is only for records with unit_type city")
     tz = need(ctx, j, path, "tz", "str")
     if isinstance(tz, str) and not TZ_RE.match(tz):
         ctx.error(path + ".tz", "expected an IANA time zone such as America/New_York")
@@ -462,9 +516,25 @@ def validate_jurisdiction(ctx, j, path, jid):
             ctx.error(path + ".inclusion.qualifying_places", "must be >= 0")
         if rule == "place_share" and is_int(q) and q < 1:
             ctx.error(path + ".inclusion", "place_share needs at least one qualifying place")
+        if city and rule is not None and rule != "city_prosecutor":
+            ctx.error(path + ".inclusion.rule", "a city record is included under rule city_prosecutor")
+        if not city and rule == "city_prosecutor":
+            ctx.error(path + ".inclusion.rule", "rule city_prosecutor is only for records with unit_type city")
     pr = need(ctx, j, path, "priority", "dict")
-    if isinstance(pr, dict):
+    if isinstance(pr, dict) and city:
+        # plan-round3 2.3: tiers are defined for county-level rules only.
+        if "tier" not in pr:
+            ctx.error(path + ".priority", "missing required field 'tier'")
+        elif pr["tier"] is not None:
+            ctx.error(path + ".priority.tier", "must be null for a city record")
+        tier = None
+        if pr.get("phase1") is True:
+            ctx.error(path + ".priority.phase1", "must be false for a city record")
+        if pr.get("research_pkg") is not None:
+            ctx.error(path + ".priority.research_pkg", "must be null for a city record")
+    elif isinstance(pr, dict):
         tier = need(ctx, pr, path + ".priority", "tier", enum={1, 2, 3})
+    if isinstance(pr, dict):
         r = need(ctx, pr, path + ".priority", "rank", "int")
         if is_int(r) and r < 1:
             ctx.error(path + ".priority.rank", "must be >= 1")
@@ -494,6 +564,8 @@ def validate_jurisdiction(ctx, j, path, jid):
         need(ctx, mc, mp, "pop_total", "int")
         need(ctx, mc, mp, "pop_in_jurisdiction", "int")
     places = need(ctx, j, path, "places", "list")
+    if city and isinstance(places, list) and places:
+        ctx.error(path + ".places", "must be empty for a city record")
     if isinstance(places, list):
         if len(places) > 12:
             ctx.error(path + ".places", "at most 12 places")
@@ -514,6 +586,27 @@ def validate_jurisdiction(ctx, j, path, jid):
                 prev = pop
             if is_num(sh) and sh < 0.1 - 1e-4:
                 ctx.error(pp, "listed places need an Asian alone share >= 10%")
+
+
+def validate_city_fields(ctx, j, path, city):
+    """case_scope, parent_id and place (plan-round3 2.3)."""
+    if "case_scope" in j and j["case_scope"] not in CASE_SCOPE:
+        ctx.error(path + ".case_scope", "value %r not in %s" % (j["case_scope"], sorted(CASE_SCOPE)))
+    if not city:
+        if "parent_id" in j:
+            ctx.error(path + ".parent_id", "only city records have a parent_id")
+        return
+    if j.get("case_scope") != "misdemeanor_only":
+        ctx.error(path + ".case_scope", "a city record needs case_scope 'misdemeanor_only'")
+    parent = need(ctx, j, path, "parent_id", "str")
+    if isinstance(parent, str) and not JID_RE.match(parent):
+        ctx.error(path + ".parent_id", "malformed jurisdiction id %r" % parent)
+    place = need(ctx, j, path, "place", "dict")
+    if isinstance(place, dict):
+        g = need(ctx, place, path + ".place", "geoid", "str")
+        if isinstance(g, str) and not PLACE_RE.match(g):
+            ctx.error(path + ".place.geoid", "expected a 7-digit place GEOID")
+        need(ctx, place, path + ".place", "name_en", "str")
 
 
 def validate_census(ctx, c, path, rule):
@@ -812,6 +905,7 @@ def validate_elections(report, data, label, jid_expected, jurisdictions):
             if is_int(rev) and rev < 0:
                 ctx.error(p + ".rev", "must be >= 0")
     hist_ids = set()
+    hist_contests = {}
     for hi, h in enumerate(need(ctx, data, "", "history", "list") or []):
         hp = "history[%d]" % hi
         if not isinstance(h, dict):
@@ -825,12 +919,62 @@ def validate_elections(report, data, label, jid_expected, jurisdictions):
                 ctx.error(p, "expected an object")
                 continue
             validate_history_contest(ctx, c, p, jid, hcycle, hist_ids)
+            if isinstance(c.get("contest_id"), str):
+                hist_contests.setdefault(c["contest_id"], c)
+    if "incumbent_elect" in data:
+        validate_incumbent_elect(ctx, data, hist_contests)
     if "last_reviewed" in data:
         if not valid_date(data["last_reviewed"]):
             ctx.error("last_reviewed", "expected a date YYYY-MM-DD")
     else:
         ctx.error("", "missing required field 'last_reviewed'")
     return {"contest_ids": contest_ids | hist_ids, "cycle": cycle_v, "coverage": coverage}
+
+
+def validate_incumbent_elect(ctx, data, hist_contests):
+    """plan-round3 3.1: a winner of a decided contest who has not yet taken office."""
+    ie = data["incumbent_elect"]
+    p = "incumbent_elect"
+    if not isinstance(ie, dict):
+        ctx.error(p, "expected an object {name, takes_office, contest_id}")
+        return
+    for k in ie:
+        if k not in ("name", "takes_office", "contest_id"):
+            ctx.error(p, "unknown field %r" % k)
+    name = check_sv(ctx, ie.get("name"), p + ".name", vc_str)
+    if isinstance(ie.get("name"), dict) and ie["name"].get("status") != "verified":
+        ctx.error(p + ".name", "must be verified from the certified result (leave out incumbent_elect until then)")
+    start = check_sv(ctx, ie.get("takes_office"), p + ".takes_office", vc_date)
+    to = ie.get("takes_office")
+    if isinstance(to, dict) and to.get("status") == "secondary":
+        ctx.error(p + ".takes_office", "must be verified from an official source, or null and unverified")
+    cid = need(ctx, ie, p, "contest_id", "str")
+    election_date = None
+    if isinstance(cid, str):
+        c = hist_contests.get(cid)
+        if c is None:
+            ctx.error(p + ".contest_id", "unknown contest_id %r (not in history)" % cid)
+        else:
+            if c.get("decided_office") is not True:
+                ctx.error(p + ".contest_id", "%s did not decide the office (decided_office is not true)" % cid)
+            winners = [x.get("name") for x in c.get("candidates") or [] if isinstance(x, dict) and x.get("winner") is True]
+            if isinstance(name, str) and winners and name not in winners:
+                ctx.error(p + ".name", "%r is not the winner of %s (%s)" % (name, cid, ", ".join(map(str, winners))))
+            d = c.get("date")
+            if isinstance(d, dict) and d.get("status") == "verified" and valid_date(d.get("v")):
+                election_date = d["v"]
+            else:
+                ctx.error(p + ".contest_id", "the date of %s must be verified; the page shows it" % cid)
+    inc_name = sv_value((data.get("incumbent") or {}).get("name")) if isinstance(data.get("incumbent"), dict) else None
+    if isinstance(name, str) and inc_name == name:
+        ctx.error(p, "%r is already the incumbent; incumbent_elect is only for a new officeholder" % name)
+    if isinstance(start, str) and valid_date(start):
+        if election_date and start <= election_date:
+            ctx.error(p + ".takes_office", "the term starts on %s, not after the election on %s" % (start, election_date))
+        if isinstance(to, dict) and to.get("status") == "verified" and start <= ctx.r.today:
+            ctx.note(p, "the new term started on %s. Run the monthly pipeline's promote step "
+                        "(python scripts/update/run.py --only promote) or move the winner into incumbent by hand "
+                        "(docs/operations.md)" % start)
 
 
 def sv_value(obj):
@@ -1201,8 +1345,9 @@ def per_id_files(data_dir, sub, ids_filter):
     return out
 
 
-def run(data_dir, kinds, ids_filter=None, strict=False, out=sys.stdout):
-    report = Report()
+def run(data_dir, kinds, ids_filter=None, strict=False, out=None, today=None):
+    out = out if out is not None else sys.stdout
+    report = Report(today)
     lab = lambda *parts: "/".join(("data",) + parts)
 
     def load_single(kind, required):
@@ -1326,9 +1471,12 @@ def run(data_dir, kinds, ids_filter=None, strict=False, out=sys.stdout):
         print("ERROR " + e, file=out)
     for w in report.warnings:
         print(("ERROR (strict) " if strict else "WARNING ") + w, file=out)
+    for n in report.notes:
+        print("NOTE " + n, file=out)
     failed = bool(report.errors) or (strict and bool(report.warnings))
-    print("%s: %d error(s), %d warning(s) [%s]" % (
-        "FAIL" if failed else "OK", len(report.errors), len(report.warnings), ",".join(kinds)), file=out)
+    print("%s: %d error(s), %d warning(s)%s [%s]" % (
+        "FAIL" if failed else "OK", len(report.errors), len(report.warnings),
+        ", %d note(s)" % len(report.notes) if report.notes else "", ",".join(kinds)), file=out)
     return 1 if failed else 0
 
 
@@ -1337,8 +1485,12 @@ def main(argv=None):
     ap.add_argument("--only", default=None, help="comma-separated kinds: " + ",".join(KINDS))
     ap.add_argument("--ids", default=None, help="comma-separated jurisdiction or candidate ids")
     ap.add_argument("--data", default=DEFAULT_DATA, help="data directory (default: data)")
-    ap.add_argument("--strict", action="store_true", help="treat warnings as failures")
+    ap.add_argument("--strict", action="store_true", help="treat warnings as failures (notes never fail)")
+    ap.add_argument("--today", default=None, help="date YYYY-MM-DD that notes are judged against (default: today, UTC)")
     args = ap.parse_args(argv)
+    if args.today is not None and not valid_date(args.today):
+        print("--today must be a date YYYY-MM-DD", file=sys.stderr)
+        return 1
     kinds = KINDS if not args.only else [k.strip() for k in args.only.split(",") if k.strip()]
     bad = [k for k in kinds if k not in KINDS]
     if bad:
@@ -1348,7 +1500,7 @@ def main(argv=None):
     if not os.path.isdir(args.data):
         print("data directory not found: %s" % args.data, file=sys.stderr)
         return 1
-    return run(args.data, kinds, ids, args.strict)
+    return run(args.data, kinds, ids, args.strict, today=args.today)
 
 
 if __name__ == "__main__":

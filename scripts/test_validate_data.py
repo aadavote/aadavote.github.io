@@ -155,7 +155,9 @@ def fixture():
             "evidence/%s.json" % CID: evidence, "scores/%s.json" % CID: scores}
 
 
-class ValidatorTest(unittest.TestCase):
+class ValidatorHarness(unittest.TestCase):
+    """Writes the fixture to a temporary data directory and runs the validator on it."""
+
     def setUp(self):
         self.dir = tempfile.mkdtemp(prefix="validate-test-")
         self.files = fixture()
@@ -181,6 +183,8 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn(needle, out)
 
+
+class ValidatorTest(ValidatorHarness):
     # --- valid fixtures ---
     def test_valid_fixture_passes(self):
         code, out = self.run_validator(strict=True)
@@ -499,6 +503,255 @@ class CoverageTest(ValidatorTest):
         code, out = self.run_validator(kinds=["elections", "voting"])
         self.assertEqual(code, 0, out)
         self.assertIn("WARNING data/candidates/%s.json: missing" % JID, out)
+
+def city_record(rank=2, parent=JID):
+    """A city prosecutor record in the shape of plan-round3 section 2.3."""
+    return {
+        "id": "xx-harbor-point-city", "state": "XX", "name_en": "Harbor Point",
+        "display_name_en": "City of Harbor Point", "office_title_code": "city_attorney",
+        "unit_type": "city", "case_scope": "misdemeanor_only", "parent_id": parent,
+        "place": {"geoid": "9910002", "name_en": "Harbor Point"},
+        "district_name_en": None, "counties": [{"fips": "99001", "name_en": "Example County"}],
+        "structure": sv("city"), "tz": "America/Los_Angeles",
+        "inclusion": {"rule": "city_prosecutor", "qualifying_places": 1},
+        "priority": {"tier": None, "rank": rank, "phase1": False, "research_pkg": None},
+        "census": {"total_pop": 300000, "asian_alone": 60000, "asian_alone_share": 0.2,
+                   "asian_aoic": 70000, "asian_aoic_share": 0.2333, "cvap_total": 200000,
+                   "asian_cvap": 35000, "asian_cvap_moe": 1200, "asian_cvap_share": 0.175},
+        "major_city": None, "places": [], "sources": [src("s1")],
+    }
+
+
+class CityRecordTest(ValidatorHarness):
+    """plan-round3 section 2.3: city prosecutor records in jurisdictions.json."""
+
+    def setUp(self):
+        super().setUp()
+        self.city = city_record()
+        self.files["jurisdictions.json"]["jurisdictions"].append(self.city)
+
+    def test_city_record_passes(self):
+        code, out = self.run_validator(strict=True)
+        self.assertEqual(code, 0, out)
+
+    def test_city_prosecutor_office_passes(self):
+        self.city["office_title_code"] = "city_prosecutor"
+        code, out = self.run_validator(kinds=["jurisdictions"], strict=True)
+        self.assertEqual(code, 0, out)
+
+    def test_city_needs_parent_place_and_scope(self):
+        for key, needle in (("parent_id", "missing required field 'parent_id'"),
+                            ("place", "missing required field 'place'"),
+                            ("case_scope", "needs case_scope 'misdemeanor_only'")):
+            with self.subTest(key=key):
+                rec = city_record()
+                del rec[key]
+                self.files["jurisdictions.json"]["jurisdictions"][-1] = rec
+                self.assertRejects(needle, kinds=["jurisdictions"])
+
+    def test_city_scope_must_be_misdemeanor_only(self):
+        self.city["case_scope"] = "felony_and_misdemeanor"
+        self.assertRejects("needs case_scope 'misdemeanor_only'", kinds=["jurisdictions"])
+
+    def test_unknown_case_scope(self):
+        self.city["case_scope"] = "traffic_only"
+        self.assertRejects("value 'traffic_only' not in", kinds=["jurisdictions"])
+
+    def test_city_needs_city_office_code(self):
+        self.city["office_title_code"] = "district_attorney"
+        self.assertRejects("needs city_attorney or city_prosecutor", kinds=["jurisdictions"])
+
+    def test_county_cannot_use_city_office_code(self):
+        self.files["jurisdictions.json"]["jurisdictions"][0]["office_title_code"] = "city_attorney"
+        self.assertRejects("only for records with unit_type city", kinds=["jurisdictions"])
+
+    def test_city_tier_must_be_null(self):
+        self.city["priority"]["tier"] = 3
+        self.assertRejects("must be null for a city record", kinds=["jurisdictions"])
+
+    def test_county_tier_still_required(self):
+        self.files["jurisdictions.json"]["jurisdictions"][0]["priority"]["tier"] = None
+        self.assertRejects("priority.tier: must not be null", kinds=["jurisdictions"])
+
+    def test_city_phase1_false(self):
+        self.city["priority"]["phase1"] = True
+        self.city["priority"]["research_pkg"] = "west"
+        self.assertRejects("must be false for a city record", kinds=["jurisdictions"])
+
+    def test_city_places_empty(self):
+        self.city["places"] = [{"geoid": "9910002", "name_en": "Harbor Point", "pop_in_jurisdiction": 300000,
+                                "asian_alone_share": 0.2}]
+        self.assertRejects("must be empty for a city record", kinds=["jurisdictions"])
+
+    def test_city_needs_a_county(self):
+        self.city["counties"] = []
+        self.assertRejects("must list at least one county", kinds=["jurisdictions"])
+
+    def test_city_spanning_two_counties(self):
+        self.city["counties"].append({"fips": "99002", "name_en": "Second County"})
+        code, out = self.run_validator(kinds=["jurisdictions"], strict=True)
+        self.assertEqual(code, 0, out)
+
+    def test_city_structure_and_rule(self):
+        self.city["structure"] = sv("single_county")
+        self.assertRejects("a city record has structure 'city'", kinds=["jurisdictions"])
+
+    def test_city_inclusion_rule(self):
+        self.city["inclusion"]["rule"] = "place_share"
+        self.assertRejects("included under rule city_prosecutor", kinds=["jurisdictions"])
+
+    def test_county_cannot_use_city_rule_or_structure(self):
+        county = self.files["jurisdictions.json"]["jurisdictions"][0]
+        county["inclusion"]["rule"] = "city_prosecutor"
+        county["structure"] = sv("city")
+        code, out = self.run_validator(kinds=["jurisdictions"])
+        self.assertEqual(code, 1, out)
+        self.assertIn("rule city_prosecutor is only for records with unit_type city", out)
+        self.assertIn("structure 'city' is only for records with unit_type city", out)
+
+    def test_county_cannot_have_parent_id(self):
+        self.files["jurisdictions.json"]["jurisdictions"][0]["parent_id"] = JID
+        self.assertRejects("only city records have a parent_id", kinds=["jurisdictions"])
+
+    def test_parent_must_exist(self):
+        self.city["parent_id"] = "xx-nowhere"
+        self.assertRejects("unknown jurisdiction 'xx-nowhere'", kinds=["jurisdictions"])
+
+    def test_parent_must_not_be_a_city(self):
+        other = city_record(rank=3)
+        other["id"] = "xx-second-city"
+        other["parent_id"] = "xx-harbor-point-city"
+        self.files["jurisdictions.json"]["jurisdictions"].append(other)
+        self.assertRejects("parent_id must name a county-level jurisdiction", kinds=["jurisdictions"])
+
+    def test_parent_in_same_state(self):
+        self.city["state"] = "XY"
+        self.city["id"] = "xy-harbor-point-city"
+        self.city["counties"] = []
+        code, out = self.run_validator(kinds=["jurisdictions"])
+        self.assertIn("is in another state", out)
+
+    def test_city_records_after_county_records(self):
+        arr = self.files["jurisdictions.json"]["jurisdictions"]
+        county2 = copy.deepcopy(arr[0])
+        county2["id"] = "xx-second"
+        county2["priority"]["rank"] = 3
+        arr.append(county2)
+        self.assertRejects("city records must come after all county-level records", kinds=["jurisdictions"])
+
+    def test_city_rank_continuous(self):
+        self.city["priority"]["rank"] = 5
+        self.assertRejects("priority.rank must run 1..2 without gaps", kinds=["jurisdictions"])
+
+    def test_city_elections_file(self):
+        """A city's elections, voting and candidates files use the county formats."""
+        cid = "xx-harbor-point-city"
+        for kind in ("elections", "voting", "candidates"):
+            obj = json.loads(json.dumps(self.files["%s/%s.json" % (kind, JID)]).replace(JID, cid))
+            self.files["%s/%s.json" % (kind, cid)] = obj
+        code, out = self.run_validator(kinds=["jurisdictions", "elections", "voting", "candidates"], strict=True)
+        self.assertEqual(code, 0, out)
+
+
+class IncumbentElectTest(ValidatorHarness):
+    """plan-round3 sections 3.1 and 3.3: the elected-not-yet-in-office record and the note level."""
+
+    def setUp(self):
+        super().setUp()
+        el = self.files["elections/%s.json" % JID]
+        el["history"].insert(0, {"cycle": 2026, "kind": "regular", "contests": [{
+            "contest_id": JID + "-2026-general", "type": "general", "party": None,
+            "date": sv("2026-11-03"), "system": "plurality",
+            "candidates": [
+                {"name": "Jane Doe", "party": None, "incumbent": True, "winner": False, "votes": sv(90000)},
+                {"name": "Kim Roe", "party": None, "incumbent": False, "winner": True, "votes": sv(95000)}],
+            "total_votes": sv(185000), "ballots_cast": sv(200000), "registered_voters": sv(520000),
+            "uncontested": False, "rcv_final_round": False, "decided_office": True}]})
+        el["incumbent_elect"] = {"name": sv("Kim Roe"), "takes_office": sv("2027-01-04"),
+                                 "contest_id": JID + "-2026-general"}
+        self.el = el
+
+    def run_on(self, today, strict=True):
+        self.write()
+        buf = io.StringIO()
+        code = vd.run(self.dir, ["jurisdictions", "elections"], None, strict, out=buf, today=today)
+        return code, buf.getvalue()
+
+    def test_valid_record_passes(self):
+        code, out = self.run_on("2026-12-14")
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("NOTE", out)
+
+    def test_unverified_start_date_allowed(self):
+        self.el["incumbent_elect"]["takes_office"] = unv()
+        code, out = self.run_on("2027-06-01")
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("NOTE", out, "no note without a verified start date")
+
+    def test_note_after_start_date_never_fails(self):
+        for today in ("2027-01-04", "2027-02-01"):
+            with self.subTest(today=today):
+                code, out = self.run_on(today, strict=True)
+                self.assertEqual(code, 0, out)
+                self.assertIn("NOTE data/elections/%s.json: incumbent_elect: the new term started on 2027-01-04" % JID, out)
+                self.assertIn("--only promote", out)
+                self.assertIn("OK: 0 error(s), 0 warning(s), 1 note(s)", out)
+
+    def test_cli_today(self):
+        self.write()
+        buf = io.StringIO()
+        old = sys.stdout
+        sys.stdout = buf
+        try:
+            code = vd.main(["--data", self.dir, "--only", "jurisdictions,elections", "--strict", "--today", "2027-03-01"])
+        finally:
+            sys.stdout = old
+        self.assertEqual(code, 0, buf.getvalue())
+        self.assertIn("1 note(s)", buf.getvalue())
+        self.assertEqual(vd.main(["--data", self.dir, "--today", "March 1"]), 1)
+
+    def test_name_must_be_verified(self):
+        self.el["incumbent_elect"]["name"] = sv("Kim Roe", status="secondary")
+        self.assertRejects("must be verified from the certified result", kinds=["elections"])
+
+    def test_name_must_match_winner(self):
+        self.el["incumbent_elect"]["name"] = sv("Kim R. Roe")
+        self.assertRejects("is not the winner of", kinds=["elections"])
+
+    def test_contest_must_exist(self):
+        self.el["incumbent_elect"]["contest_id"] = JID + "-2026-primary"
+        self.assertRejects("unknown contest_id", kinds=["elections"])
+
+    def test_contest_must_decide_office(self):
+        self.el["history"][0]["contests"][0]["decided_office"] = False
+        self.assertRejects("did not decide the office", kinds=["elections"])
+
+    def test_contest_date_verified(self):
+        self.el["history"][0]["contests"][0]["date"] = unv()
+        self.assertRejects("must be verified; the page shows it", kinds=["elections"])
+
+    def test_not_for_a_reelected_incumbent(self):
+        self.el["incumbent"]["name"] = sv("Kim Roe")
+        self.assertRejects("is already the incumbent", kinds=["elections"])
+
+    def test_start_after_election(self):
+        self.el["incumbent_elect"]["takes_office"] = sv("2026-11-01")
+        self.assertRejects("not after the election on 2026-11-03", kinds=["elections"])
+
+    def test_start_date_secondary_rejected(self):
+        self.el["incumbent_elect"]["takes_office"] = sv("2027-01-04", status="secondary")
+        self.assertRejects("must be verified from an official source", kinds=["elections"])
+
+    def test_sv_rules_and_dangling_source(self):
+        self.el["incumbent_elect"]["takes_office"] = sv("2027-01-04", sids=("s9",))
+        self.assertRejects("dangling source reference 's9'", kinds=["elections"])
+
+    def test_unknown_field_and_shape(self):
+        self.el["incumbent_elect"]["since"] = sv("2027-01-04")
+        self.assertRejects("unknown field 'since'", kinds=["elections"])
+        self.el["incumbent_elect"] = "Kim Roe"
+        self.assertRejects("expected an object {name, takes_office, contest_id}", kinds=["elections"])
+
 
 if __name__ == "__main__":
     unittest.main()

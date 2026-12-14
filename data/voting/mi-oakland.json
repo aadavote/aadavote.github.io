@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mi-oakland",
+  "election_office": {
+    "name_en": "Oakland County Clerk and Register of Deeds, Elections",
+    "url": {
+      "v": "https://elections.oaklandcountymi.gov/government/clerk-register-of-deeds/elections-voting/past-election-results",
+      "src": [
+        "oak-past"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://elections.oaklandcountymi.gov/government/clerk-register-of-deeds/elections-voting/past-election-results",
+      "src": [
+        "oak-past"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "oak-past",
+      "url": "https://elections.oaklandcountymi.gov/government/clerk-register-of-deeds/elections-voting/past-election-results",
+      "title": "Past Election Results",
+      "publisher": "Oakland County Clerk and Register of Deeds",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

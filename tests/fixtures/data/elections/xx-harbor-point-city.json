@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-harbor-point-city",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Robin Example",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2022-12-12",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent_elect": {
+    "name": {
+      "v": "Morgan Sample",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2027-01-04",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "xx-harbor-point-city-2026-general"
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "xx-harbor-point-city-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2030-06-04",
+          "src": [
+            "s3"
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "contest_id": "xx-harbor-point-city-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "xx-harbor-point-city-2030-primary-election_day",
+        "contest_id": "xx-harbor-point-city-2030-primary",
+        "kind": "election_day",
+        "date": {
+          "v": "2030-06-04",
+          "src": [
+            "s3"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-harbor-point-city-2030-primary-registration_deadline",
+        "contest_id": "xx-harbor-point-city-2030-primary",
+        "kind": "registration_deadline",
+        "date": {
+          "v": "2030-05-20",
+          "src": [
+            "s3"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-harbor-point-city-2030-general-election_day",
+        "contest_id": "xx-harbor-point-city-2030-general",
+        "kind": "election_day",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "xx-harbor-point-city-2026-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2026-06-02",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Robin Example",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 22000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Morgan Sample",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 20500,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jordan Placeholder",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 6000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 48500,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 52000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 90000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "xx-harbor-point-city-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Morgan Sample",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 33100,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Robin Example",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 31900,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 65000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 70000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 92000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://cityhall.example.org/harbor-point/charter",
+      "title": "City Charter, Article on the City Attorney",
+      "publisher": "City of Harbor Point",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://elections.example.org/xx-alpha/results-2026",
+      "title": "Certified results, 2026 municipal elections",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s3",
+      "url": "https://elections.example.org/harbor-point/2030",
+      "title": "Harbor Point 2030 election calendar",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

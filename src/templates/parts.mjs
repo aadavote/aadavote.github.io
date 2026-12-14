@@ -1,6 +1,31 @@
 // Shared template pieces: sourced values, source registry, small helpers.
 
+import { readFileSync } from 'node:fs';
 import { html, raw, join, esc } from '../../build/lib/render.mjs';
+
+// ---- city prosecutor records (plan-round3 2.3 to 2.7) ---------------------------
+
+export function isCity(j) {
+  return !!j && j.unit_type === 'city';
+}
+
+// Office facts never fall back to the state table on a city page: data/states.json
+// describes the county-level prosecutor (plan-round3 2.5).
+export function factsState(j, st) {
+  return isCity(j) ? null : st || null;
+}
+
+// Rubric dimensions that do not apply, keyed by case_scope. One definition,
+// shared with scripts/update/scoring.py and the score-drafting step.
+export const CASE_SCOPE = JSON.parse(readFileSync(new URL('../case-scope.json', import.meta.url), 'utf8'));
+
+export function caseScopeOf(j) {
+  return (j && j.case_scope) || CASE_SCOPE.default;
+}
+
+export function scopeNotApplicable(j) {
+  return new Set(CASE_SCOPE.not_applicable[caseScopeOf(j)] || []);
+}
 
 // <bdi> around Latin names, numbers and URLs on RTL pages.
 export function bdi(ctx, x) {
@@ -147,6 +172,16 @@ export function coverageOf(el) {
 // Shown in the candidates and index sections of a basic page without candidates.
 export function notResearched(ctx) {
   return html`<p class="pending">${ctx.L.t('cand.not_researched')}</p>`;
+}
+
+// Next election year of an elections file for tables: the year, "expected in
+// <year>, not yet verified", or "not yet verified".
+export function nextCycleText(ctx, el) {
+  const { L, fmt } = ctx;
+  const cy = el && el.next_election && el.next_election.cycle;
+  if (!cy || cy.v === null || cy.v === undefined) return L.t('status.not_yet_verified');
+  if (cy.status === 'unverified') return L.t('status.expected_year', { year: bdi(ctx, fmt.year(cy.v)) });
+  return html`${bdi(ctx, fmt.year(cy.v))}${cy.status === 'secondary' ? html` <span class="mark-secondary">${L.t('status.secondary_mark')}</span>` : ''}`;
 }
 
 // Election year of a candidates file, or "not yet verified" when it is null.

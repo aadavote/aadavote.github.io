@@ -4,7 +4,7 @@ Ipinapaliwanag ng pahinang ito kung aling mga lugar ang saklaw ng gabay, saan na
 
 ## Aling mga lugar ang saklaw
 
-Nakaayos ang gabay ayon sa hurisdiksyon ng tagausig, ang lugar na naghahalal ng isang District Attorney o katumbas na opisyal. Sa karamihan ng mga estado, county ito. Sa Virginia, maaaring maglingkod ang isang Commonwealth's Attorney sa isang county kasama ang mga independent city. Sa ilang estado, tulad ng Massachusetts, Georgia at Florida, naglilingkod ang isang tagausig sa isang distrito ng ilang county. Ipinapakita lamang ang mga lungsod bilang batayang kaalaman, dahil hindi inihahalal ang mga tagausig ayon sa lungsod.
+Nakaayos ang gabay ayon sa hurisdiksyon ng tagausig, ang lugar na naghahalal ng isang District Attorney o katumbas na opisyal. Sa karamihan ng mga estado, county ito. Sa Virginia, maaaring maglingkod ang isang Commonwealth's Attorney sa isang county kasama ang mga independent city. Sa ilang estado, tulad ng Massachusetts, Georgia at Florida, naglilingkod ang isang tagausig sa isang distrito ng ilang county. Karamihan sa mga lungsod ay ipinapakita lamang bilang batayang kaalaman, dahil kadalasang hindi inihahalal ang mga tagausig ayon sa lungsod. Inilalarawan sa ilalim ng "Mga tagausig ng lungsod" sa ibaba ang eksepsiyon.
 
 Kasama ang isang hurisdiksyon kung natutugunan nito ang alinman sa dalawang tuntunin:
 
@@ -16,6 +16,12 @@ Nagmumula ang mga numero ng populasyon sa 5-taong pagtatantya ng American Commun
 Hindi naghahalal ng lokal na tagausig ang New Jersey, Connecticut, Delaware, Alaska at Rhode Island, kaya hindi sila saklaw. Ipinapaliwanag ng pahina ng [mga lugar na hindi saklaw](../not-covered/) kung bakit.
 
 Nagsisimula ang detalyadong pananaliksik sa halalan sa pinakamalalaking hurisdiksyon at sa mga may pinakamataas na bahagi ng Asian American, at sa mga lugar na malapit na ang halalan. Ang ibang hurisdiksyon ay nagpapakita ng mga numero ng Census, titulo ng posisyon at mga link sa halalan ng estado, at ang mga detalye ng halalan ay minamarkahang nakabinbin ang datos hanggang masuri.
+
+### Mga tagausig ng lungsod
+
+Sa ilang lungsod, naghahalal ang mga botante ng City Attorney o City Prosecutor na umuusig sa mga misdemeanor na nagawa sa lungsod na iyon. Ang mga felony doon ay inuusig pa rin ng District Attorney ng county. May hiwalay na pahina ang gabay para sa gayong lungsod kapag may dalawang bagay na napatunayan mula sa mga opisyal na pinagmulan: inihahalal ang posisyon, at inuusig nito ang mga misdemeanor. Dapat ding kasama ang lungsod sa listahan ng mga lugar na inilarawan sa itaas, na may hindi bababa sa 25,000 residente, at hindi bababa sa 10% nito ay Asian lamang. Hindi kasama ang mga inihahalal na city attorney na sibil na usapin lamang ang hinahawakan.
+
+Ipinapakita ng pahina ng lungsod ang halalan sa lungsod at buod ng halalan sa county, dahil bumoboto ang mga botante sa lungsod na iyon sa dalawa. Para sa lungsod ang mga bilang ng populasyon at kwalipikadong botante. Dala ng calendar feed nito ang mga petsa ng dalawang halalan.
 
 ### Buong gabay at pangunahing impormasyon
 
@@ -105,6 +111,7 @@ Inilalagay ng indeks ang mga kandidato sa isang iskala mula 1 (mas maluwag na pa
 - Hinahanap ang parehong uri ng mga pinagmulan para sa bawat kandidato sa isang paligsahan.
 - Inihahanda ang mga draft na pagtatasa sa tulong ng isang awtomatikong proseso at hindi kailanman ipinapakita bilang mga numero. Lumilitaw ang mga ito bilang "nakabinbin ang pagtatasa para sa pagsusuri" hanggang masuri ng isang tagapangasiwa ang bawat piraso ng ebidensya.
 - Maaaring mag-ulat ng pagkakamali at magpadala ng pinagmulan ang mga kandidato at mambabasa sa pamamagitan ng link sa bawat card ng kandidato.
+- Mga misdemeanor lamang ang hinahawakan ng mga tagausig ng lungsod. Para sa mga posisyong iyon, hindi kasama sa indeks ang dalawang paksang lumilitaw lamang sa mga kaso ng felony: ang parusang kamatayan at ang paglilipat ng mga menor de edad sa korte ng mga nasa hustong gulang.
 
 {{rubric}}
 

@@ -4,7 +4,7 @@ Ilawlawag daytoy a panid no ania a lugar ti sakupen ti giya, no sadino ti naggap
 
 ## Ania a lugar ti nairaman
 
-Naurnos ti giya segun iti hurisdiksion ti piskal, ti lugar a mangpili iti maysa a District Attorney wenno umasping nga opisial. Kadagiti kaaduan nga estado, daytoy ket maysa a county. Iti Virginia, mabalin a mangserbi ti maysa a Commonwealth's Attorney iti maysa a county a kadua dagiti independiente a siudad. Kadagiti dadduma nga estado, kas iti Massachusetts, Georgia, ken Florida, maysa a piskal ti mangserbi iti distrito nga adu a county. Ipakita laeng dagiti siudad kas pangrugian, gapu ta saan a mapili dagiti piskal segun iti siudad.
+Naurnos ti giya segun iti hurisdiksion ti piskal, ti lugar a mangpili iti maysa a District Attorney wenno umasping nga opisial. Kadagiti kaaduan nga estado, daytoy ket maysa a county. Iti Virginia, mabalin a mangserbi ti maysa a Commonwealth's Attorney iti maysa a county a kadua dagiti independiente a siudad. Kadagiti dadduma nga estado, kas iti Massachusetts, Georgia, ken Florida, maysa a piskal ti mangserbi iti distrito nga adu a county. Kaaduan a siudad ket ipakita laeng kas pangrugian, gapu ta kadawyan a saan a mapili dagiti piskal segun iti siudad. Mailadawan iti baba, iti sirok ti "Dagiti piskal ti siudad", ti eksepsion.
 
 Mairaman ti maysa a hurisdiksion no maabot ti maysa kadagiti dua a patakder:
 
@@ -16,6 +16,12 @@ Dagiti numero ti populasion ket naggapu kadagiti American Community Survey (ACS)
 Dagiti New Jersey, Connecticut, Delaware, Alaska, ken Rhode Island ket saan a mangpili kadagiti lokal a piskal, isu nga saan a nairaman. Ilawlawag ti panid dagiti [saan a nairaman a lugar](../not-covered/) ti gapuna.
 
 Mangrugi ti naipaay a panagsukisok iti eleksion kadagiti kadakkelan a hurisdiksion ken dagiti addaan iti kangatuan a bingay dagiti Asian American, ken kadagiti lugar a asideg ti eleksion. Dagiti sabali a hurisdiksion ket ipakitada dagiti numero ti Census, ti titulo ti ruangan, ken dagiti silpo ti eleksion ti estado, a naisurat nga awan pay ti data dagiti detalye ti eleksion agingga a mapasingkedan.
+
+### Dagiti piskal ti siudad
+
+Kadagiti dadduma a siudad, agpili dagiti botante iti City Attorney wenno City Prosecutor a mangsaranay kadagiti misdemeanor a naaramid iti dayta a siudad. Dagiti felony sadiay ket idarum latta ti District Attorney ti county. Addaan ti giya iti naisina a panid para iti kasta a siudad no dua a banag ti napasingkedan manipud kadagiti opisial a gubuayan: mapili ti pagrebbenganna, ken idarumna dagiti misdemeanor. Masapul pay a mairaman ti siudad iti listaan dagiti lugar a naibatay iti ngato, nga addaan iti 25,000 wenno ad-adu pay nga agnanaed, ken nasurok a 10% kadakuada ket Asian laeng. Saan a mairaman dagiti napili a city attorney a sibil a banag laeng ti mangsaranay.
+
+Ipakita ti panid ti siudad ti eleksion ti siudad ken ti pakabuklan ti eleksion ti county, gapu ta agboto dagiti botante iti dayta a siudad iti dua. Para iti siudad dagiti bilang ti populasion ken maikari a botante. Aglaon ti calendar feed na kadagiti petsa ti dua nga eleksion.
 
 ### Naan-anay a giya ken basikal nga impormasion
 
@@ -105,6 +111,7 @@ Ilugar ti indeks dagiti kandidato iti eskala manipud iti 1 (ad-adda a nalag-an a
 - Ti isu met laeng a kita dagiti gubuayan ti sapulen para iti tunggal kandidato iti maysa a kompetensia.
 - Dagiti borador nga ebalwasion ket maaramid babaen ti tulong ti automatiko a proseso ken saan a pulos a maipakita kas numero. Agparang dagitoy kas “naurnos pay ti panangsukimat” agingga a sinukimat ti maysa a mangay-aywan dagiti amin nga ebidensia.
 - Mabalin a mangipadamag kadagiti biddut ken mangibaon kadagiti gubuayan dagiti kandidato ken agbasa babaen ti silpo iti tunggal kard ti kandidato.
+- Misdemeanor laeng ti mangsaranay dagiti piskal ti siudad. Para kadagidiay a pagrebbengan, saan a mairaman iti indeks dagiti dua a tema a lumaon laeng kadagiti kaso a felony: ti dusa a patay ken ti panangiyalis kadagiti menor de edad iti korte dagiti nataengan.
 
 {{rubric}}
 

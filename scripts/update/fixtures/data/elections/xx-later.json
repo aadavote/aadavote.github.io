@@ -1,6 +1,46 @@
 {
   "schema_version": 1,
   "jurisdiction_id": "xx-later",
+  "incumbent": {
+    "name": {
+      "v": "Pat Former",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2022-12-05",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent_elect": {
+    "name": {
+      "v": "Lee Newcomer",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "takes_office": {
+      "v": "2026-12-07",
+      "src": [
+        "s3"
+      ],
+      "status": "verified"
+    },
+    "contest_id": "xx-later-2026-general"
+  },
   "next_election": {
     "cycle": {
       "v": 2031,
@@ -12,13 +52,96 @@
     "contests": [],
     "key_dates": []
   },
-  "history": [],
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "xx-later-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Lee Newcomer",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 41200,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Pat Former",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 39800,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 81000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 90000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "s1",
       "url": "https://sos.example.gov/elections",
       "title": "Elections",
       "publisher": "Example Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://results.example.gov/2026-general",
+      "title": "2026 General Election certified results",
+      "publisher": "Later County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.example.gov/county-code/terms",
+      "title": "Terms of county officers",
+      "publisher": "Example State Legislature",
       "tier": "official",
       "retrieved": "2026-12-01",
       "archived_url": null

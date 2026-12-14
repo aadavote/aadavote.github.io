@@ -1,20 +1,49 @@
 // Home, places, long-form pages, 404 and the root language redirect.
 
-import { html, join, raw, bdi, code, officeTitle, jurName, contestLabel, svOk, isUrl, stateName, coverageOf, COVERAGE_LEVELS } from './parts.mjs';
+import { html, join, raw, bdi, code, officeTitle, jurName, contestLabel, svOk, isUrl, stateName, coverageOf, COVERAGE_LEVELS, isCity, factsState, nextCycleText } from './parts.mjs';
 import { render as renderMd, firstHeading } from '../../build/lib/md.mjs';
 import { computeVotes, band } from '../../build/lib/votes.mjs';
 import { primaryAccessOf } from './jurisdiction.mjs';
 import { addMonths } from '../../build/lib/format.mjs';
 import { head } from './layout.mjs';
 
+// Jurisdictions in priority order, with each city record moved to directly
+// after its county-level record (plan-round3 2.5). A city whose parent is
+// missing keeps its own place at the end.
+export function withCitiesAfterParents(data) {
+  const placed = new Set();
+  const out = [];
+  const children = data.citiesByParent || new Map();
+  for (const j of data.jurisdictions) {
+    if (isCity(j)) continue;
+    out.push(j);
+    for (const c of children.get(j.id) || []) { out.push(c); placed.add(c.id); }
+  }
+  for (const j of data.jurisdictions) if (isCity(j) && !placed.has(j.id)) out.push(j);
+  return out;
+}
+
 function byState(ctx) {
   const groups = new Map();
-  for (const j of ctx.data.jurisdictions) {
+  for (const j of withCitiesAfterParents(ctx.data)) {
     if (!groups.has(j.state)) groups.set(j.state, []);
     groups.get(j.state).push(j);
   }
   const name = (s) => stateName(ctx.data, s);
   return [...groups.entries()].sort((a, b) => name(a[0]).localeCompare(name(b[0]), 'en')).map(([s, list]) => ({ code: s, name: name(s), list }));
+}
+
+// The county-level record a city belongs to, if it is on the list.
+function parentRecord(data, j) {
+  if (!isCity(j) || !data.byId) return null;
+  const p = data.byId.get(j.parent_id);
+  return p && !isCity(p) ? p : null;
+}
+
+// "City in <county>" under a city's name in the places table and the home list.
+function cityInNote(ctx, j) {
+  const p = parentRecord(ctx.data, j);
+  return p ? html`<br><span class="note city-in">${ctx.L.t('places.city_in', { county: bdi(ctx, jurName(p)) })}</span>` : '';
 }
 
 // Verified contest dates inside the upcoming window, sorted by date.
@@ -33,8 +62,9 @@ export function upcoming(data, today, months) {
 
 export function homePage(ctx) {
   const { L, fmt } = ctx;
-  const up = upcoming(ctx.data, ctx.buildDate, ctx.site.upcoming_window_months);
+  const up = upcoming(ctx.data, ctx.today || ctx.buildDate, ctx.site.upcoming_window_months);
   const groups = byState(ctx);
+  const hasCities = ctx.data.jurisdictions.some(isCity);
   return {
     title: null,
     body: html`<h1>${L.t('home.title')}</h1>
@@ -47,19 +77,12 @@ ${up.length ? html`<div class="table-wrap"><table><thead><tr><th scope="col">${L
 </section>
 <section aria-labelledby="h-browse"><h2 id="h-browse">${L.t('home.browse_heading')}</h2>
 <p><a href="${ctx.link('places/')}">${L.tp('home.places_link', ctx.data.jurisdictions.length, { n: bdi(ctx, fmt.int(ctx.data.jurisdictions.length)) })}</a></p>
-<div class="states">${groups.map((g) => html`<div class="state-group"><h3>${bdi(ctx, g.name)}</h3><ul>${g.list.map((j) => html`<li><a href="${ctx.link(`j/${j.id}/`)}">${bdi(ctx, jurName(j))}</a></li>`)}</ul></div>`)}</div>
+${hasCities ? html`<p class="note">${L.t('home.city_note')}</p>
+` : ''}<div class="states">${groups.map((g) => html`<div class="state-group"><h3>${bdi(ctx, g.name)}</h3><ul>${g.list.map((j) => html`<li${isCity(j) ? html` class="city-row"` : ''}><a href="${ctx.link(`j/${j.id}/`)}">${bdi(ctx, jurName(j))}</a>${cityInNote(ctx, j)}</li>`)}</ul></div>`)}</div>
 </section>
 <section aria-labelledby="h-nonpartisan"><h2 id="h-nonpartisan">${L.t('home.nonpartisan_heading')}</h2>
 <p>${L.t('home.nonpartisan_text')}</p></section>`,
   };
-}
-
-function nextCycleText(ctx, el) {
-  const { L, fmt } = ctx;
-  const cy = el && el.next_election && el.next_election.cycle;
-  if (!cy || cy.v === null || cy.v === undefined) return L.t('status.not_yet_verified');
-  if (cy.status === 'unverified') return L.t('status.expected_year', { year: bdi(ctx, fmt.year(cy.v)) });
-  return html`${bdi(ctx, fmt.year(cy.v))}${cy.status === 'secondary' ? html` <span class="mark-secondary">${L.t('status.secondary_mark')}</span>` : ''}`;
 }
 
 export function placesPage(ctx) {
@@ -69,13 +92,17 @@ export function placesPage(ctx) {
   const rowFor = (j) => {
     const el = data.elections.get(j.id);
     const st = data.states[j.state];
-    const v = el ? computeVotes(el.history || [], j.census || {}, primaryAccessOf(el, st)) : null;
+    const v = el ? computeVotes(el.history || [], j.census || {}, primaryAccessOf(el, factsState(j, st))) : null;
     const s = v && v.reference && v.reference.shares.n_add ? v.reference.shares.n_add.s : null;
     const b = band(s);
     const status = coverageOf(el);
     const c = j.census || {};
-    return html`<tr data-state="${j.state}" data-status="${status}" data-band="${b}" data-name="${jurName(j).toLowerCase()} ${(j.counties || []).map((k) => k.name_en.toLowerCase()).join(' ')} ${(j.places || []).map((p) => p.name_en.toLowerCase()).join(' ')}">
-<th scope="row"><a href="${ctx.link(`j/${j.id}/`)}">${bdi(ctx, jurName(j))}</a></th>
+    const parent = parentRecord(data, j);
+    // The text filter matches a city row by the city's and the county's names too.
+    let name = `${jurName(j).toLowerCase()} ${(j.counties || []).map((k) => k.name_en.toLowerCase()).join(' ')} ${(j.places || []).map((p) => p.name_en.toLowerCase()).join(' ')}`;
+    if (isCity(j)) for (const extra of [j.name_en, parent && jurName(parent)]) if (extra && !name.includes(extra.toLowerCase())) name += ` ${extra.toLowerCase()}`;
+    return html`<tr data-state="${j.state}" data-status="${status}" data-band="${b}" data-name="${name}"${isCity(j) ? html` class="city-row"` : ''}>
+<th scope="row"><a href="${ctx.link(`j/${j.id}/`)}">${bdi(ctx, jurName(j))}</a>${cityInNote(ctx, j)}</th>
 <td>${officeTitle(ctx, j, st)}</td>
 <td>${bdi(ctx, fmt.pct(c.asian_alone_share))}</td>
 <td>${bdi(ctx, fmt.int(c.asian_cvap))}</td>

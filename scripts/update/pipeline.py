@@ -18,6 +18,19 @@ from .prbody import build_pr_body
 
 MAX_PR_BODY = 60000
 
+# Steps that need neither the model nor the network (plan-round3 3.4).
+OFFLINE_STEPS = ("promote",)
+
+
+class NoModel:
+    """Stands in for the model client when every selected step is offline, so
+    `--only promote` runs without the anthropic package or an API key."""
+
+    def __init__(self):
+        from .llm import Usage
+
+        self.usage = Usage()
+
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description="Monthly update pipeline: drafts data changes and a Pull Request.")
@@ -187,6 +200,9 @@ def main(argv: list[str] | None = None) -> int:
 
         llm = FixtureLLM(paths.fixtures, config)
         fetcher = FixtureFetcher(paths.fixtures)
+    elif all(s in OFFLINE_STEPS for s in selected):
+        llm = NoModel()
+        fetcher = None
     else:
         from .fetcher import Fetcher
         from .llm import AnthropicLLM
@@ -202,6 +218,8 @@ def main(argv: list[str] | None = None) -> int:
     ctx = steps.Ctx(paths=paths, config=config, llm=llm, fetcher=fetcher, log=log, today=today, run_id=run_id,
                     states=paths.read_data("states.json", {}) or {}, jurisdictions=jurs)
 
+    if "promote" in selected:
+        steps.step_promote(ctx, ids)
     if "dates" in selected:
         steps.step_dates(ctx, steps_for("dates", jids, basic, log))
     if "candidates" in selected:
@@ -230,7 +248,8 @@ def main(argv: list[str] | None = None) -> int:
     summary_path = (args.out_dir / "run_summary.json") if args.out_dir else Path(tempfile.gettempdir()) / f"update-summary-{run_id}.json"
     write_text(summary_path, json.dumps({"run_id": run_id, "today": today, "jurisdictions": jids,
                                          "usage": llm.usage.as_dict(),
-                                         "counts": {"verified_dates": len(log.verified_dates),
+                                         "counts": {"officeholder_changes": len(log.officeholder_changes),
+                                                    "verified_dates": len(log.verified_dates),
                                                     "changed_dates": len(log.changed_dates),
                                                     "manual_checks": len(log.manual_checks),
                                                     "candidates_added": len(log.candidates_added),

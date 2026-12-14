@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ut-salt-lake",
+  "election_office": {
+    "name_en": "Salt Lake County Clerk, Elections Division",
+    "url": {
+      "v": "https://www.saltlakecounty.gov/clerk/elections/",
+      "src": [
+        "slco-elections"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-385-468-7400",
+      "src": [
+        "slco-clerk-contact"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://secure.utah.gov/voterreg/index.html",
+      "src": [
+        "ut-register"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": "https://votesearch.utah.gov/voter-search/search/search-by-address/how-and-where-can-i-vote",
+      "src": [
+        "ut-search"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.saltlakecounty.gov/clerk/elections/election-results/",
+      "src": [
+        "slco-results"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "ut-register",
+      "url": "https://secure.utah.gov/voterreg/index.html",
+      "title": "Utah Voter Registration",
+      "publisher": "Utah Lieutenant Governor",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ut-search",
+      "url": "https://votesearch.utah.gov/voter-search/search/search-by-address/how-and-where-can-i-vote",
+      "title": "Voter Search: how and where can I vote",
+      "publisher": "Utah Lieutenant Governor",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "slco-results",
+      "url": "https://www.saltlakecounty.gov/clerk/elections/election-results/",
+      "title": "Election Results",
+      "publisher": "Salt Lake County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "slco-clerk-contact",
+      "url": "https://www.saltlakecounty.gov/clerk/contact/",
+      "title": "Contact (Elections Division)",
+      "publisher": "Salt Lake County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "slco-elections",
+      "url": "https://www.saltlakecounty.gov/clerk/elections/",
+      "title": "Elections",
+      "publisher": "Salt Lake County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}

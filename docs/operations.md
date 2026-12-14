@@ -17,9 +17,11 @@
 9. 站点名称、许可证和优先选区
 10. 请母语者审校新语言
 11. 把基础档选区升级为完整档
-12. 可选事项（第 10 项）
-13. 重新启用被停用的定时 workflow
-14. 常见问题
+12. 市检察官页面
+13. 当选但尚未就任（`incumbent_elect`）
+14. 可选事项（第 10 项）
+15. 重新启用被停用的定时 workflow
+16. 常见问题
 
 ## 1. 首次设置
 
@@ -90,13 +92,14 @@
 
 PR 说明按风险从高到低排列，建议照这个顺序看：
 
-1. **Dates changed**：已核实的日期被改了。逐条打开来源链接，确认新日期确实写在官方页面上，并且是这个职位、这个周期的场次。日期变更会让日历订阅里的事件序号加 1，订阅者的日历会自动更新。
-2. **Dates verified on official pages**：原来未核实、这次核实通过的日期。脚本已经重新抓取页面并找到了日期字符串，但仍要人工确认它对应的是正确的场次和截止类型（例如登记截止和邮寄选票申请截止容易混淆）。
-3. **Needs manual check**：没有写成 verified 的候选值，附原因。常见原因有：来源不在官方域名内、页面上找不到日期字符串、页面无法抓取（常见于扫描版 PDF）。需要采用的，请手动编辑对应的 `data/elections/<id>.json`，填好来源和取得日期，`status` 写 `verified`。截止时间（`time_local`）和 `note_code`（例如 postmarked_by）脚本不会自动写入，一律在这里列出，由你手动补。
-4. **Candidates**：新增或更新的候选人。确认姓名拼写与官方名单一致，党派和状态正确。没有出现在已有场次里的候选人，`contest_ids` 会留空并列在 Needs manual check 里。
-5. **Evidence items**：新证据条目。`Quote check` 为 `failed` 的条目不会用于评分，可以删掉，或者找到原文后改正引语并把 `quote_check` 改为 `passed`。对 `passed` 的条目，抽查引语在来源页面上的上下文，确认证据类型（A、B、C、D）和维度标得对。
-6. **Score drafts**：分数草稿，状态一律是 `draft`，网站只显示 “assessment pending review”。草稿的审核见第 3 节，可以和本 PR 分开处理。
-7. **Translations**：新增或更新的译文数量。`Rejected` 表示译文的占位符与英文不一致而被丢弃，这些条目会继续显示英文。
+1. **Officeholder changes**：新任期已经开始的当选人，月度运行第一步 `promote` 已把他们写成现任者。逐条打开该办公室的官方页面，确认新任者确已就任，详见第 13 节。
+2. **Dates changed**：已核实的日期被改了。逐条打开来源链接，确认新日期确实写在官方页面上，并且是这个职位、这个周期的场次。日期变更会让日历订阅里的事件序号加 1，订阅者的日历会自动更新。
+3. **Dates verified on official pages**：原来未核实、这次核实通过的日期。脚本已经重新抓取页面并找到了日期字符串，但仍要人工确认它对应的是正确的场次和截止类型（例如登记截止和邮寄选票申请截止容易混淆）。
+4. **Needs manual check**：没有写成 verified 的候选值，附原因。常见原因有：来源不在官方域名内、页面上找不到日期字符串、页面无法抓取（常见于扫描版 PDF）。需要采用的，请手动编辑对应的 `data/elections/<id>.json`，填好来源和取得日期，`status` 写 `verified`。截止时间（`time_local`）和 `note_code`（例如 postmarked_by）脚本不会自动写入，一律在这里列出，由你手动补。
+5. **Candidates**：新增或更新的候选人。确认姓名拼写与官方名单一致，党派和状态正确。没有出现在已有场次里的候选人，`contest_ids` 会留空并列在 Needs manual check 里。
+6. **Evidence items**：新证据条目。`Quote check` 为 `failed` 的条目不会用于评分，可以删掉，或者找到原文后改正引语并把 `quote_check` 改为 `passed`。对 `passed` 的条目，抽查引语在来源页面上的上下文，确认证据类型（A、B、C、D）和维度标得对。
+7. **Score drafts**：分数草稿，状态一律是 `draft`，网站只显示 “assessment pending review”。草稿的审核见第 3 节，可以和本 PR 分开处理。
+8. **Translations**：新增或更新的译文数量。`Rejected` 表示译文的占位符与英文不一致而被丢弃，这些条目会继续显示英文。
 
 另外看一眼 `data/scores/search-logs/<选区 id>.json`：同一场选举的每位候选人都应检索了同一组来源类型（竞选网站、现任办公室官网、当地报纸问卷、Ballotpedia 问卷、辩论记录）和同一组域名。某位候选人的竞选网站域名不在 `allowed_domains` 里时，他的证据会被列为 “source outside the domains searched for this race”。处理办法：在 `data/candidates/<选区 id>.json` 里为该候选人补上 `campaign_url`（附来源），或者把当地报纸的域名加到 `config/update.json` 的 `evidence_domains_by_jurisdiction`，例如：
 
@@ -338,7 +341,54 @@ Node 没有 Hmong 和 Ilocano 的日期和数字数据，所以这两种语言�
 
 不需要改 `data/jurisdictions.json`，那个文件由 Census 流水线生成。第一阶段的选区（`priority.phase1` 为 `true`）不能标为基础档，校验器会报错。
 
-## 12. 可选事项
+## 12. 市检察官页面
+
+少数城市的选民还要选举 City Attorney 或 City Prosecutor。这类职位只起诉本市发生的轻罪，重罪仍由所在县的 DA（或同类职位）起诉。全市居民中亚裔（Asian alone）占 10% 以上的这类城市，网站给它单独一页。
+
+**数据。** 城市是 `data/jurisdictions.json` 里的一条记录，和县级记录一样由 Census 流水线生成，不要手工编辑。城市记录的 id 是 `<州>-<城市>-city`（例如 `ca-los-angeles-city`），排在全部县级记录之后，带以下字段：`unit_type` 为 `city`；`office_title_code` 为 `city_attorney` 或 `city_prosecutor`；`case_scope` 为 `misdemeanor_only`；`parent_id` 是城市所在县级选区的 id；`place` 是 Census 的 place 代码和名称；`priority.tier` 为 `null`，`phase1` 为 `false`。校验器检查这些字段。完整档和基础档的区分与县相同，只看 `data/elections/<id>.json` 有没有 `"coverage": "basic"`，升级做法见第 11 节。
+
+**页面。**
+
+- 城市页的 overview 多一行 “Cases the office prosecutes”。表格下面是县 DA 选举的摘要：县的职位名称、现任者、下次选举（已核实的日期，没有就写年份）、县页面的覆盖档，以及到县页面的链接。
+- 县页面的 overview 列出 `parent_id` 指向它的城市，并链接到城市页。
+- 名单页和首页把城市行放在所属县的后面，注明 “City in <县名>”。
+- 城市页的职位事实（任期、是否政党提名、选举制度、初选资格、常见选举年份）只取城市自己的 `elections` 文件，不用 `data/states.json` 补。州表写的是 DA 的规则，不适用于城市。城市文件没写的项显示 “not yet verified”，常见选举年份一行不显示。补城市数据时，这几项要从市宪章或市政法规里找。
+- 城市的日历订阅源包含城市已核实的关键日期，加上所属县已核实的关键日期。县的事件与县自己的订阅源里完全相同（`UID`、`SEQUENCE`、`SUMMARY` 都不变），全部按日期排序，同一天市的事件在前。同时订阅市和县两个源的人会看到县的事件出现两次；城市页的日历一节已经说明城市源包含县的日期。
+
+**指数。** 死刑（`death_penalty`）和未成年人移送成人法院（`juvenile`）两个维度只涉及重罪案件，对只起诉轻罪的职位不适用。这条规则写在 `src/case-scope.json`，网页模板和月度流水线的评分步骤读的是同一个文件。`data/rubric.json` 不改，否则 21 种 `rubric.json` 译文都会被判为过期。城市页上这两个维度显示 “Does not apply: this office prosecutes misdemeanors only.”，评分步骤不给它们打分，也不计入综合值。按第 3 节审核城市候选人的分数草稿时，这两个维度应为 `null`。
+
+## 13. 当选但尚未就任（`incumbent_elect`）
+
+选举结果已经认证、当选人不是现任者、新任期还没开始时，在 `data/elections/<id>.json` 顶层写 `incumbent_elect`：
+
+```json
+"incumbent_elect": {
+  "name": {"v": "Jane Roe", "src": ["s7"], "status": "verified"},
+  "takes_office": {"v": "2027-01-01", "src": ["s8"], "status": "verified"},
+  "contest_id": "xx-example-2026-general"
+}
+```
+
+- `name` 必须已核实，写法与 `history` 里 `contest_id` 那一场的当选人完全一致。那一场的 `decided_office` 必须为 `true`，日期必须已核实，页面上的选举日期取自它。
+- `takes_office` 是新任期开始的日期，来源是州宪法、州法、市宪章或官方页面。找不到就写 `{"v": null, "src": [], "status": "unverified"}`，页面会说明起始日尚未核实。
+- 现任者连任时不写。研究当天新任期已经开始的，也不写这条记录，直接更新 `incumbent`。
+
+页面在现任者几行之后加一行 “Elected, not yet in office”，例如 “Jane Roe won the election held on November 3, 2026 and takes office on January 1, 2027.”
+
+**三道保障。** 新任期开始以后，数据文件里的 `incumbent` 仍是前任。下面三项保证页面不过时，数据也会被改正。三项都不会让构建、校验或月度运行失败。
+
+1. **页面自己切换。** 构建日期（UTC）不早于 `takes_office`，且 `name` 和 `takes_office` 都已核实时，页面把当选人显示为现任者（任职起始日为 `takes_office`，方式为 Elected，来源沿用 `incumbent_elect` 的来源），不再显示候任那一行。网站只在部署时重新构建（合并到 `main`，或手动运行 Deploy site to GitHub Pages）。如果新任期开始后一直没有部署，页面会继续显示候任那一行，这时手动运行一次部署即可。
+2. **校验器提醒。** 记录到期后，`python scripts/validate_data.py` 会多输出一行 `NOTE`，说明新任期已经开始，并指向下面的两种处理办法。提示不算警告，加 `--strict` 也不会失败。
+3. **月度流水线改正数据。** 月度运行的第一步 `promote` 不调用模型，也不联网。它检查全部 `elections` 文件，不分完整档和基础档，也不受 `lookahead_months` 限制。对到期的记录，它把 `incumbent` 改为当选人，删除 `incumbent_elect`，把 `last_reviewed` 改为当天，并在 PR 说明的 “Officeholder changes” 一节逐条列出选区、原现任者、新现任者、起始日和来源链接。`takes_office` 未核实的记录不会被提升，列在 “Skipped and errors”；`name` 未核实的列在 “Needs manual check”。
+
+**审核 “Officeholder changes”。** 对每一条，打开该办公室的官方网站或县、市政府的公告，确认新任者确实已经就任，例如官网的现任者介绍已经换人，或者有宣誓就职的公告。确认不了（例如就职被推迟）就在 PR 分支上把这个文件改回原样，并在 `docs/data-notes/` 里记下原因。
+
+**手动提升。** 不想等月度运行时，任选一种做法：
+
+- 在本地运行 `python scripts/update/run.py --only promote`。这一步不需要 API key，也不需要安装 anthropic 包。它直接改写 `data/elections/` 里到期的文件，再运行数据校验和构建，PR 说明写到系统临时目录。看过改动后由你提交。只想先看结果的话，加 `--dry-run --out-dir <临时目录>`，改动写到那个目录，`data/` 不变。
+- 或者手动编辑 `data/elections/<id>.json`：`incumbent.name` 换成 `incumbent_elect.name`，`incumbent.since` 换成 `incumbent_elect.takes_office`，`incumbent.how` 写成 `{"v": "elected", "src": [与 name 相同的来源 id], "status": "verified"}`，删掉 `incumbent_elect`，`last_reviewed` 改为当天，然后运行 `python scripts/validate_data.py --strict`。
+
+## 14. 可选事项
 
 - **母语者抽查其余译文**：第一轮的 15 种译文也是机器翻译。请母语者重点看选举术语（登记、邮寄选票、提前投票、初选、大选）和隐私页，做法同第 10 节。
 - **自定义域名**：注册时打开域名隐私保护。在仓库 Settings → Pages → Custom domain 填写域名，然后：
@@ -348,7 +398,7 @@ Node 没有 Hmong 和 Ilocano 的日期和数字数据，所以这两种语言�
 - **Census API key**：流水线使用不需要 key 的 ACS Summary File，不必申请。
 - **隐私扫描的禁用词**：在仓库 Settings → Secrets and variables → Actions 里新建 secret `PRIVACY_DENYLIST`，内容是用逗号分隔的、不该出现在仓库里的词（例如你的姓名、邮箱前缀、学校或雇主名称）。校验和发布 workflow 会用它扫描全部文件，命中就失败。这个 secret 不会写进任何文件或日志。
 
-## 13. 重新启用被停用的定时 workflow
+## 15. 重新启用被停用的定时 workflow
 
 公开仓库连续 60 天没有任何活动（提交、PR、Issue 等）时，GitHub 会自动停用其中的定时 workflow（`monthly-update` 和 `census-refresh`），并给账号邮箱发通知。重新启用：
 
@@ -365,7 +415,7 @@ gh workflow enable census-refresh.yml --repo <owner>/<repo>
 
 每月审核合并更新 PR 本身就算仓库活动，所以只要按时处理月度 PR，一般不会被停用。启用后如果不想等到下个月 3 日，可以手动 Run workflow 补跑一次。
 
-## 14. 常见问题
+## 16. 常见问题
 
 **月度运行失败了怎么办？** 打开该次运行的页面，看 “Run the update pipeline” 步骤的日志和页面底部的 Summary（运行报告也会写在那里）。常见原因：API key 失效或额度用完（日志里有 401、429 或 400）、web search 被组织关闭、数据校验失败（这时不会开 PR，Summary 的 Validation 一节有原因）。
 

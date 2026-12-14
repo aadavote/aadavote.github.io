@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-redondo-beach-city",
+  "election_office": {
+    "name_en": "City of Redondo Beach, Office of the City Clerk",
+    "url": {
+      "v": "https://www.redondo.org/departments/city_clerk/elections.php",
+      "src": [
+        "rb-elections"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-310-318-0656",
+      "src": [
+        "rb-2025"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.lavote.gov/home/voting-elections/voter-registration/register-to-vote/register",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterstatus.sos.ca.gov/",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.redondo.org/departments/city_clerk/elections/election_results.php",
+      "src": [
+        "rb-elections"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-home",
+      "url": "https://www.lavote.gov/",
+      "title": "LAVote.gov",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rb-2025",
+      "url": "https://redondo.org/departments/city_clerk/elections/local_election-_march_2025.php",
+      "title": "General Municipal Election - March 4, 2025",
+      "publisher": "City of Redondo Beach, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    },
+    {
+      "id": "rb-elections",
+      "url": "https://www.redondo.org/departments/city_clerk/elections.php",
+      "title": "Elections",
+      "publisher": "City of Redondo Beach, Office of the City Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-14",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-14"
+}
