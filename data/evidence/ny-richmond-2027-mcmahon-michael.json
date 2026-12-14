@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "candidate_id": "ny-richmond-2027-mcmahon-michael",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "diversion",
+      "type": "A",
+      "summary_en": "An office page describes the HOPE program, which sends people arrested for low-level drug offenses to treatment services before arraignment.",
+      "quote": "HOPE is an innovative pre-arraignment diversion program which redirects low-level drug offenders to community-based health and treatment services",
+      "url": "https://www.statenislandda.org/our-efforts/",
+      "publisher": "Richmond County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "bail",
+      "type": "A",
+      "summary_en": "His office biography says he has called for changes to state bail law so judges can detain people considered a threat to public safety.",
+      "quote": "an overhaul of the state’s bail system to allow judges to detain pre-trial those who pose a threat to public safety",
+      "url": "https://www.statenislandda.org/about-michael-mcmahon/",
+      "publisher": "Richmond County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "hate_crimes",
+      "type": "C",
+      "summary_en": "A post shown on the office home page says acts of hate will not be tolerated on Staten Island.",
+      "quote": "Acts of hate will not be tolerated on Staten Island.",
+      "url": "https://www.statenislandda.org/",
+      "publisher": "Richmond County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

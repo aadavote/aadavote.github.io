@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ma-suffolk",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ma-mgl-12-12"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "ma-p26"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "ma-p26",
+        "ma-g26"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "semi_closed",
+      "src": [
+        "ma-primary"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Kevin R. Hayden",
+      "src": [
+        "suf-da"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ma-suffolk-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-09-01",
+            "src": [
+              "m173109"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Kevin R. Hayden",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 39251,
+                "src": [
+                  "m173109"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Linda G. Champion",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 20344,
+                "src": [
+                  "m173109"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Rachael S. Rollins",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 19136,
+                "src": [
+                  "m173109"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ma-suffolk-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "m173637"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Kevin R. Hayden",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 179200,
+                "src": [
+                  "m173637"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ma-mgl-12-12",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section12",
+      "title": "General Laws, Part I, Title II, Chapter 12, Section 12: District attorneys; qualifications; election; term",
+      "publisher": "The General Court of the Commonwealth of Massachusetts",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-p26",
+      "url": "https://electionstats.state.ma.us/elections/view/172913/",
+      "title": "2026 District Attorney Democratic Primary, Northern District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-g26",
+      "url": "https://electionstats.state.ma.us/elections/view/173535/",
+      "title": "2026 District Attorney General Election, Northern District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-primary",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-primary.htm",
+      "title": "How to Vote in a Primary",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "m173109",
+      "url": "https://electionstats.state.ma.us/elections/view/173109/",
+      "title": "2026 District Attorney Democratic Primary, Suffolk District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "m173637",
+      "url": "https://electionstats.state.ma.us/elections/view/173637/",
+      "title": "2026 District Attorney General Election, Suffolk District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "suf-da",
+      "url": "https://www.suffolkdistrictattorney.com/",
+      "title": "Suffolk County District Attorney's Office",
+      "publisher": "Suffolk County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

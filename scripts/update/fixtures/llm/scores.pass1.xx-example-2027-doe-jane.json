@@ -1,0 +1,63 @@
+{
+  "data": {
+    "dimensions": [
+      {
+        "code": "bail",
+        "score": 2,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Score based on the cited evidence for bail."
+      },
+      {
+        "code": "diversion",
+        "score": 2,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Score based on the cited evidence for diversion."
+      },
+      {
+        "code": "low_level",
+        "score": 3,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Score based on the cited evidence for low_level."
+      },
+      {
+        "code": "enhancements",
+        "score": null,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Not enough evidence."
+      },
+      {
+        "code": "juvenile",
+        "score": null,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Not enough evidence."
+      },
+      {
+        "code": "death_penalty",
+        "score": null,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Not enough evidence."
+      },
+      {
+        "code": "police_accountability",
+        "score": null,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Not enough evidence."
+      },
+      {
+        "code": "hate_crimes",
+        "score": 4,
+        "evidence_ids": [],
+        "conflict": false,
+        "rationale_en": "Score based on the cited evidence for hate_crimes."
+      }
+    ],
+    "summary_en": "Candidate X's documented positions include not requesting cash bail for misdemeanors, expanding diversion, citations for some low-level cases, and a proposed hate crimes unit."
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-snohomish",
+  "election_office": {
+    "name_en": "Snohomish County Auditor, Elections",
+    "url": {
+      "v": "https://www.snohomishcountywa.gov/Elections",
+      "src": [
+        "sno-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.snohomishcountywa.gov/3972/Register-to-Vote-or-Update-Registration",
+      "src": [
+        "sno-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voter.votewa.gov/",
+      "src": [
+        "wa-votewa"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.sos.wa.gov/elections/voters/voter-registration/drop-box-and-voting-center-locations",
+      "src": [
+        "wa-sos-elections"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.snohomishcountywa.gov/5737",
+      "src": [
+        "sno-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "wa-sos-voters"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "wa-sos-register"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "signature_match",
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "wa-votewa",
+      "url": "https://voter.votewa.gov/",
+      "title": "VoteWA Voter Portal",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-elections",
+      "url": "https://www.sos.wa.gov/elections",
+      "title": "Elections",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-mailfaq",
+      "url": "https://www.sos.wa.gov/elections/voters/helpful-information/frequently-asked-questions-voting-mail",
+      "title": "Frequently Asked Questions on Voting by Mail",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-voters",
+      "url": "https://www.sos.wa.gov/elections/voters",
+      "title": "Voters",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-register",
+      "url": "https://www.sos.wa.gov/elections/voters/voter-registration/register-vote-washington",
+      "title": "Register to Vote in Washington",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sno-home",
+      "url": "https://www.snohomishcountywa.gov/Elections",
+      "title": "Elections & Voter Registration",
+      "publisher": "Snohomish County Auditor",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

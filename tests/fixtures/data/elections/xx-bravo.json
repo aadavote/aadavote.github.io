@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-bravo",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Drew Fictional",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2025-01-06",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "appointed",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "xx-bravo-2028-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "xx-bravo-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "xx-bravo-2028-primary-dem-registration_deadline",
+        "contest_id": "xx-bravo-2028-primary-dem",
+        "kind": "registration_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "xx-bravo-2024-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2024-03-05",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Drew Fictional",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 51000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Emery Madeup",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 49000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Finley Invented",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 110000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 115000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 400000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "xx-bravo-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Drew Fictional",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 300000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Gray Notreal",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 100000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 400000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 420000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 500000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://elections.example.org/xx-bravo/calendar",
+      "title": "Example election page",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://elections.example.org/xx-bravo/results",
+      "title": "Certified results",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s3",
+      "url": "https://elections.example.org/xx-bravo/news",
+      "title": "Local news report",
+      "publisher": "Example Daily",
+      "tier": "secondary",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

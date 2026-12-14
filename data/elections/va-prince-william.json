@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-prince-william",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "va-217",
+        "va-1626"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "va-509"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "other",
+      "src": [
+        "va-509"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "va-530"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "va-const-7-4",
+        "va-1626"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Amy Ashworth",
+      "src": [
+        "pw-bio"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2020-01-01",
+      "src": [
+        "pw-bio"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "pw-bio"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "va-5yr"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "va-prince-william-2027-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2027-06-15",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "va-prince-william-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "va-prince-william-2027-general-election_day",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-prince-william-2027-general-registration_deadline",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-prince-william-2027-general-mail_ballot_request_deadline",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "mail_ballot_request_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-prince-william-2027-general-early_voting_start",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "early_voting_start",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-prince-william-2027-general-early_voting_end",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "early_voting_end",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-prince-william-2027-general-mail_ballot_return_deadline",
+        "contest_id": "va-prince-william-2027-general",
+        "kind": "mail_ballot_return_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2023,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "va-prince-william-2023-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2023-11-07",
+            "src": [
+              "h164450"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Amy K. Ashworth",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 70804,
+                "src": [
+                  "h164450"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Matthew B. \"Matt\" Lowery",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 60793,
+                "src": [
+                  "h164450"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 132038,
+            "src": [
+              "h164450"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "va-5yr",
+      "url": "https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf",
+      "title": "Five-Year Election Day Calendar 2026-2030 (rev. 2/2026)",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-217",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-217/",
+      "title": "Code of Virginia § 24.2-217",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-1626",
+      "url": "https://law.lis.virginia.gov/vacode/15.2-1626/",
+      "title": "Code of Virginia § 15.2-1626",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-509",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-509/",
+      "title": "Code of Virginia § 24.2-509",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-530",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-530/",
+      "title": "Code of Virginia § 24.2-530",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pw-bio",
+      "url": "https://www.pwcva.gov/department/commonwealth-attorney/commonwealths-attorney-bio",
+      "title": "Amy Ashworth - Biography",
+      "publisher": "Prince William County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "h164450",
+      "url": "https://historical.elections.virginia.gov/contest/164450",
+      "title": "2023 Commonwealth's Attorney General Election, Prince William County, Manassas City and Manassas Park City",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-const-7-4",
+      "url": "https://law.lis.virginia.gov/constitution/article7/section4/",
+      "title": "Constitution of Virginia, Article VII, Section 4 (County and city officers)",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "hi-kauai",
+  "election_office": {
+    "name_en": "County of Kauai Elections Division (Office of the County Clerk)",
+    "url": {
+      "v": "https://www.kauai.gov/elections",
+      "src": [
+        "hi-oe-ced"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-808-241-4800",
+      "src": [
+        "hi-oe-ced"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://olvr.hawaii.gov/",
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://elections.hawaii.gov/resources/county-election-divisions/",
+      "src": [
+        "hi-oe-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://elections.hawaii.gov/voter-service-centers-and-places-of-deposit/",
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://elections.hawaii.gov/voting/voting-in-hawaii/",
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://elections.hawaii.gov/voter-service-centers-and-places-of-deposit/",
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://elections.hawaii.gov/election-results/",
+      "src": [
+        "hi-oe-results"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "hi-oe-vih"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "hi-oe-vih"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "hi-oe-vih"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "hi-oe-voting"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "hi-oe-vih"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "signature_match",
+      "src": [
+        "hi-oe-vih"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "zh",
+      "haw",
+      "ilo",
+      "tl"
+    ],
+    "src": [
+      "hi-oe-voting"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "hi-oe-ced",
+      "url": "https://elections.hawaii.gov/resources/county-election-divisions/",
+      "title": "County Election Divisions",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-results",
+      "url": "https://elections.hawaii.gov/election-results/",
+      "title": "Election Results",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-vih",
+      "url": "https://elections.hawaii.gov/voting/voting-in-hawaii/",
+      "title": "Voting in Hawaii",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-voting",
+      "url": "https://elections.hawaii.gov/voting/",
+      "title": "Voting",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-reg",
+      "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+      "title": "Registration",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-fulton",
+  "election_office": {
+    "name_en": "Fulton County Registration and Elections",
+    "url": {
+      "v": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Registration-and-Elections",
+      "src": [
+        "fu-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "404-612-7020",
+      "src": [
+        "fu-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://mvp.sos.ga.gov/s/olvr-home",
+      "src": [
+        "ga-olvr"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://mvp.sos.ga.gov/s/",
+      "src": [
+        "ga-mvp"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://mvp.sos.ga.gov/s/",
+      "src": [
+        "fu-early"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "gw-absentee"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "fu-early"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "fu-faq"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "fu-reg"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_required",
+      "src": [
+        "fu-faq"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "ga-mvp",
+      "url": "https://mvp.sos.ga.gov/s/",
+      "title": "My Voter Page",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-absentee",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting/absentee",
+      "title": "Absentee Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fu-el",
+      "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Registration-and-Elections",
+      "title": "Registration and Elections",
+      "publisher": "Fulton County, Georgia",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-olvr",
+      "url": "https://mvp.sos.ga.gov/s/olvr-home",
+      "title": "Welcome to GA Online Voter Registration",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fu-faq",
+      "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Registration-and-Elections/Voting-FAQs",
+      "title": "Voting FAQs",
+      "publisher": "Fulton County Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fu-reg",
+      "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Registration-and-Elections/Voter-Registration",
+      "title": "Voter Registration",
+      "publisher": "Fulton County Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fu-early",
+      "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Registration-and-Elections/Early-Voting-Locations",
+      "title": "Early Voting Locations",
+      "publisher": "Fulton County Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

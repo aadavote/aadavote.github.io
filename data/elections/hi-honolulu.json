@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "hi-honolulu",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "hi-manual-2024"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "two_terms",
+      "src": [
+        "hnl-charter-2020"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Steve Alm",
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "hi-2024p-cch"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "hi-honolulu-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "hi-honolulu-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "hi-honolulu-2024-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2024-08-10",
+            "src": [
+              "hi-2024p-cch"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Steve Alm",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 127367,
+                "src": [
+                  "hi-2024p-cch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 177108,
+            "src": [
+              "hi-2024p-cch"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 548261,
+            "src": [
+              "hi-2024p-cch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "hi-honolulu-2020-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2020-08-08",
+            "src": [
+              "hi-2020p-cch"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Steve Alm",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 96459,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Megan Kau",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 58389,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jacquie Esser",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 47043,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Dwight K. Nadamoto",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 15799,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Robert (RJ) Brown",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 12505,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Tae Kim",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 8812,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Anosh H. Yaqoob",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 1610,
+                "src": [
+                  "hi-2020p-cch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 275744,
+            "src": [
+              "hi-2020p-cch"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 525153,
+            "src": [
+              "hi-2020p-cch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "hi-honolulu-2020-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2020-11-03",
+            "src": [
+              "hi-2020g-cch"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Steve Alm",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 199399,
+                "src": [
+                  "hi-2020g-cch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Megan Kau",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 159745,
+                "src": [
+                  "hi-2020g-cch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 385442,
+            "src": [
+              "hi-2020g-cch"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 549935,
+            "src": [
+              "hi-2020g-cch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hi-2020g-cch",
+      "url": "https://files.hawaii.gov/elections/files/results/2020/general/cch.pdf",
+      "title": "General Election 2020, City and County of Honolulu: Final Summary Report",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-2020p-cch",
+      "url": "https://files.hawaii.gov/elections/files/results/2020/primary/cch.pdf",
+      "title": "Primary Election 2020, City and County of Honolulu: Final Summary Report",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-2024p-cch",
+      "url": "https://files.hawaii.gov/elections/files/results/2024/Primary/cch.pdf",
+      "title": "Primary Election 2024, City and County of Honolulu: Summary Report (Final)",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2024",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2024-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2024 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2026",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2026 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-elected",
+      "url": "https://elections.hawaii.gov/resources/elected-officials/",
+      "title": "Elected Officials",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hnl-charter-2020",
+      "url": "https://www.honolulu.gov/elections/charter-amendment-2020/",
+      "title": "2020 Charter Amendments",
+      "publisher": "Honolulu Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

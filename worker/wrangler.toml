@@ -1,0 +1,28 @@
+# Cloudflare Worker configuration for the analytics collector.
+#
+# This file holds no account id, database id or account-specific name.
+# The deploy-worker workflow (.github/workflows/deploy-worker.yml) copies it to
+# wrangler.ci.toml on the runner, fills in ALLOWED_ORIGINS, RETENTION_MONTHS and
+# MIN_CELL, and appends the D1 binding with the database id it looked up.
+# The account comes from the CLOUDFLARE_ACCOUNT_ID secret and EXPORT_TOKEN is set
+# with `wrangler secret put`.
+
+name = "da-guide-analytics"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+# Persisted Workers logs would include request metadata. The collector logs
+# nothing itself, and platform logs stay off.
+[observability]
+enabled = false
+
+# Daily purge of rows older than RETENTION_MONTHS.
+[triggers]
+crons = ["37 4 * * *"]
+
+[vars]
+ALLOWED_ORIGINS = ""
+RETENTION_MONTHS = "24"
+MIN_CELL = "10"

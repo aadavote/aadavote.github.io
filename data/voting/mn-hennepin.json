@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mn-hennepin",
+  "election_office": {
+    "name_en": "Hennepin County Elections",
+    "url": {
+      "v": "https://www.hennepincounty.gov/services/elections",
+      "src": [
+        "hen-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "612-348-5151",
+      "src": [
+        "hen-res"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://mnvotes.sos.mn.gov/VoterRegistration/index",
+      "src": [
+        "mn-register"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://mnvotes.sos.mn.gov/voterstatuscheck/index",
+      "src": [
+        "mn-status"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://pollfinder.sos.mn.gov/",
+      "src": [
+        "mn-pollfinder"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.hennepincounty.gov/services/elections/absentee-early-voting",
+      "src": [
+        "hen-abs"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.hennepincounty.gov/services/elections/absentee-early-voting",
+      "src": [
+        "hen-abs"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.hennepincounty.gov/services/elections/election-results",
+      "src": [
+        "hen-res"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "rc-eday"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "rc-basics",
+        "rc-eday"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "mn-register",
+      "url": "https://mnvotes.sos.mn.gov/VoterRegistration/index",
+      "title": "Register to Vote or Update Your Registration",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn-status",
+      "url": "https://mnvotes.sos.mn.gov/voterstatuscheck/index",
+      "title": "Find Your Minnesota Voter Registration",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn-pollfinder",
+      "url": "https://pollfinder.sos.mn.gov/",
+      "title": "Minnesota Voting Information Portal",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-basics",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/voting-basics",
+      "title": "Voting Basics",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-before",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-before-election-day",
+      "title": "Vote Before Election Day",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-eday",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-on-election-day",
+      "title": "Vote on Election Day",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hen-el",
+      "url": "https://www.hennepincounty.gov/services/elections",
+      "title": "Elections",
+      "publisher": "Hennepin County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hen-res",
+      "url": "https://www.hennepincounty.gov/services/elections/election-results",
+      "title": "Election results",
+      "publisher": "Hennepin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hen-abs",
+      "url": "https://www.hennepincounty.gov/services/elections/absentee-early-voting",
+      "title": "Absentee and early voting",
+      "publisher": "Hennepin County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hen-edv",
+      "url": "https://www.hennepincounty.gov/services/elections/election-day-voting",
+      "title": "Election Day voting",
+      "publisher": "Hennepin County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-montgomery",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "va-code-15-2-1626"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "va-509"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "other",
+      "src": [
+        "va-509"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "va-530"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Patrick Jensen",
+      "src": [
+        "mont-ca"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2026-08-01",
+      "src": [
+        "mont-ca"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "va-5yr"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "va-montgomery-2027-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2027-06-15",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "va-montgomery-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "va-montgomery-2027-general-election_day",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "va-5yr"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-montgomery-2027-general-registration_deadline",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-montgomery-2027-general-mail_ballot_request_deadline",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "mail_ballot_request_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-montgomery-2027-general-early_voting_start",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "early_voting_start",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-montgomery-2027-general-early_voting_end",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "early_voting_end",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "va-montgomery-2027-general-mail_ballot_return_deadline",
+        "contest_id": "va-montgomery-2027-general",
+        "kind": "mail_ballot_return_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2023,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "va-montgomery-2023-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2023-11-07",
+            "src": [
+              "h164469"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Mary K. Pettitt",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 21418,
+                "src": [
+                  "h164469"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 22032,
+            "src": [
+              "h164469"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2012,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "va-montgomery-2012-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2012-11-06",
+            "src": [
+              "h45005"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Mary Kathryn Pettitt",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 19601,
+                "src": [
+                  "h45005"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Peggy Harris Frank",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 17655,
+                "src": [
+                  "h45005"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 37516,
+            "src": [
+              "h45005"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "va-code-15-2-1626",
+      "url": "https://law.lis.virginia.gov/vacode/15.2-1626/",
+      "title": "Code of Virginia 15.2-1626 Attorney for the Commonwealth",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-509",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-509/",
+      "title": "Code of Virginia § 24.2-509",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-530",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-530/",
+      "title": "Code of Virginia § 24.2-530",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-5yr",
+      "url": "https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf",
+      "title": "Five-Year Election Day Calendar 2026-2030 (rev. 2/2026)",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mont-ca",
+      "url": "https://www.montgomerycountyva.gov/1/departments-services/commonwealths-attorney/about-the-commonwealth's-attorney",
+      "title": "About the Commonwealth's Attorney",
+      "publisher": "Montgomery County, Virginia",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "h164469",
+      "url": "https://historical.elections.virginia.gov/contest/164469",
+      "title": "2023 Commonwealth's Attorney General Election, Montgomery County",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "h45005",
+      "url": "https://historical.elections.virginia.gov/contest/45005",
+      "title": "2012 Commonwealth's Attorney General Election, Montgomery County",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

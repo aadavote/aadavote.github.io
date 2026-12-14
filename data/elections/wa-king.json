@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-king",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "king-ord-18308"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "king-ord-18308"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Leesa Manion",
+      "src": [
+        "king-2026g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "king-2026g"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "wa-king-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "wa-king-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-king-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "king-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Leesa Manion",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 641269,
+                "src": [
+                  "king-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 654057,
+            "src": [
+              "king-2026g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 954667,
+            "src": [
+              "king-2026g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1460414,
+            "src": [
+              "king-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-king-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "king-2022g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Leesa Manion",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 457090,
+                "src": [
+                  "king-2022g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jim Ferrell",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 332254,
+                "src": [
+                  "king-2022g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 896022,
+            "src": [
+              "king-2022g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1383660,
+            "src": [
+              "king-2022g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "king-2022g",
+      "url": "https://kingcounty.gov/en/dept/elections/results/2022/november-general",
+      "title": "November 8, 2022 General Election results (certified)",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "king-2026g",
+      "url": "https://kingcounty.gov/en/dept/elections/results/2026/november-general",
+      "title": "November 3, 2026 General Election results (certified)",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "king-ord-18308",
+      "url": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance%2018308.pdf",
+      "title": "Ordinance 18308 (charter amendment: nonpartisan prosecuting attorney)",
+      "publisher": "King County Council",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

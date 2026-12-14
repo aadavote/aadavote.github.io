@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mi-wayne",
+  "election_office": {
+    "name_en": "Wayne County Clerk, Elections Division",
+    "url": {
+      "v": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/Elections",
+      "src": [
+        "wy-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "313-224-5525",
+      "src": [
+        "wy-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/Elections/Election-Results-Candidates",
+      "src": [
+        "wy-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "wy-el",
+      "url": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/Elections",
+      "title": "Elections",
+      "publisher": "Wayne County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

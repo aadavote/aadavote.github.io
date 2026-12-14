@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-solano",
+  "election_office": {
+    "name_en": "Solano County Registrar of Voters",
+    "url": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters",
+      "src": [
+        "sol-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-707-784-6675",
+      "src": [
+        "sol-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters/voter-registration",
+      "src": [
+        "sol-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterstatus.sos.ca.gov/",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters/sample-ballotpolling-place-lookup",
+      "src": [
+        "sol-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters/voting-mail",
+      "src": [
+        "sol-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters/voting-mail/translated-ballot-request",
+      "src": [
+        "sol-vbm"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://www.solanocounty.gov/government/registrar-voters/historic-election-results",
+      "src": [
+        "sol-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "tl",
+      "vi",
+      "zh"
+    ],
+    "src": [
+      "sol-vbm",
+      "ca-sos-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sol-home",
+      "url": "https://www.solanocounty.gov/government/registrar-voters",
+      "title": "Registrar of Voters",
+      "publisher": "Solano County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sol-vbm",
+      "url": "https://www.solanocounty.gov/government/registrar-voters/voting-mail",
+      "title": "Voting By Mail",
+      "publisher": "Solano County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-lang",
+      "url": "https://www.sos.ca.gov/elections/voting-resources/language-requirements",
+      "title": "Language Requirements: Ballot Translations and Posting Requirements Summary by County (effective January 1, 2026)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

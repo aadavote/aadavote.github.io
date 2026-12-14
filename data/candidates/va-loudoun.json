@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-loudoun",
+  "cycle": 2027,
+  "list_status": {
+    "v": "preliminary",
+    "src": [
+      "ln-ruzic",
+      "vpap-and"
+    ],
+    "status": "secondary"
+  },
+  "candidates": [
+    {
+      "id": "va-loudoun-2027-anderson-bob",
+      "name": "Bob Anderson",
+      "ballot_order": null,
+      "party": {
+        "v": "REP",
+        "src": [
+          "vpap-and"
+        ],
+        "status": "secondary"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "loud-ca"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": "https://votebobanderson.com/",
+        "src": [
+          "vpap-and",
+          "and-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": "https://www.loudoun.gov/4256/About-the-Office",
+        "src": [
+          "loud-ca"
+        ],
+        "status": "verified"
+      }
+    },
+    {
+      "id": "va-loudoun-2027-ruzic-ryan",
+      "name": "Ryan Ruzic",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "ln-ruzic"
+        ],
+        "status": "secondary"
+      },
+      "incumbent": false,
+      "status": {
+        "v": "declared",
+        "src": [
+          "ln-ruzic",
+          "brl-ruzic"
+        ],
+        "status": "secondary"
+      },
+      "contest_ids": [
+        "va-loudoun-2027-primary"
+      ],
+      "campaign_url": {
+        "v": "https://www.ruzic4loudoun.com/",
+        "src": [
+          "ln-ruzic",
+          "ruz-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "loud-ca",
+      "url": "https://www.loudoun.gov/4256/About-the-Office",
+      "title": "About the Office",
+      "publisher": "Loudoun County Commonwealth's Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "vpap-and",
+      "url": "https://www.vpap.org/candidates/344213-bob-anderson/",
+      "title": "Bob Anderson",
+      "publisher": "Virginia Public Access Project (VPAP)",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ln-ruzic",
+      "url": "https://www.loudounnow.com/news/ruzic-launches-bid-for-commonwealth-s-attorney/article_1c4538e0-ac09-4fb8-866f-3599a1438368.html",
+      "title": "Ruzic launches bid for Commonwealth's Attorney (2026-05-06)",
+      "publisher": "Loudoun Now",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "brl-ruzic",
+      "url": "https://blueridgeleader.com/ruzic-announces-campaign-for-commonwealths-attorney/",
+      "title": "Ruzic announces campaign for Commonwealth's Attorney",
+      "publisher": "Blue Ridge Leader",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "and-camp",
+      "url": "https://votebobanderson.com/about",
+      "title": "Meet Bob (campaign site)",
+      "publisher": "Friends of Bob Anderson",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ruz-camp",
+      "url": "https://www.ruzic4loudoun.com/",
+      "title": "Ryan Ruzic for Loudoun Commonwealth's Attorney (campaign site)",
+      "publisher": "Ryan Ruzic for Loudoun",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

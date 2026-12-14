@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-los-angeles",
+  "election_office": {
+    "name_en": "Los Angeles County Registrar-Recorder/County Clerk",
+    "url": {
+      "v": "https://www.lavote.gov/",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-800-815-2666",
+      "src": [
+        "la-contact"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.lavote.gov/home/voting-elections/voter-registration/register-to-vote/register",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterstatus.sos.ca.gov/",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://locator.lavote.net/locations/vc",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.lavote.gov/home/voting-elections/voting-options/vote-by-mail/how-to-vote-by-mail",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://locator.lavote.net/locations/vc",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.lavote.gov/home/voting-elections/voter-education/multilingual-services-program/language-services-program",
+      "src": [
+        "la-contact"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://www.lavote.gov/home/voting-elections/current-elections/election-results",
+      "src": [
+        "la-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "hy",
+      "bn",
+      "my",
+      "zh",
+      "km",
+      "fa",
+      "tl",
+      "gu",
+      "hi",
+      "id",
+      "ja",
+      "ko",
+      "mn",
+      "ru",
+      "es",
+      "te",
+      "th",
+      "vi"
+    ],
+    "src": [
+      "la-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-contact",
+      "url": "https://www.lavote.gov/contact-us/contact-us",
+      "title": "Contact Us",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-home",
+      "url": "https://www.lavote.gov/",
+      "title": "LAVote.gov",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-lang",
+      "url": "https://www.lavote.gov/home/voting-elections/voter-education/multilingual-services-program/language-services-program",
+      "title": "Language Services Program",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

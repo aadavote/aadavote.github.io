@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-orange",
+  "election_office": {
+    "name_en": "Orange County Registrar of Voters",
+    "url": {
+      "v": "https://ocvote.gov/",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-714-567-7600",
+      "src": [
+        "oc-about"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://ocvote.gov/registration/register-to-vote",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterstatus.sos.ca.gov/",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://ocvote.gov/voting/voting-and-dropoff-locations-by-election",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://ocvote.gov/voting/vote-by-mail-voting",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://ocvote.gov/voting/voting-and-dropoff-locations-by-election",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://ocvote.gov/voting/translated-election-materials",
+      "src": [
+        "oc-transl"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://ocvote.gov/results",
+      "src": [
+        "oc-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "vi",
+      "zh",
+      "ko"
+    ],
+    "src": [
+      "oc-home"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "oc-about",
+      "url": "https://ocvote.gov/about",
+      "title": "About",
+      "publisher": "Orange County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "oc-home",
+      "url": "https://ocvote.gov/",
+      "title": "OC Vote",
+      "publisher": "Orange County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "oc-transl",
+      "url": "https://ocvote.gov/voting/translated-election-materials",
+      "title": "Translated Election Materials",
+      "publisher": "Orange County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

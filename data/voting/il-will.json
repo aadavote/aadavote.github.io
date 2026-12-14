@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "il-will",
+  "election_office": {
+    "name_en": "Will County Clerk",
+    "url": {
+      "v": "https://www.willcountyclerk.gov/",
+      "src": [
+        "wl-clerk"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "815-740-4615",
+      "src": [
+        "wl24"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://ova.elections.il.gov/",
+      "src": [
+        "il-ova"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+      "src": [
+        "il-lookup"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "il-ova",
+      "url": "https://ova.elections.il.gov/",
+      "title": "Illinois Online Voter Registration Application",
+      "publisher": "Illinois State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "il-lookup",
+      "url": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+      "title": "Registration Lookup",
+      "publisher": "Illinois State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl-clerk",
+      "url": "https://www.willcountyclerk.gov/",
+      "title": "Will County Clerk",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl24",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2024GeneralElection/CanvassBook.pdf",
+      "title": "General Election November 5, 2024, Election Canvass",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,56 @@
+{
+  "data": {
+    "items": [
+      {
+        "contest_type": "general",
+        "party": "",
+        "kind": "election_day",
+        "date": "2027-11-02",
+        "time_local": "",
+        "note_code": "none",
+        "source_url": "https://vote.example.gov/2027/calendar",
+        "page_text": "General Election Tuesday, November 2, 2027"
+      },
+      {
+        "contest_type": "general",
+        "party": "",
+        "kind": "registration_deadline",
+        "date": "2027-10-18",
+        "time_local": "23:59",
+        "note_code": "none",
+        "source_url": "https://vote.example.gov/2027/calendar",
+        "page_text": "Voter registration deadline (General) 10/18/2027"
+      },
+      {
+        "contest_type": "primary",
+        "party": "",
+        "kind": "election_day",
+        "date": "2027-06-15",
+        "time_local": "",
+        "note_code": "none",
+        "source_url": "https://vote.example.gov/2027/calendar",
+        "page_text": "Primary Election June 15th, 2027"
+      },
+      {
+        "contest_type": "general",
+        "party": "",
+        "kind": "mail_ballot_return_deadline",
+        "date": "2027-11-09",
+        "time_local": "",
+        "note_code": "postmarked_by",
+        "source_url": "https://vote.example.gov/2027/calendar",
+        "page_text": "Vote-by-mail ballots must be postmarked by Election Day."
+      },
+      {
+        "contest_type": "general",
+        "party": "",
+        "kind": "early_voting_start",
+        "date": "2027-10-23",
+        "time_local": "",
+        "note_code": "none",
+        "source_url": "https://news.example.com/early-voting",
+        "page_text": "Early voting starts October 23, 2027"
+      }
+    ]
+  }
+}

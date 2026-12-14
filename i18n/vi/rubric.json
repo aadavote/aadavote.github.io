@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Cách tiếp cận khoan dung hơn",
+    "label_max": "Cách tiếp cận nghiêm khắc hơn"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Ít nhấn mạnh hơn",
+    "label_max": "Nhấn mạnh hơn"
+  },
+  "note": "Chỉ số mô tả các lập trường và hồ sơ đã được ghi nhận. Giá trị cao hơn hay thấp hơn không có nghĩa là tốt hơn hay xấu hơn.",
+  "evidence_types": {
+    "A": "Hồ sơ khi tại nhiệm và chính sách bằng văn bản của văn phòng",
+    "B": "Cương lĩnh tranh cử, hoặc bản câu hỏi do ứng cử viên ký tên",
+    "C": "Trích dẫn trực tiếp từ một cuộc tranh luận hoặc phỏng vấn",
+    "D": "Mô tả của bên thứ ba (chỉ làm thông tin nền, không dùng để chấm điểm)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Thả trước khi xét xử và tiền bảo lãnh bằng tiền mặt",
+      "question": "Khi nào ứng cử viên hoặc văn phòng yêu cầu tiền bảo lãnh bằng tiền mặt hoặc tạm giam trước khi xét xử?",
+      "anchors": {
+        "1": "Ủng hộ việc chấm dứt tiền bảo lãnh bằng tiền mặt, hoặc chính sách của văn phòng chỉ đạo các công tố viên không yêu cầu tiền bảo lãnh bằng tiền mặt đối với hầu hết các tội danh.",
+        "2": "Ủng hộ việc hạn chế rộng rãi tiền bảo lãnh bằng tiền mặt, chẳng hạn như không yêu cầu đối với hầu hết các tội nhẹ và nhiều trọng tội không bạo lực, đồng thời vẫn giữ lại cho các tội danh khác.",
+        "3": "Giữ tiền bảo lãnh bằng tiền mặt như một lựa chọn và ủng hộ những thay đổi có giới hạn đối với các vụ án nhẹ, không bạo lực. Quyết định theo từng vụ.",
+        "4": "Yêu cầu tiền bảo lãnh bằng tiền mặt trong hầu hết các vụ án trên mức thấp nhất và ủng hộ việc yêu cầu tạm giam đối với một nhóm tội danh rộng hơn. Chỉ cởi mở với những thay đổi nhỏ.",
+        "5": "Phản đối cải cách bảo lãnh, ủng hộ mở rộng việc tạm giam trước khi xét xử, và yêu cầu tiền bảo lãnh bằng tiền mặt như một thông lệ."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Chuyển hướng và các lựa chọn thay thế cho việc giam giữ",
+      "question": "Ứng cử viên hoặc văn phòng sử dụng các chương trình chuyển hướng thay cho truy tố hoặc giam giữ rộng rãi đến mức nào?",
+      "anchors": {
+        "1": "Coi chuyển hướng là mặc định đối với các nhóm vụ án rộng, kể cả một số trọng tội, và ủng hộ việc mở rộng.",
+        "2": "Ủng hộ việc mở rộng chuyển hướng vượt ra ngoài các vụ phạm lần đầu và vụ án nhẹ sang một số trọng tội được chọn, với điều kiện đủ tiêu chuẩn được quy định theo nhóm.",
+        "3": "Ủng hộ chuyển hướng hiện có cho các vụ phạm lần đầu và vụ án nhẹ, kèm theo điều kiện.",
+        "4": "Chỉ ủng hộ chuyển hướng cho một nhóm hẹp các vụ phạm lần đầu, tội nhẹ và thiên về tiêu chuẩn hoặc điều kiện chặt chẽ hơn.",
+        "5": "Ủng hộ việc thu hẹp hoặc chấm dứt các chương trình chuyển hướng và nhấn mạnh việc truy tố."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Truy tố các tội nhẹ",
+      "question": "Ứng cử viên hoặc văn phòng xử lý các tội nhẹ và các tội vi phạm trật tự công cộng như thế nào?",
+      "anchors": {
+        "1": "Có danh sách đã công bố các tội mà văn phòng thường không truy tố (ví dụ, tàng trữ ma túy đơn thuần hoặc trốn vé), hoặc một chính sách tương tự.",
+        "2": "Không truy tố hoặc chuyển hướng một số nhóm tội nhẹ theo chính sách, nhưng không có danh sách không truy tố rộng.",
+        "3": "Truy tố các tội nhẹ nhưng có xu hướng giảm tội danh hoặc xử lý bằng giấy phạt. Quyết định theo từng vụ.",
+        "4": "Truy tố hầu hết các tội nhẹ theo đúng tội danh và ủng hộ việc thực thi mạnh hơn đối với một số tội được chọn, chẳng hạn như trộm cắp trong cửa hàng bán lẻ.",
+        "5": "Cam kết truy tố mọi tội nhẹ và tội vi phạm trật tự công cộng, kể cả trộm cắp trong cửa hàng bán lẻ, và chấm dứt các chính sách không truy tố."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Tình tiết tăng nặng hình phạt và mức án tối thiểu bắt buộc",
+      "question": "Ứng cử viên hoặc văn phòng sử dụng các tình tiết tăng nặng hình phạt, mức án tối thiểu bắt buộc và các cáo buộc \"ba lần phạm tội\" như thế nào?",
+      "anchors": {
+        "1": "Cấm hoặc hạn chế nghiêm ngặt việc sử dụng các tình tiết tăng nặng hình phạt, mức án tối thiểu bắt buộc và các cáo buộc \"ba lần phạm tội\".",
+        "2": "Giới hạn các tình tiết tăng nặng trong một nhóm vụ án nghiêm trọng đã được xác định và yêu cầu cấp trên phê duyệt hoặc một hình thức xem xét tương tự.",
+        "3": "Sử dụng các tình tiết tăng nặng một cách chọn lọc, chỉ trong các vụ án bạo lực nghiêm trọng.",
+        "4": "Sử dụng các tình tiết tăng nặng trong hầu hết các vụ án mà chúng được áp dụng, không tìm kiếm các mức án tối thiểu bắt buộc mới.",
+        "5": "Cam kết sử dụng mọi tình tiết tăng nặng có sẵn và ủng hộ các bản án dài hơn hoặc các mức án tối thiểu bắt buộc mới."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Chuyển người chưa thành niên sang tòa án dành cho người lớn",
+      "question": "Khi nào ứng cử viên hoặc văn phòng tìm cách chuyển người chưa thành niên sang tòa án dành cho người lớn?",
+      "anchors": {
+        "1": "Cam kết không chuyển người chưa thành niên sang tòa án dành cho người lớn.",
+        "2": "Chỉ tìm cách chuyển trong những trường hợp hiếm hoi theo một tiêu chuẩn bằng văn bản chặt chẽ, với nguyên tắc suy đoán được nêu rõ là không chuyển.",
+        "3": "Chỉ tìm cách chuyển trong từng vụ riêng lẻ liên quan đến các tội bạo lực nghiêm trọng nhất.",
+        "4": "Tìm cách chuyển trong phạm vi rộng hơn các vụ án nghiêm trọng và ủng hộ việc giữ nguyên các luật chuyển hiện hành.",
+        "5": "Ủng hộ việc mở rộng chuyển sang tòa án dành cho người lớn hoặc tìm cách áp dụng các hình phạt nặng hơn đối với người chưa thành niên."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Án tử hình",
+      "question": "Ở tiểu bang nơi án tử hình là hợp pháp, khi nào ứng cử viên hoặc văn phòng yêu cầu án này?",
+      "anchors": {
+        "1": "Cam kết không yêu cầu án tử hình.",
+        "2": "Chỉ yêu cầu trong các vụ án đặc biệt, theo một chính sách đã nêu khiến việc yêu cầu khó xảy ra.",
+        "3": "Chỉ yêu cầu trong một số ít vụ án đặc biệt.",
+        "4": "Sẽ cân nhắc yêu cầu trong hầu hết các vụ án đáp ứng tiêu chí pháp lý, sau khi xem xét vụ án.",
+        "5": "Sẽ yêu cầu bất cứ khi nào luật cho phép."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Trách nhiệm giải trình về hành vi sai phạm của cảnh sát",
+      "question": "Ứng cử viên hoặc văn phòng nhấn mạnh đến mức nào việc điều tra và truy tố hành vi sai phạm của cảnh sát? (1 = ít nhấn mạnh, 5 = nhấn mạnh nhiều)",
+      "anchors": {
+        "1": "Dựa vào các thủ tục nội bộ của cảnh sát và phản đối việc xem xét độc lập.",
+        "2": "Xem xét các vụ việc do cảnh sát hoặc các cơ quan giám sát chuyển đến, không có quy trình độc lập riêng của văn phòng.",
+        "3": "Nêu rằng văn phòng sẽ truy tố hành vi sai phạm theo luật, không có cơ chế cụ thể.",
+        "4": "Nêu ít nhất một cơ chế cụ thể, chẳng hạn như quy trình xem xét độc lập hoặc công khai các sĩ quan có kết luận về độ tin cậy, nhưng chưa có một chương trình đầy đủ.",
+        "5": "Có các cam kết hoặc thực tiễn cụ thể: một đơn vị điều tra độc lập, danh sách Brady công khai, và dữ liệu đã công bố về các vụ việc liên quan."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Truy tố tội ác thù ghét",
+      "question": "Ứng cử viên hoặc văn phòng nhấn mạnh đến mức nào việc truy tố tội ác thù ghét? (1 = ít nhấn mạnh, 5 = nhấn mạnh nhiều)",
+      "anchors": {
+        "1": "Nêu rằng nên sử dụng ít hơn các cáo buộc hoặc tình tiết tăng nặng về tội ác thù ghét.",
+        "2": "Bày tỏ sự dè dặt về các cáo buộc tội ác thù ghét nhưng sẽ sử dụng trong các vụ rõ ràng.",
+        "3": "Nêu một cách chung chung rằng văn phòng sẽ truy tố tội ác thù ghét.",
+        "4": "Nêu ít nhất một biện pháp cụ thể, chẳng hạn như một công tố viên được chỉ định hoặc dịch vụ ngôn ngữ cho nạn nhân.",
+        "5": "Có các cam kết hoặc thực tiễn cụ thể: một đơn vị hoặc công tố viên chuyên trách, dịch vụ ngôn ngữ cho nạn nhân, dữ liệu vụ án đã công bố, và hoạt động tiếp cận cộng đồng."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Các loại bằng chứng: A là hồ sơ khi tại nhiệm và chính sách bằng văn bản của văn phòng; B là cương lĩnh tranh cử hoặc bản câu hỏi do ứng cử viên ký tên; C là trích dẫn trực tiếp từ một cuộc tranh luận hoặc phỏng vấn; D là mô tả của bên thứ ba. A và B được ưu tiên, C đứng sau, còn D chỉ là thông tin nền và không bao giờ được dùng để chấm điểm.",
+    "Một tiêu chí chỉ được chấm điểm khi có ít nhất một mục loại A hoặc B, hoặc ít nhất hai mục loại C từ các nguồn khác nhau. Nếu không, tiêu chí đó không có điểm.",
+    "Chỉ số tổng hợp chỉ được hiển thị khi có ít nhất ba tiêu chí tổng hợp được chấm điểm. Nếu không, chỉ số được báo cáo là không đủ thông tin.",
+    "Bằng chứng trong bốn năm gần nhất được ưu tiên. Khi hồ sơ của người đương nhiệm và các phát biểu tranh cử mâu thuẫn nhau, hồ sơ có trọng lượng hơn và phần lý giải ghi chú sự mâu thuẫn.",
+    "Cùng một bộ các loại nguồn được tìm kiếm cho mọi ứng cử viên trong một cuộc bầu cử: trang web vận động tranh cử, trang web hiện tại của văn phòng, các bản câu hỏi dành cho ứng cử viên của các tờ báo địa phương lớn, các bản câu hỏi dành cho ứng cử viên của Ballotpedia, và hồ sơ các cuộc tranh luận công khai. Hồ sơ tìm kiếm được lưu giữ để có thể so sánh phạm vi.",
+    "Mỗi trích dẫn dài tối đa 25 từ và phải xuất hiện nguyên văn trên trang nguồn. Quy trình cập nhật tải lại trang đó để kiểm tra.",
+    "Việc thiếu bằng chứng không ngụ ý bất kỳ điểm số nào. Không có bằng chứng thì không có điểm."
+  ],
+  "composite_rule": "Chỉ số tổng hợp là trung bình cộng của các tiêu chí tổng hợp đã được chấm điểm, làm tròn đến một chữ số thập phân, được hiển thị cùng với điểm thấp nhất và cao nhất của các tiêu chí và số tiêu chí đã chấm điểm. Hai tiêu chí độc lập được hiển thị riêng và không thuộc chỉ số tổng hợp.",
+  "confidence_rules": {
+    "high": "Ít nhất bốn tiêu chí tổng hợp, mỗi tiêu chí có bằng chứng loại A hoặc B, và các bằng chứng nhất quán với nhau.",
+    "medium": "Đạt ngưỡng chấm điểm, nhưng một số tiêu chí chỉ dựa vào bằng chứng loại C, hoặc có mâu thuẫn đã được ghi nhận.",
+    "low": "Vừa đạt ngưỡng, hoặc hai lượt chấm điểm độc lập chênh nhau hơn một điểm ở bất kỳ tiêu chí nào."
+  }
+}

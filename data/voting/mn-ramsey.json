@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mn-ramsey",
+  "election_office": {
+    "name_en": "Ramsey County Elections",
+    "url": {
+      "v": "https://www.ramseycountymn.gov/residents/elections-voting",
+      "src": [
+        "ram-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "651-266-2171",
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://mnvotes.sos.state.mn.us/VoterRegistration/VoterRegistrationMain.aspx",
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": "https://pollfinder.sos.state.mn.us/",
+      "src": [
+        "rc-eday"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-before-election-day/vote-mail-return-your-ballot",
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-before-election-day",
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.ramseycountymn.gov/residents/elections-voting/voters/voting-basics",
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "rc-before"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "rc-eday"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "rc-basics",
+        "rc-eday"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "rc-basics"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "hmn"
+    ],
+    "src": [
+      "fr-203-2021"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ram-el",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting",
+      "title": "Elections & Voting",
+      "publisher": "Ramsey County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-basics",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/voting-basics",
+      "title": "Voting Basics",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-before",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-before-election-day",
+      "title": "Vote Before Election Day",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-eday",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-on-election-day",
+      "title": "Vote on Election Day",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "rc-mail",
+      "url": "https://www.ramseycountymn.gov/residents/elections-voting/voters/vote-before-election-day/vote-mail-return-your-ballot",
+      "title": "Vote by mail or return your ballot in person",
+      "publisher": "Ramsey County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-203-2021",
+      "url": "https://www.federalregister.gov/documents/2021/12/08/2021-26547/voting-rights-act-amendments-of-2006-determinations-under-section-203",
+      "title": "Voting Rights Act Amendments of 2006, Determinations Under Section 203 (86 FR 69611)",
+      "publisher": "U.S. Census Bureau (Federal Register)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

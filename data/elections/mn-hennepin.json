@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mn-hennepin",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mn-stat-382-01"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "mn-stat-204d"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "mn-stat-204d"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "mn-stat-204d"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Mary Moriarty",
+      "src": [
+        "hen-ca"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "mn-stat-382-01"
+      ],
+      "status": "verified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mn-hennepin-2026-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2026-08-11",
+            "src": [
+              "mn26p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Matt Pelikan",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 17648,
+                "src": [
+                  "mn26p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Diane M. Krenz",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 46150,
+                "src": [
+                  "mn26p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Cedrick Frazier",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 87447,
+                "src": [
+                  "mn26p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Anders Folk",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 55610,
+                "src": [
+                  "mn26p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Hao Nguyen",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 36424,
+                "src": [
+                  "mn26p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 243279,
+            "src": [
+              "mn26p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "mn-hennepin-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "mn26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Cedrick Frazier",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 258056,
+                "src": [
+                  "mn26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Anders Folk",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 249380,
+                "src": [
+                  "mn26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 510111,
+            "src": [
+              "mn26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mn-stat-382-01",
+      "url": "https://www.revisor.mn.gov/statutes/cite/382.01",
+      "title": "Minnesota Statutes, section 382.01",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn-stat-204d",
+      "url": "https://www.revisor.mn.gov/statutes/cite/204D/full",
+      "title": "Minnesota Statutes, chapter 204D",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hen-ca",
+      "url": "https://www.hennepinattorney.org/about/welcome/welcome",
+      "title": "Welcome",
+      "publisher": "Hennepin County Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn26",
+      "url": "https://electionresultsfiles.sos.mn.gov/20261103/cntyRaces.txt",
+      "title": "County races results file, November 3, 2026 general election",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn26p",
+      "url": "https://electionresultsfiles.sos.mn.gov/20260811/cntyRaces.txt",
+      "title": "County races results file, August 11, 2026 primary election",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

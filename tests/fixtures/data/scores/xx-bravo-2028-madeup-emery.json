@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "candidate_id": "xx-bravo-2028-madeup-emery",
+  "rubric_version": 1,
+  "status": "reviewed",
+  "drafted": {
+    "date": "2026-11-01",
+    "model": "fixture",
+    "run_id": "fixture"
+  },
+  "reviewed": {
+    "by": "maintainer",
+    "date": "2026-11-20"
+  },
+  "dimensions": {
+    "bail": {
+      "score": 3,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "diversion": {
+      "score": null,
+      "confidence": null,
+      "evidence_ids": [],
+      "rationale_en": "Fixture rationale."
+    }
+  },
+  "composite": {
+    "value": null,
+    "min": null,
+    "max": null,
+    "n_dims": 1,
+    "confidence": null
+  },
+  "summary": null,
+  "history": []
+}

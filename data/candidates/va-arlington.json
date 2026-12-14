@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-arlington",
+  "cycle": 2027,
+  "list_status": {
+    "v": "none_yet",
+    "src": [],
+    "status": "unverified"
+  },
+  "candidates": [
+    {
+      "id": "va-arlington-2027-dehghani-tafti-parisa",
+      "name": "Parisa Dehghani-Tafti",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "h160324"
+        ],
+        "status": "verified"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "arl-meet"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "official_url": {
+        "v": "https://www.arlingtonva.us/oca",
+        "src": [
+          "arl-oca"
+        ],
+        "status": "verified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "arl-oca",
+      "url": "https://www.arlingtonva.us/oca",
+      "title": "Office of the Commonwealth's Attorney",
+      "publisher": "Arlington County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "arl-meet",
+      "url": "https://www.arlingtonva.us/Government/Departments/Courts/Commonwealth-Attorney/Meet-Parisa",
+      "title": "Meet Parisa",
+      "publisher": "Arlington County Commonwealth's Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "h160324",
+      "url": "https://historical.elections.virginia.gov/contest/160324",
+      "title": "2023 Commonwealth's Attorney Democratic Primary, Arlington County and Falls Church City",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

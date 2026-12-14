@@ -1,0 +1,22 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "bcp47": "en",
+      "endonym": "English",
+      "dir": "ltr"
+    },
+    {
+      "code": "zh-hans",
+      "bcp47": "zh-Hans",
+      "endonym": "简体中文",
+      "dir": "ltr"
+    },
+    {
+      "code": "es",
+      "bcp47": "es",
+      "endonym": "Español",
+      "dir": "ltr"
+    }
+  ]
+}

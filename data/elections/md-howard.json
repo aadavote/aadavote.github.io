@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "md-howard",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "md-list"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Richard H. Gibson, Jr.",
+      "src": [
+        "md-gib"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2019-01-07",
+      "src": [
+        "md-gib"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "md-list"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "md-list"
+      ],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "md-howard-2030-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "md-howard-2030-primary-rep",
+        "type": "primary",
+        "party": "REP",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "md-howard-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-howard-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-06-23",
+            "src": [
+              "md-cal26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 34217,
+                "src": [
+                  "ho26p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 34217,
+            "src": [
+              "ho26p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-howard-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "md-idx26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 111331,
+                "src": [
+                  "ho26g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 113855,
+            "src": [
+              "ho26g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-howard-2022-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2022-07-19",
+            "src": [
+              "md-22pr"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 32165,
+                "src": [
+                  "ho22p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 32165,
+            "src": [
+              "ho22p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-howard-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "md-22gt"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 97077,
+                "src": [
+                  "ho22g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 99321,
+            "src": [
+              "ho22g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-howard-2018-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2018-06-26",
+            "src": [
+              "md-idx18"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 26996,
+                "src": [
+                  "ho18p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 26996,
+            "src": [
+              "ho18p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-howard-2018-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2018-06-26",
+            "src": [
+              "md-idx18"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Kim Yon Oldham",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 8555,
+                "src": [
+                  "ho18p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 8555,
+            "src": [
+              "ho18p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-howard-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "md-idx18"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rich Gibson",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 86166,
+                "src": [
+                  "ho18g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Kim Yon Oldham",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 51763,
+                "src": [
+                  "ho18g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 138031,
+            "src": [
+              "ho18g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "md-list",
+      "url": "https://msa.maryland.gov/msa/mdmanual/36loc/mo/stattorneys/former/html/00list.html",
+      "title": "Montgomery County State's Attorneys",
+      "publisher": "Maryland Manual On-Line (Maryland State Archives)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-primary",
+      "url": "https://elections.maryland.gov/voting/primary.html",
+      "title": "Primary Elections",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-idx26",
+      "url": "https://elections.maryland.gov/elections/2026/index.html",
+      "title": "2026 Gubernatorial Election",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-gib",
+      "url": "https://www.msa.maryland.gov/msa/mdmanual/36loc/how/stattorneys/html/msa17949.html",
+      "title": "Richard H. Gibson, Jr., Howard County State's Attorney",
+      "publisher": "Maryland Manual On-Line (Maryland State Archives)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho26p",
+      "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_14.html",
+      "title": "Official 2026 Gubernatorial Primary Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho26g",
+      "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_by_county_14.html",
+      "title": "Official 2026 Gubernatorial General Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho22p",
+      "url": "https://elections.maryland.gov/elections/archive/2022/primary_results/gen_results_2022_by_county_14.html",
+      "title": "Official 2022 Gubernatorial Primary Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho22g",
+      "url": "https://elections.maryland.gov/elections/archive/2022/general_results/gen_results_2022_by_county_14.html",
+      "title": "Official 2022 Gubernatorial General Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-22pr",
+      "url": "https://www.elections.maryland.gov/press_room/documents/2022%20Primary%20Election%20Report.pdf",
+      "title": "2022 Primary Election Report",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-22gt",
+      "url": "https://elections.maryland.gov/press_room/2022_stats/GG22/Official%20by%20Party%20and%20County.pdf",
+      "title": "2022 Gubernatorial General Election: Official Turnout by Party and County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho18p",
+      "url": "https://elections.maryland.gov/elections/archive/2018/results/primary/gen_results_p2018_1_by_county_140.html",
+      "title": "Official 2018 Gubernatorial Primary Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ho18g",
+      "url": "https://elections.maryland.gov/elections/archive/2018/results/general/gen_results_2018_2_by_county_14-1.html",
+      "title": "Official 2018 Gubernatorial General Election Results for Howard County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-idx18",
+      "url": "https://elections.maryland.gov/elections/archive/2018/index.html",
+      "title": "2018 Gubernatorial Election",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-cal26",
+      "url": "https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf",
+      "title": "2026 Election Calendar",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

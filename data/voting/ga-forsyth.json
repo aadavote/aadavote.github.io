@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-forsyth",
+  "election_office": {
+    "name_en": "Forsyth County Voter Registrations & Elections",
+    "url": {
+      "v": "https://www.forsythco.com/government/departments/voter-registrations-elections/voting-election-results-statistics/",
+      "src": [
+        "fs-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "770-781-2118",
+      "src": [
+        "fs-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://mvp.sos.ga.gov/s/olvr-home",
+      "src": [
+        "ga-olvr"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://mvp.sos.ga.gov/s/",
+      "src": [
+        "ga-mvp"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://mvp.sos.ga.gov/s/",
+      "src": [
+        "fs-eday"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "fs-absentee"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "fs-advance"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "fs-eday"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "fs-register"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_required",
+      "src": [
+        "fs-eday"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "ga-mvp",
+      "url": "https://mvp.sos.ga.gov/s/",
+      "title": "My Voter Page",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fs-el",
+      "url": "https://www.forsythco.com/government/departments/voter-registrations-elections/voting-election-results-statistics/",
+      "title": "Voting & Election Results & Statistics",
+      "publisher": "Forsyth County, Georgia",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-olvr",
+      "url": "https://mvp.sos.ga.gov/s/olvr-home",
+      "title": "Welcome to GA Online Voter Registration",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fs-absentee",
+      "url": "https://www.forsythco.com/government/departments/voter-registrations-elections/absentee-voting-by-mail/",
+      "title": "Absentee Voting by Mail",
+      "publisher": "Forsyth County Voter Registrations & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fs-advance",
+      "url": "https://www.forsythco.com/government/departments/voter-registrations-elections/advance-voting-in-person/",
+      "title": "Advance Voting in Person",
+      "publisher": "Forsyth County Voter Registrations & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fs-eday",
+      "url": "https://www.forsythco.com/government/departments/voter-registrations-elections/election-day-voting/",
+      "title": "Election Day Voting in Person",
+      "publisher": "Forsyth County Voter Registrations & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fs-register",
+      "url": "https://www.forsythco.com/government/departments/voter-registrations-elections/register-to-vote/",
+      "title": "Register to Vote",
+      "publisher": "Forsyth County Voter Registrations & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

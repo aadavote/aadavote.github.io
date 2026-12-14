@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "candidate_id": "va-loudoun-2027-anderson-bob",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "juvenile",
+      "type": "B",
+      "summary_en": "The campaign site says he supports criminal justice reform and juvenile reform efforts; it does not describe specific transfer policies.",
+      "quote": "Bob is committed to supporting criminal justice reform and juvenile reform efforts.",
+      "url": "https://votebobanderson.com/about",
+      "publisher": "Friends of Bob Anderson (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "enhancements",
+      "type": "B",
+      "summary_en": "The campaign site says he planned an aggressive strategy against violent crime and full prosecution of repeat offenders.",
+      "quote": "sending a clear message that career criminals will face full prosecution in Loudoun County",
+      "url": "https://votebobanderson.com/about",
+      "publisher": "Friends of Bob Anderson (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "bail",
+      "type": "C",
+      "summary_en": "In a 2023 campaign interview he cited cases of people released on no cash bond who later killed someone.",
+      "quote": "People who are released on no cash bond and kill, that has happened since the Lollobrigido case,",
+      "url": "https://wjla.com/news/elections/loudoun-county-virginia-buta-biberaj-bob-anderson-virginia-voters-early-voting-elections-cases-politics-commonwealths-attorney-laws-legislation-residents-democrat-republican",
+      "publisher": "WJLA (7News)",
+      "published": "2023-10-17",
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

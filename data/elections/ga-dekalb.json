@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-dekalb",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ga-const-6-8"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "g24p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "g24p",
+        "g24g"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "gw-voting"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Sherry Boston",
+      "src": [
+        "dk-da"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ga-dekalb-2024-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2024-05-21",
+            "src": [
+              "dk24p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sherry Boston",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 72633,
+                "src": [
+                  "dk24p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ga-dekalb-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "ga-sosc"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sherry Boston",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 320117,
+                "src": [
+                  "ga-sosc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ga-dekalb-2020-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2020-11-03",
+            "src": [
+              "dk20g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sherry Boston",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 323863,
+                "src": [
+                  "dk20g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 323863,
+            "src": [
+              "dk20g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2016,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ga-dekalb-2016-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2016-05-24",
+            "src": [
+              "dk16p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sherry Boston",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 33700,
+                "src": [
+                  "dk16p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Robert D. James",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 20654,
+                "src": [
+                  "dk16p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 54354,
+            "src": [
+              "dk16p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ga-dekalb-2016-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2016-11-08",
+            "src": [
+              "dk16g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sherry Boston",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 267824,
+                "src": [
+                  "dk16g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 269934,
+            "src": [
+              "dk16g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ga-const-6-8",
+      "url": "https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf",
+      "title": "Constitution of the State of Georgia, Article VI, Section VIII, Paragraph I (District attorneys)",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "g24p",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/election-summary-report-rpt-2024-pdf",
+      "title": "May 21, 2024 General Primary: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "g24g",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-election-summary-official-pdf",
+      "title": "November 5, 2024 General Election: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-voting",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting",
+      "title": "Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dk-da",
+      "url": "https://www.dekalbda.org/about_us/sherry_boston_s_bio/index.php",
+      "title": "Sherry Boston, District Attorney",
+      "publisher": "DeKalb County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dk24p",
+      "url": "https://dekalbcountyga.gov/sites/default/files/2026-04/May%202024%20BRE%20Packet%202.pdf",
+      "title": "May 2024 Board of Registration and Elections packet (General Primary Election Summary Report)",
+      "publisher": "DeKalb County Voter Registration & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-sosc",
+      "url": "https://sos.ga.gov/sites/default/files/2024-11/contest_results_comparison_0.pdf",
+      "title": "General Election (November 5th, 2024) Contest Results Comparison",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dk20g",
+      "url": "https://dekalbcountyga.gov/departments/voter-registration-and-elections/election-results",
+      "title": "2020 Election Results (county archive): Election Summary Report, General Election, November 3, 2020, Official and Complete",
+      "publisher": "DeKalb County Voter Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dk16p",
+      "url": "https://dekalbcountyga.gov/departments/voter-registration-and-elections/election-results",
+      "title": "2016 Election Results (county archive): Election Summary Report, May 24, 2016 Primary, Official and Complete",
+      "publisher": "DeKalb County Voter Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dk16g",
+      "url": "https://dekalbcountyga.gov/departments/voter-registration-and-elections/election-results",
+      "title": "2016 Election Results (county archive): Election Summary Report, November 8, 2016 General Election, Official and Complete",
+      "publisher": "DeKalb County Voter Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

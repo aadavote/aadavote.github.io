@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ma-middlesex",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ma-mgl-12-12"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "ma-p26"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "ma-p26",
+        "ma-g26"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "semi_closed",
+      "src": [
+        "ma-primary"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ma-c12-s12"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Marian T. Ryan",
+      "src": [
+        "ma-g26"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ma-middlesex-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ma-middlesex-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ma-middlesex-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-09-01",
+            "src": [
+              "ma-p26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Marian T. Ryan",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 169715,
+                "src": [
+                  "ma-p26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "David Marc Solet",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 50867,
+                "src": [
+                  "ma-p26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 220924,
+            "src": [
+              "ma-p26"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 248613,
+            "src": [
+              "ma-p26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ma-middlesex-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "ma-g26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Marian T. Ryan",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 491706,
+                "src": [
+                  "ma-g26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 499329,
+            "src": [
+              "ma-g26"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 656983,
+            "src": [
+              "ma-g26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ma-p26",
+      "url": "https://electionstats.state.ma.us/elections/view/172913/",
+      "title": "2026 District Attorney Democratic Primary, Northern District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-g26",
+      "url": "https://electionstats.state.ma.us/elections/view/173535/",
+      "title": "2026 District Attorney General Election, Northern District",
+      "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-mgl-12-12",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section12",
+      "title": "General Laws, Part I, Title II, Chapter 12, Section 12: District attorneys; qualifications; election; term",
+      "publisher": "The General Court of the Commonwealth of Massachusetts",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-primary",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-primary.htm",
+      "title": "How to Vote in a Primary",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-c12-s12",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section12",
+      "title": "M.G.L. c. 12, § 12 (District attorneys; qualifications; election; term)",
+      "publisher": "Massachusetts Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

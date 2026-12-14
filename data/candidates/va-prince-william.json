@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-prince-william",
+  "cycle": 2027,
+  "list_status": {
+    "v": "none_yet",
+    "src": [],
+    "status": "unverified"
+  },
+  "candidates": [
+    {
+      "id": "va-prince-william-2027-ashworth-amy",
+      "name": "Amy Ashworth",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "pwt-2023"
+        ],
+        "status": "secondary"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "pw-bio"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": "https://voteashworth.com/",
+        "src": [
+          "ash-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": "https://www.pwcva.gov/department/commonwealth-attorney",
+        "src": [
+          "pw-ca"
+        ],
+        "status": "verified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "pw-bio",
+      "url": "https://www.pwcva.gov/department/commonwealth-attorney/commonwealths-attorney-bio",
+      "title": "Amy Ashworth - Biography",
+      "publisher": "Prince William County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pw-ca",
+      "url": "https://www.pwcva.gov/department/commonwealth-attorney",
+      "title": "Commonwealth's Attorney",
+      "publisher": "Prince William County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pwt-2023",
+      "url": "https://www.princewilliamtimes.com/elections/democrat-amy-ashworth-is-re-elected-prince-william-county-s-top-prosecutor/article_d9814332-7a6f-11ee-b030-6bedb51479ee.html",
+      "title": "Democrat Amy Ashworth is re-elected Prince William County's top prosecutor",
+      "publisher": "Prince William Times",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ash-camp",
+      "url": "https://voteashworth.com/",
+      "title": "Amy Ashworth (campaign site)",
+      "publisher": "Amy Ashworth campaign",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

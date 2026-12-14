@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-mateo",
+  "election_office": {
+    "name_en": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+    "url": {
+      "v": "https://smcacre.gov/elections",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-650-312-5222",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://smcacre.gov/elections/registerre-register-vote",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://smcacre.gov/my-election-info",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://smcacre.gov/elections/vote-centers",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://smcacre.gov/elections/vote-maildrop-box",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://smcacre.gov/elections/vote-centers",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://smcacre.gov/elections/espanol-zhongwen-filipino",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://smcacre.gov/elections/past-elections-results",
+      "src": [
+        "smc-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "zh",
+      "tl"
+    ],
+    "src": [
+      "smc-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-home",
+      "url": "https://smcacre.gov/elections",
+      "title": "Elections",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-lang",
+      "url": "https://smcacre.gov/elections/espanol-zhongwen-filipino",
+      "title": "Translations",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

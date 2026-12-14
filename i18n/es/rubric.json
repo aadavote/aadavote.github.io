@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Enfoque más indulgente",
+    "label_max": "Enfoque más estricto"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Menos énfasis",
+    "label_max": "Más énfasis"
+  },
+  "note": "El índice describe posturas y antecedentes documentados. Un valor más alto o más bajo no es mejor ni peor.",
+  "evidence_types": {
+    "A": "Registro en la oficina y política escrita de la oficina",
+    "B": "Plataforma de campaña, o cuestionario firmado por el candidato",
+    "C": "Cita textual de un debate o una entrevista",
+    "D": "Descripción de un tercero (solo como información de contexto, no se usa para las puntuaciones)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Libertad antes del juicio y fianza en efectivo",
+      "question": "¿Cuándo solicita el candidato o la oficina la fianza en efectivo o la detención preventiva?",
+      "anchors": {
+        "1": "Apoya eliminar la fianza en efectivo, o la política de la oficina indica a los fiscales que no la soliciten para la mayoría de los cargos.",
+        "2": "Apoya límites amplios a la fianza en efectivo, como no solicitarla en la mayoría de los delitos menores ni en muchos delitos graves no violentos, y mantenerla disponible para otros cargos.",
+        "3": "Mantiene la fianza en efectivo como opción y apoya cambios limitados para casos de bajo nivel y no violentos. Decide caso por caso.",
+        "4": "Solicita la fianza en efectivo en la mayoría de los casos por encima del nivel más bajo y apoya solicitar la detención por un conjunto más amplio de cargos. Solo acepta cambios menores.",
+        "5": "Se opone a la reforma de la fianza, apoya ampliar la detención preventiva y solicita la fianza en efectivo como práctica habitual."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Desvío y alternativas al encarcelamiento",
+      "question": "¿Con qué amplitud usa el candidato o la oficina los programas de desvío en lugar del procesamiento o el encarcelamiento?",
+      "anchors": {
+        "1": "Trata el desvío como la opción predeterminada para amplias categorías de casos, incluidos algunos delitos graves, y apoya ampliarlo.",
+        "2": "Apoya extender el desvío más allá de los casos de primera vez y de bajo nivel a ciertos delitos graves, con una elegibilidad definida por categoría.",
+        "3": "Apoya el desvío existente para casos de primera vez y de bajo nivel, con condiciones.",
+        "4": "Apoya el desvío solo para un conjunto reducido de casos de primera vez y de bajo nivel, y favorece una elegibilidad o unas condiciones más estrictas.",
+        "5": "Apoya reducir o eliminar los programas de desvío y hace hincapié en el procesamiento."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Procesamiento de delitos menores",
+      "question": "¿Cómo trata el candidato o la oficina los delitos menores y los delitos contra el orden público?",
+      "anchors": {
+        "1": "Tiene una lista publicada de delitos que la oficina por lo general se abstiene de procesar (por ejemplo, la simple posesión de drogas o evadir el pago del pasaje), o una política similar.",
+        "2": "Se abstiene de procesar, o desvía, ciertas categorías de delitos menores por política, sin una lista amplia de no procesamiento.",
+        "3": "Procesa los delitos menores, pero tiende a reducir los cargos o a emitir citaciones. Decide caso por caso.",
+        "4": "Procesa la mayoría de los delitos menores tal como se imputan y favorece una aplicación más firme respecto de ciertos delitos, como el hurto en tiendas.",
+        "5": "Se compromete a procesar todos los delitos menores y contra el orden público, incluido el hurto en tiendas, y a poner fin a las políticas de no procesamiento."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Agravantes de la pena y mínimos obligatorios",
+      "question": "¿Cómo usa el candidato o la oficina los agravantes de la pena, las penas mínimas obligatorias y los cargos de tres condenas (three strikes)?",
+      "anchors": {
+        "1": "Prohíbe o limita estrictamente el uso de agravantes de la pena, mínimos obligatorios y cargos de tres condenas (three strikes).",
+        "2": "Limita los agravantes a un conjunto definido de casos graves y exige la aprobación de un supervisor o una revisión similar.",
+        "3": "Usa los agravantes de forma selectiva, solo en casos graves de violencia.",
+        "4": "Usa los agravantes en la mayoría de los casos en que son aplicables, sin buscar nuevos mínimos obligatorios.",
+        "5": "Se compromete a usar todos los agravantes disponibles y apoya penas más largas o nuevos mínimos obligatorios."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Traslado de menores a un tribunal de adultos",
+      "question": "¿Cuándo busca el candidato o la oficina trasladar a menores a un tribunal de adultos?",
+      "anchors": {
+        "1": "Se compromete a no trasladar a menores a un tribunal de adultos.",
+        "2": "Buscaría el traslado solo en casos poco frecuentes conforme a un criterio escrito y estricto, con una presunción declarada en contra.",
+        "3": "Busca el traslado solo en casos individuales que involucren los delitos violentos más graves.",
+        "4": "Busca el traslado en una gama más amplia de casos graves y apoya mantener las leyes vigentes sobre traslados.",
+        "5": "Apoya ampliar el traslado a un tribunal de adultos o buscar penas más severas para los menores."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Pena de muerte",
+      "question": "En un estado donde la pena de muerte es legal, ¿cuándo la solicita el candidato o la oficina?",
+      "anchors": {
+        "1": "Se compromete a no solicitar la pena de muerte.",
+        "2": "La solicitaría solo en casos excepcionales, conforme a una política declarada que hace poco probable una solicitud.",
+        "3": "La solicitaría solo en un pequeño número de casos excepcionales.",
+        "4": "Consideraría solicitarla en la mayoría de los casos que cumplan los criterios legales, tras revisar el caso.",
+        "5": "La solicitaría siempre que la ley lo permita."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Rendición de cuentas por la mala conducta policial",
+      "question": "¿Cuánto énfasis pone el candidato o la oficina en investigar y procesar la mala conducta policial? (1 = menos énfasis, 5 = más énfasis)",
+      "anchors": {
+        "1": "Se basa en los procedimientos internos de la policía y se opone a una revisión independiente.",
+        "2": "Revisa los casos remitidos por la policía o por órganos de supervisión, sin un proceso independiente propio de la oficina.",
+        "3": "Declara que la oficina procesará la mala conducta conforme a la ley, sin un mecanismo específico.",
+        "4": "Menciona al menos un mecanismo específico, como un proceso de revisión independiente o la divulgación de agentes con resoluciones sobre su credibilidad, sin un programa completo.",
+        "5": "Tiene compromisos o prácticas específicos: una unidad de investigación independiente, una lista pública de Brady y datos publicados sobre los casos relacionados."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Procesamiento de los delitos de odio",
+      "question": "¿Cuánto énfasis pone el candidato o la oficina en procesar los delitos de odio? (1 = menos énfasis, 5 = más énfasis)",
+      "anchors": {
+        "1": "Declara que se deberían usar menos los cargos o los agravantes por delito de odio.",
+        "2": "Expresa reservas sobre los cargos por delito de odio, pero los usaría en casos claros.",
+        "3": "Declara en términos generales que la oficina procesará los delitos de odio.",
+        "4": "Menciona al menos una medida específica, como un fiscal designado o servicios de idiomas para las víctimas.",
+        "5": "Tiene compromisos o prácticas específicos: una unidad o un fiscal dedicados, servicios de idiomas para las víctimas, datos publicados sobre los casos y contacto con la comunidad."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Tipos de pruebas: A es el registro en la oficina y la política escrita de la oficina; B es la plataforma de campaña o un cuestionario firmado por el candidato; C es una cita textual de un debate o una entrevista; D es una descripción de un tercero. Se prefieren A y B, C va a continuación, y D es solo información de contexto y nunca se usa para una puntuación.",
+    "Una dimensión se puntúa solo cuando tiene al menos un elemento de tipo A o B, o al menos dos elementos de tipo C de fuentes distintas. De lo contrario, la dimensión no tiene puntuación.",
+    "El índice compuesto se muestra solo cuando se han puntuado al menos tres dimensiones compuestas. De lo contrario, se indica como información insuficiente.",
+    "Se prefieren las pruebas de los últimos cuatro años. Cuando el historial de un titular y sus declaraciones de campaña entran en conflicto, el historial pesa más y la justificación señala el conflicto.",
+    "Se busca el mismo conjunto de tipos de fuentes para cada candidato en una elección: sitio web de campaña, sitio web actual de la oficina, cuestionarios a candidatos de los principales periódicos locales, cuestionarios a candidatos de Ballotpedia y registros de debates públicos. Se conserva el registro de la búsqueda para poder comparar la cobertura.",
+    "Cada cita tiene como máximo 25 palabras y debe aparecer palabra por palabra en la página de origen. El proceso de actualización vuelve a descargar la página para comprobarlo.",
+    "La falta de pruebas no implica ninguna puntuación. Sin pruebas no hay puntuación."
+  ],
+  "composite_rule": "El índice compuesto es la media aritmética de las dimensiones compuestas puntuadas, redondeada a un decimal, y se muestra junto con las puntuaciones de dimensión más baja y más alta y el número de dimensiones puntuadas. Las dos dimensiones independientes se muestran por separado y no forman parte del índice compuesto.",
+  "confidence_rules": {
+    "high": "Al menos cuatro dimensiones compuestas tienen cada una pruebas de tipo A o B, y las pruebas son coherentes.",
+    "medium": "Se alcanza el umbral de puntuación, pero algunas dimensiones se basan solo en pruebas de tipo C, o hay un conflicto documentado.",
+    "low": "El umbral apenas se alcanza, o dos pasadas de puntuación independientes difieren en más de un punto en alguna dimensión."
+  }
+}

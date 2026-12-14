@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-diego",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Summer Stephan",
+      "src": [
+        "sd-2022-cands"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "vosd-2028"
+      ],
+      "status": "secondary"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-san-diego-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-san-diego-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-diego-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "sd-2022-cands"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Summer Stephan",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "registered_voters": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-diego-2018-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2018-06-05",
+            "src": [
+              "sd-2018p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Summer Stephan",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 383807,
+                "src": [
+                  "sd-2018p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "G. Jones-Wright",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 228020,
+                "src": [
+                  "sd-2018p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 612914,
+            "src": [
+              "sd-2018p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 673640,
+            "src": [
+              "sd-2018p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1693774,
+            "src": [
+              "sd-2018p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sd-2018p",
+      "url": "https://www.sdvote.com/content/dam/rov/en/archive/201806bull.pdf",
+      "title": "June 5, 2018 Statewide Direct Primary Election: Official Results",
+      "publisher": "San Diego County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sd-2022-cands",
+      "url": "https://www.sdvote.com/content/dam/rov/en/election/2022June/Candidate_List.pdf",
+      "title": "June 7, 2022 Statewide Direct Primary Election: Candidate List",
+      "publisher": "San Diego County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "vosd-2028",
+      "url": "https://voiceofsandiego.org/?p=710919",
+      "title": "Voice of San Diego report on the district attorney's six-year term",
+      "publisher": "Voice of San Diego",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

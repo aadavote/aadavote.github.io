@@ -1,0 +1,88 @@
+{
+  "data": {
+    "items": [
+      {
+        "dimension": "bail",
+        "type": "A",
+        "source_type": "current_office_website",
+        "summary_en": "An office policy memo directs prosecutors not to request monetary bail for misdemeanors.",
+        "quote": "Prosecutors shall not request monetary bail for misdemeanor offenses",
+        "url": "https://janedoe.example.org/office-policy",
+        "publisher": "Example County District Attorney",
+        "published": "2025-03-01"
+      },
+      {
+        "dimension": "bail",
+        "type": "B",
+        "source_type": "campaign_website",
+        "summary_en": "Jane Doe's platform says the office will not ask for cash bail in misdemeanor cases.",
+        "quote": "“We will not ask for cash bail in misdemeanor cases, because jail time should not depend on wealth.”",
+        "url": "https://janedoe.example.org/platform",
+        "publisher": "Jane Doe for District Attorney",
+        "published": ""
+      },
+      {
+        "dimension": "diversion",
+        "type": "B",
+        "source_type": "campaign_website",
+        "summary_en": "The platform supports expanding diversion for first-time offenders and people with substance use disorders.",
+        "quote": "I will expand diversion programs for first-time offenders",
+        "url": "https://janedoe.example.org/platform",
+        "publisher": "Jane Doe for District Attorney",
+        "published": ""
+      },
+      {
+        "dimension": "low_level",
+        "type": "B",
+        "source_type": "campaign_website",
+        "summary_en": "The platform says retail theft will be prosecuted, with citations for low-level cases where allowed.",
+        "quote": "low-level cases will be charged as citations where the law allows",
+        "url": "https://janedoe.example.org/platform",
+        "publisher": "Jane Doe for District Attorney",
+        "published": ""
+      },
+      {
+        "dimension": "enhancements",
+        "type": "B",
+        "source_type": "campaign_website",
+        "summary_en": "The platform says enhancements will be limited.",
+        "quote": "We will end the use of sentence enhancements",
+        "url": "https://janedoe.example.org/platform",
+        "publisher": "Jane Doe for District Attorney",
+        "published": ""
+      },
+      {
+        "dimension": "hate_crimes",
+        "type": "B",
+        "source_type": "campaign_website",
+        "summary_en": "The platform proposes a hate crimes unit with prosecutors who speak community languages.",
+        "quote": "We will create a hate crimes unit with prosecutors who speak the languages of our communities.",
+        "url": "https://janedoe.example.org/platform",
+        "publisher": "Jane Doe for District Attorney",
+        "published": ""
+      }
+    ],
+    "searched": [
+      {
+        "source_type": "campaign_website",
+        "found": true
+      },
+      {
+        "source_type": "current_office_website",
+        "found": true
+      },
+      {
+        "source_type": "local_newspaper_questionnaire",
+        "found": false
+      },
+      {
+        "source_type": "ballotpedia_questionnaire",
+        "found": false
+      },
+      {
+        "source_type": "debate_record",
+        "found": false
+      }
+    ]
+  }
+}

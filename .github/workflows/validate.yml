@@ -1,0 +1,60 @@
+name: Validate
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: validate-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Validate data (strict)
+        run: python -I scripts/validate_data.py --strict
+
+      - name: Build site
+        run: node build/build.mjs --out "$RUNNER_TEMP/dist"
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+
+      - name: Site tests
+        run: node --test tests/
+        env:
+          PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
+
+      - name: Worker tests
+        run: node --test worker/test/
+
+      - name: Python unit tests
+        run: python -m unittest discover -s scripts -p "test_*.py"
+
+      - name: Privacy scan
+        run: node --test tests/privacy-scan.test.mjs
+        env:
+          PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
+
+      - name: Update pipeline dry run (offline fixtures)
+        run: python -I scripts/update/run.py --dry-run --fixtures scripts/update/fixtures --out-dir "$RUNNER_TEMP/update-dry-run"

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "candidate_id": "ny-queens-2027-katz-melinda",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "low_level",
+      "type": "A",
+      "summary_en": "An office page states the District Attorney's aim that first-time and low-level offenders can avoid criminal records.",
+      "quote": "It is District Attorney Katz’s vision that first-time and low-level offenders will have opportunities to avoid criminal records",
+      "url": "https://queensda.org/criminal-practice-policy/",
+      "publisher": "Queens County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "diversion",
+      "type": "A",
+      "summary_en": "An office page says a unit offers pre- and post-arraignment diversion to people arrested for low-level offenses.",
+      "quote": "The Unit offers pre and post-arraignment diversion opportunities to individuals arrested for low-level offenses.",
+      "url": "https://queensda.org/criminal-practice-policy/",
+      "publisher": "Queens County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "hate_crimes",
+      "type": "A",
+      "summary_en": "An office page says she created a dedicated Hate Crimes Bureau shortly after taking office.",
+      "quote": "Shortly after being sworn into Office, Queens DA Melinda Katz created the Hate Crimes bureau",
+      "url": "https://queensda.org/major-crimes-division/",
+      "publisher": "Queens County District Attorney's Office",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

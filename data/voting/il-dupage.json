@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "il-dupage",
+  "election_office": {
+    "name_en": "DuPage County Election Division",
+    "url": {
+      "v": "https://www.dupagecounty.gov/elections/election_results.php",
+      "src": [
+        "dp-res"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "630-407-6500",
+      "src": [
+        "dp-res"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://ova.elections.il.gov/",
+      "src": [
+        "il-ova"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+      "src": [
+        "il-lookup"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.dupagecounty.gov/elections/election_results.php",
+      "src": [
+        "dp-res"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "il-ova",
+      "url": "https://ova.elections.il.gov/",
+      "title": "Illinois Online Voter Registration Application",
+      "publisher": "Illinois State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "il-lookup",
+      "url": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+      "title": "Registration Lookup",
+      "publisher": "Illinois State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dp-res",
+      "url": "https://www.dupagecounty.gov/elections/election_results.php",
+      "title": "Election Results",
+      "publisher": "DuPage County Election Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

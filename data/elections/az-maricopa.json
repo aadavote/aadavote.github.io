@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "az-maricopa",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "az-const-xii-3"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "az-mar-2024g"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Rachel Mitchell",
+      "src": [
+        "az-mcao"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "az-maricopa-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "az-mar-2024g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rachel Mitchell",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 1037586,
+                "src": [
+                  "az-mar-2024g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Tamika N. Wooten",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 866438,
+                "src": [
+                  "az-mar-2024g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 1905608,
+            "src": [
+              "az-mar-2024g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 2070333,
+            "src": [
+              "az-mar-2024g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 2561807,
+            "src": [
+              "az-mar-2024g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "az-const-xii-3",
+      "url": "https://www.azleg.gov/const/12/3.htm",
+      "title": "Arizona Constitution, Article 12, Section 3",
+      "publisher": "Arizona State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "az-mar-2024g",
+      "url": "https://elections.maricopa.gov/asset/jcr:26aa3adb-bac8-424b-ae32-ea50e9e5577a/11-05-2024-1%20Final%20Official%20Summary%20Report.pdf",
+      "title": "November 5, 2024 General Election: Final Official Summary Report (printed 2024-11-18)",
+      "publisher": "Maricopa County Elections Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "az-mcao",
+      "url": "https://maricopacountyattorney.org/",
+      "title": "Maricopa County Attorney's Office",
+      "publisher": "Maricopa County Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

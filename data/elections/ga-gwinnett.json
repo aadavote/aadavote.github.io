@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-gwinnett",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ga-const-6-8"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "g24p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "g24p",
+        "g24g"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "gw-voting"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ga-const-6-8"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Patsy Austin-Gatson",
+      "src": [
+        "g24g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "gw-da"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ga-gwinnett-2028-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ga-gwinnett-2028-primary-rep",
+        "type": "primary",
+        "party": "REP",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ga-gwinnett-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ga-gwinnett-2024-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2024-05-21",
+            "src": [
+              "g24p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Patsy Austin-Gatson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 21671,
+                "src": [
+                  "g24p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Andrea Alabi",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 13260,
+                "src": [
+                  "g24p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Daryl E. Manns",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 5778,
+                "src": [
+                  "g24p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 40709,
+            "src": [
+              "g24p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 42573,
+            "src": [
+              "g24p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ga-gwinnett-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "g24g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Patsy Austin-Gatson",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 321795,
+                "src": [
+                  "g24g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 321795,
+            "src": [
+              "g24g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 425327,
+            "src": [
+              "g24g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 581883,
+            "src": [
+              "g24g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "g24p",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/election-summary-report-rpt-2024-pdf",
+      "title": "May 21, 2024 General Primary: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "g24g",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-election-summary-official-pdf",
+      "title": "November 5, 2024 General Election: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-const-6-8",
+      "url": "https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf",
+      "title": "Constitution of the State of Georgia, Article VI, Section VIII, Paragraph I (District attorneys)",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-voting",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting",
+      "title": "Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-da",
+      "url": "https://www.gwinnettcounty.gov/government/departments/district-attorney",
+      "title": "District Attorney",
+      "publisher": "Gwinnett County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

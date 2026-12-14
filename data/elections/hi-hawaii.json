@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "hi-hawaii",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "hi-manual-2024"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Kelden Braun Akoni Waltjen",
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "hi-2024p-coh"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "hi-hawaii-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "hi-hawaii-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "hi-hawaii-2024-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2024-08-10",
+            "src": [
+              "hi-2024p-coh"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Kelden Braun Akoni Waltjen",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 34308,
+                "src": [
+                  "hi-2024p-coh"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 50490,
+            "src": [
+              "hi-2024p-coh"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 131358,
+            "src": [
+              "hi-2024p-coh"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "hi-hawaii-2020-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2020-08-08",
+            "src": [
+              "hi-2020p-coh"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Kelden Braun Akoni Waltjen",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 27089,
+                "src": [
+                  "hi-2020p-coh"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jared Kamakakulani Auna",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 15031,
+                "src": [
+                  "hi-2020p-coh"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Christopher R. Bridges",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10591,
+                "src": [
+                  "hi-2020p-coh"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 65078,
+            "src": [
+              "hi-2020p-coh"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 122125,
+            "src": [
+              "hi-2020p-coh"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hi-2020p-coh",
+      "url": "https://files.hawaii.gov/elections/files/results/2020/primary/coh.pdf",
+      "title": "Primary Election 2020, County of Hawaii: Final Summary Report",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-2024p-coh",
+      "url": "https://files.hawaii.gov/elections/files/results/2024/Primary/coh.pdf",
+      "title": "Primary Election 2024, County of Hawaii: Summary Report (Final)",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2024",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2024-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2024 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2026",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2026 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-elected",
+      "url": "https://elections.hawaii.gov/resources/elected-officials/",
+      "title": "Elected Officials",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

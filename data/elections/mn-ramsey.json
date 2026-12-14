@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mn-ramsey",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mn-382"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "mn26",
+        "mn-204d"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "mn-204d"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "mn-204d"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "John Choi",
+      "src": [
+        "mn26"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "mn-382"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "mn-ramsey-2030-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "mn-ramsey-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mn-ramsey-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "mn26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "John Choi",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 161858,
+                "src": [
+                  "mn26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 164520,
+            "src": [
+              "mn26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mn-ramsey-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "mn22"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "John J. Choi",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 137761,
+                "src": [
+                  "mn22"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 141018,
+            "src": [
+              "mn22"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mn-ramsey-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "mn18"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "John J. Choi",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 154408,
+                "src": [
+                  "mn18"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Luke Kyper Bellville",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 41481,
+                "src": [
+                  "mn18"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 196933,
+            "src": [
+              "mn18"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mn-382",
+      "url": "https://www.revisor.mn.gov/statutes/cite/382.01",
+      "title": "Minnesota Statutes § 382.01",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn-204d",
+      "url": "https://www.revisor.mn.gov/statutes/cite/204D/full",
+      "title": "Minnesota Statutes chapter 204D",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn26",
+      "url": "https://electionresultsfiles.sos.mn.gov/20261103/cntyRaces.txt",
+      "title": "County races results file, November 3, 2026 general election",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn22",
+      "url": "https://electionresultsfiles.sos.mn.gov/20221108/cntyRaces.txt",
+      "title": "County races results file, November 8, 2022 general election",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn18",
+      "url": "https://electionresultsfiles.sos.mn.gov/20181106/cntyRaces.txt",
+      "title": "County races results file, November 6, 2018 general election",
+      "publisher": "Minnesota Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

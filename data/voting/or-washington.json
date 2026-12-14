@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "or-washington",
+  "election_office": {
+    "name_en": "Washington County Elections Division",
+    "url": {
+      "v": "https://www.washingtoncountyor.gov/elections",
+      "src": [
+        "orw-elections"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "503-846-5800",
+      "src": [
+        "orw-elections"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://sos.oregon.gov/voting/Pages/registration.aspx",
+      "src": [
+        "or-register"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://sos.oregon.gov/voting/Pages/myvote.aspx",
+      "src": [
+        "or-myvote"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.washingtoncountyor.gov/elections/current-election-results",
+      "src": [
+        "orw-elections"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "or-sos-voteinor"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "or-sos-voteinor"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "or-sos-voteinor"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "or-sos-voteinor"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "or-register",
+      "url": "https://sos.oregon.gov/voting/Pages/registration.aspx",
+      "title": "Oregon Online Voter Registration",
+      "publisher": "Oregon Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "or-myvote",
+      "url": "https://sos.oregon.gov/voting/Pages/myvote.aspx",
+      "title": "My Vote",
+      "publisher": "Oregon Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "orw-elections",
+      "url": "https://www.washingtoncountyor.gov/elections/current-election-results",
+      "title": "Current Election Results (Elections Division)",
+      "publisher": "Washington County Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "or-sos-voteinor",
+      "url": "https://sos.oregon.gov/elections/pages/voteinor.aspx",
+      "title": "Voting in Oregon",
+      "publisher": "Oregon Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Mas maluwag na pamamaraan",
+    "label_max": "Mas mahigpit na pamamaraan"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Mas kaunting diin",
+    "label_max": "Mas malakas na diin"
+  },
+  "note": "Naglalarawan ang indeks ng mga naitalang paninindigan at rekord. Ang mas mataas o mas mababang halaga ay hindi mas mabuti o mas masama.",
+  "evidence_types": {
+    "A": "Rekord sa panunungkulan at nakasulat na patakaran ng tanggapan",
+    "B": "Plataporma ng kampanya, o talatanungang nilagdaan ng kandidato",
+    "C": "Direktang sipi mula sa debate o panayam",
+    "D": "Paglalarawan ng ikatlong partido (batayang kaalaman lamang, hindi ginagamit sa mga marka)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Pagpapalaya bago ang paglilitis at cash bail",
+      "question": "Kailan humihiling ang kandidato o tanggapan ng cash bail o pagkulong bago ang paglilitis?",
+      "anchors": {
+        "1": "Sinusuportahan ang pagwawakas ng cash bail, o inuutusan ng patakaran ng tanggapan ang mga tagausig na huwag humiling ng cash bail para sa karamihan ng mga paratang.",
+        "2": "Sinusuportahan ang malawak na mga limitasyon sa cash bail, tulad ng hindi paghiling nito para sa karamihan ng mga misdemeanor at maraming felony na hindi marahas, habang pinananatili itong magagamit para sa ibang mga paratang.",
+        "3": "Pinananatili ang cash bail bilang opsyon at sinusuportahan ang limitadong mga pagbabago para sa mga kasong mababa ang antas at hindi marahas. Nagpapasya kada kaso.",
+        "4": "Humihiling ng cash bail sa karamihan ng mga kasong higit sa pinakamababang antas at sinusuportahan ang mga kahilingang pagkulong para sa mas malawak na hanay ng mga paratang. Bukas lamang sa maliliit na pagbabago.",
+        "5": "Tutol sa reporma sa bail, sinusuportahan ang pagpapalawak ng pagkulong bago ang paglilitis, at humihiling ng cash bail bilang nakagawiang gawain."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Diversion at mga alternatibo sa pagkakakulong",
+      "question": "Gaano kalawak ginagamit ng kandidato o tanggapan ang mga programa ng diversion sa halip na pag-uusig o pagkakakulong?",
+      "anchors": {
+        "1": "Itinuturing na default ang diversion para sa malalawak na kategorya ng mga kaso, kabilang ang ilang felony, at sinusuportahan ang pagpapalawak nito.",
+        "2": "Sinusuportahan ang pagpapalawak ng diversion lampas sa mga unang paglabag at mga kasong mababa ang antas hanggang sa piling mga felony, na may pagiging kwalipikado na itinakda ayon sa kategorya.",
+        "3": "Sinusuportahan ang umiiral na diversion para sa mga unang paglabag at mga kasong mababa ang antas, na may mga kondisyon.",
+        "4": "Sinusuportahan ang diversion para lamang sa makitid na hanay ng mga unang paglabag na mababa ang antas at mas pinipili ang mas mahigpit na pagiging kwalipikado o mga kondisyon.",
+        "5": "Sinusuportahan ang pagpapaliit o pagwawakas ng mga programa ng diversion at binibigyang-diin ang pag-uusig."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Pag-uusig sa mga maliliit na paglabag",
+      "question": "Paano hinahawakan ng kandidato o tanggapan ang mga paglabag na mababa ang antas at laban sa kaayusang pampubliko?",
+      "anchors": {
+        "1": "May nailathalang listahan ng mga paglabag na karaniwang hindi inuusig ng tanggapan (halimbawa, simpleng pag-aari ng droga o hindi pagbayad ng pamasahe), o katulad na patakaran.",
+        "2": "Hindi inuusig o inililihis ang ilang kategorya ng mga paglabag na mababa ang antas ayon sa patakaran, nang walang malawak na listahan ng hindi pag-uusig.",
+        "3": "Inuusig ang mga paglabag na mababa ang antas ngunit may hilig sa pinababang mga paratang o mga citation. Nagpapasya kada kaso.",
+        "4": "Inuusig ang karamihan ng mga paglabag na mababa ang antas ayon sa orihinal na paratang at mas pinipili ang mas mahigpit na pagpapatupad para sa piling mga paglabag, tulad ng retail theft.",
+        "5": "Nangangakong uusigin ang lahat ng paglabag na mababa ang antas at laban sa kaayusang pampubliko, kabilang ang retail theft, at wakasan ang mga patakaran ng hindi pag-uusig."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Mga sentencing enhancement at mandatory minimum",
+      "question": "Paano ginagamit ng kandidato o tanggapan ang mga sentencing enhancement, mandatory minimum na sentensya, at mga paratang na three-strikes?",
+      "anchors": {
+        "1": "Ipinagbabawal o mahigpit na nililimitahan ang paggamit ng mga sentencing enhancement, mandatory minimum at mga paratang na three-strikes.",
+        "2": "Nililimitahan ang mga enhancement sa isang tinukoy na hanay ng mga seryosong kaso at nangangailangan ng pag-apruba ng superbisor o katulad na pagsusuri.",
+        "3": "Ginagamit nang pili ang mga enhancement, sa mga seryosong kasong marahas lamang.",
+        "4": "Ginagamit ang mga enhancement sa karamihan ng mga kasong saklaw nito, nang hindi humihingi ng mga bagong mandatory minimum.",
+        "5": "Nangangakong gagamitin ang bawat available na enhancement at sinusuportahan ang mas mahahabang sentensya o mga bagong mandatory minimum."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Paglilipat ng mga menor de edad sa korte ng mga nasa hustong gulang",
+      "question": "Kailan humihiling ang kandidato o tanggapan na ilipat ang mga menor de edad sa korte ng mga nasa hustong gulang?",
+      "anchors": {
+        "1": "Nangangakong hindi ililipat ang mga menor de edad sa korte ng mga nasa hustong gulang.",
+        "2": "Hihiling lamang ng paglilipat sa bihirang mga kaso sa ilalim ng makitid na nakasulat na pamantayan, na may inihayag na palagay na laban dito.",
+        "3": "Humihiling ng paglilipat sa mga indibidwal na kasong may kinalaman sa pinakamalulubhang marahas na paglabag lamang.",
+        "4": "Humihiling ng paglilipat sa mas malawak na hanay ng mga seryosong kaso at sinusuportahan ang pagpapanatili sa kasalukuyang mga batas sa paglilipat.",
+        "5": "Sinusuportahan ang pagpapalawak ng paglilipat sa korte ng mga nasa hustong gulang o paghiling ng mas mabibigat na parusa para sa mga menor de edad."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Parusang kamatayan",
+      "question": "Sa isang estadong legal ang parusang kamatayan, kailan ito hinihiling ng kandidato o tanggapan?",
+      "anchors": {
+        "1": "Nangangakong hindi hihiling ng parusang kamatayan.",
+        "2": "Hihiling lamang nito sa mga pambihirang kaso, sa ilalim ng inihayag na patakarang nagpapaliit sa posibilidad ng kahilingan.",
+        "3": "Hihiling lamang nito sa maliit na bilang ng mga pambihirang kaso.",
+        "4": "Isasaalang-alang ang paghiling nito sa karamihan ng mga kasong tumutugon sa mga legal na pamantayan, pagkatapos suriin ang kaso.",
+        "5": "Hihiling nito tuwing pinapayagan ng batas."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Pananagutan para sa maling gawain ng pulis",
+      "question": "Gaano kalaking diin ang ibinibigay ng kandidato o tanggapan sa pag-imbestiga at pag-uusig sa maling gawain ng pulis? (1 = mas kaunting diin, 5 = mas malakas na diin)",
+      "anchors": {
+        "1": "Umaasa sa panloob na mga pamamaraan ng pulisya at tutol sa independiyenteng pagsusuri.",
+        "2": "Sinusuri ang mga kasong ipinasa ng pulisya o mga katawang nangangasiwa, nang walang sariling independiyenteng proseso ang tanggapan.",
+        "3": "Sinasabing uusigin ng tanggapan ang maling gawain alinsunod sa batas, nang walang tiyak na mekanismo.",
+        "4": "Nagbabanggit ng kahit isang tiyak na mekanismo, tulad ng independiyenteng proseso ng pagsusuri o pagsisiwalat ng mga opisyal na may natuklasan tungkol sa kredibilidad, nang walang buong programa.",
+        "5": "May mga tiyak na pangako o gawain: isang independiyenteng yunit ng imbestigasyon, isang pampublikong Brady list, at nailathalang datos tungkol sa mga kaugnay na kaso."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Pag-uusig sa mga hate crime",
+      "question": "Gaano kalaking diin ang ibinibigay ng kandidato o tanggapan sa pag-uusig sa mga hate crime? (1 = mas kaunting diin, 5 = mas malakas na diin)",
+      "anchors": {
+        "1": "Sinasabing dapat mas madalang gamitin ang mga paratang o enhancement ng hate crime.",
+        "2": "Nagpapahayag ng mga pag-aalinlangan sa mga paratang ng hate crime ngunit gagamitin ito sa malilinaw na kaso.",
+        "3": "Sinasabi sa pangkalahatang paraan na uusigin ng tanggapan ang mga hate crime.",
+        "4": "Nagbabanggit ng kahit isang tiyak na hakbang, tulad ng itinalagang tagausig o mga serbisyo sa wika para sa mga biktima.",
+        "5": "May mga tiyak na pangako o gawain: isang nakalaang yunit o tagausig, mga serbisyo sa wika para sa mga biktima, nailathalang datos ng kaso, at pakikipag-ugnayan sa komunidad."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Mga uri ng ebidensya: Ang A ay ang rekord sa panunungkulan at nakasulat na patakaran ng tanggapan; ang B ay ang plataporma ng kampanya o talatanungang nilagdaan ng kandidato; ang C ay direktang sipi mula sa debate o panayam; ang D ay paglalarawan ng ikatlong partido. Mas gusto ang A at B, kasunod ang C, at ang D ay batayang kaalaman lamang at hindi kailanman ginagamit para sa marka.",
+    "Binibigyan lamang ng marka ang isang dimensyon kapag may kahit isang aytem na uri A o B, o kahit dalawang aytem na uri C mula sa magkaibang pinagmulan. Kung hindi, walang marka ang dimensyon.",
+    "Ipinapakita lamang ang pinagsamang indeks kapag may marka ang kahit tatlong pinagsamang dimensyon. Kung hindi, iuulat itong kulang ang impormasyon.",
+    "Mas gusto ang ebidensya mula sa nakalipas na apat na taon. Kapag nagkasalungat ang rekord ng kasalukuyang nanunungkulan at ang mga pahayag sa kampanya, mas mabigat ang rekord at isinasaad ng katwiran ang salungatan.",
+    "Hinahanap ang parehong hanay ng mga uri ng pinagmulan para sa bawat kandidato sa isang halalan: website ng kampanya, kasalukuyang website ng tanggapan, mga talatanungan ng kandidato mula sa malalaking lokal na pahayagan, mga talatanungan ng kandidato ng Ballotpedia, at mga rekord ng pampublikong debate. Iniingatan ang rekord ng paghahanap upang maihambing ang saklaw.",
+    "Hindi lalampas sa 25 salita ang bawat sipi at dapat lumitaw nang salita por salita sa pahina ng pinagmulan. Muling kinukuha ng proseso ng pag-update ang pahina para suriin ito.",
+    "Hindi nangangahulugan ng anumang marka ang kawalan ng ebidensya. Kung walang ebidensya, walang marka."
+  ],
+  "composite_rule": "Ang pinagsamang indeks ay ang aritmetikong average ng mga pinagsamang dimensyong may marka, binilog sa isang decimal place, at ipinapakita kasama ang pinakamababa at pinakamataas na marka ng dimensyon at ang bilang ng mga dimensyong may marka. Ang dalawang hiwalay na dimensyon ay hiwalay na ipinapakita at hindi bahagi ng pinagsamang indeks.",
+  "confidence_rules": {
+    "high": "Hindi bababa sa apat na pinagsamang dimensyon ang may ebidensyang uri A o B, at pare-pareho ang ebidensya.",
+    "medium": "Naabot ang threshold sa pagmamarka, ngunit umaasa lamang sa ebidensyang uri C ang ilang dimensyon, o may naitalang salungatan.",
+    "low": "Kaunti lamang ang lampas sa threshold, o magkaiba nang higit sa isang puntos ang dalawang independiyenteng pagmamarka sa alinmang dimensyon."
+  }
+}

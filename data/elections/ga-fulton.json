@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-fulton",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ga-const-6-8"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "g24p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "g24p",
+        "g24g"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "gw-voting"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Fani T. Willis",
+      "src": [
+        "fu-da"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ga-fulton-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "ga-sosc"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Fani T. Willis",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 355894,
+                "src": [
+                  "ga-sosc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Courtney Kramer",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 166427,
+                "src": [
+                  "ga-sosc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ga-const-6-8",
+      "url": "https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf",
+      "title": "Constitution of the State of Georgia, Article VI, Section VIII, Paragraph I (District attorneys)",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "g24p",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/election-summary-report-rpt-2024-pdf",
+      "title": "May 21, 2024 General Primary: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "g24g",
+      "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-election-summary-official-pdf",
+      "title": "November 5, 2024 General Election: Election Summary Report (Official)",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-voting",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting",
+      "title": "Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fu-da",
+      "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/District-Attorney",
+      "title": "District Attorney",
+      "publisher": "Fulton County, Georgia",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-sosc",
+      "url": "https://sos.ga.gov/sites/default/files/2024-11/contest_results_comparison_0.pdf",
+      "title": "General Election (November 5th, 2024) Contest Results Comparison",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,57 @@
+name: Report a data or candidate information error
+description: A date, link, figure, candidate detail or evidence item is wrong, missing or out of date.
+title: "[Data] "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep this guide accurate. Candidates, campaigns and readers are all welcome to submit corrections.
+        Every change needs a source, preferably an official election office, a court or government record, or the candidate's own published statement.
+        Please do not include personal information (your address, phone number or voter registration details) in this report.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Election date or deadline
+        - How to vote (links, methods, languages)
+        - Candidate list, name, party or status
+        - Evidence item or quotation
+        - Candidate position assessment
+        - Past election results
+        - Census figures
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: Copy the address of the page from your browser.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the page says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: A link to a page that shows the correct information.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (optional)

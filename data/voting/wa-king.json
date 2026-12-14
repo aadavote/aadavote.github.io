@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-king",
+  "election_office": {
+    "name_en": "King County Elections",
+    "url": {
+      "v": "https://kingcounty.gov/en/dept/elections",
+      "src": [
+        "king-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-206-296-8683",
+      "src": [
+        "king-contact"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://kingcounty.gov/en/dept/elections/how-to-vote/register-to-vote",
+      "src": [
+        "king-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voter.votewa.gov/WhereToVote.aspx",
+      "src": [
+        "wa-sos-voters"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://kingcounty.gov/en/dept/elections/how-to-vote/ballots/return-my-ballot/vote-centers",
+      "src": [
+        "king-vc"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://kingcounty.gov/en/dept/elections/how-to-vote/ballots/return-my-ballot",
+      "src": [
+        "king-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://kingcounty.gov/en/dept/elections/how-to-vote/ballots/return-my-ballot/vote-centers",
+      "src": [
+        "king-vc"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://kingcounty.gov/en/dept/elections/results",
+      "src": [
+        "king-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "king-vc"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "king-vc"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "wa-sos-voters"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "wa-sos-register"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "signature_match",
+      "src": [
+        "wa-sos-mailfaq"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "zh",
+      "ko",
+      "ru",
+      "so",
+      "es",
+      "vi"
+    ],
+    "src": [
+      "king-vc"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "king-contact",
+      "url": "https://kingcounty.gov/en/dept/elections/about-us/contact-us",
+      "title": "Contact us",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "king-home",
+      "url": "https://kingcounty.gov/en/dept/elections",
+      "title": "King County Elections",
+      "publisher": "King County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "king-vc",
+      "url": "https://kingcounty.gov/en/dept/elections/how-to-vote/ballots/return-my-ballot/vote-centers",
+      "title": "Vote centers",
+      "publisher": "King County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-mailfaq",
+      "url": "https://www.sos.wa.gov/elections/voters/helpful-information/frequently-asked-questions-voting-mail",
+      "title": "Frequently Asked Questions on Voting by Mail",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-register",
+      "url": "https://www.sos.wa.gov/elections/voters/voter-registration/register-vote-washington",
+      "title": "Register to Vote in Washington",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-sos-voters",
+      "url": "https://www.sos.wa.gov/elections/voters",
+      "title": "Voters",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

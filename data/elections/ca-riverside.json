@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-riverside",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ca-lao-2013"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Michael A. Hestrin",
+      "src": [
+        "riv-da"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-ab759"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-riverside-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-riverside-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-riverside-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "riv-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Mike Hestrin",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 185041,
+                "src": [
+                  "riv-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Lara Gressley",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 76003,
+                "src": [
+                  "riv-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Burke E. Strunsky",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 75644,
+                "src": [
+                  "riv-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 336688,
+            "src": [
+              "riv-2022p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 374856,
+            "src": [
+              "riv-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1304447,
+            "src": [
+              "riv-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-lao-2013",
+      "url": "https://www.lao.ca.gov/ballot/2013/130695.aspx",
+      "title": "Initiative Analysis: Term Limits for County Officers (A.G. File No. 13-0044), December 20, 2013",
+      "publisher": "California Legislative Analyst's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?article=II&lawCode=CONS&sectionNum=SEC.+6.",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "California Elections Code, Sections 8140-8142",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-ab759",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB759",
+      "title": "AB-759 Elections: county officers (Elections Code section 1300)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "riv-2022p",
+      "url": "https://docs.voteinfo.net/Elections/20220607/docs/ElectionSummaryReportRPT16.pdf",
+      "title": "Statewide Direct Primary Election, June 7, 2022: Official Election Results (Summary Report, printed 2022-06-30)",
+      "publisher": "Riverside County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "riv-da",
+      "url": "https://rivcoda.org/",
+      "title": "Riverside County District Attorney",
+      "publisher": "Riverside County District Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

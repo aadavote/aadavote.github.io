@@ -1,0 +1,13 @@
+{
+  "name": "da-voter-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Asian American DA Vote Guide: a static, nonpartisan, multilingual voter guide for District Attorney elections",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "node --test tests/",
+    "i18n:check": "node build/tools/i18n-check.mjs"
+  }
+}

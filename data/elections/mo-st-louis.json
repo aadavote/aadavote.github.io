@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mo-st-louis",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mo-rsmo-56-010"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Melissa Price Smith",
+      "src": [
+        "sl-pa"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [
+        "mo-rsmo-56-010"
+      ],
+      "status": "verified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mo-st-louis-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "sl26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Melissa Price Smith",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 290550,
+                "src": [
+                  "sl26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Theo Brown Sr.",
+              "party": "LIB",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 60958,
+                "src": [
+                  "sl26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 351508,
+            "src": [
+              "sl26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mo-rsmo-56-010",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=56.010",
+      "title": "RSMo 56.010 Prosecuting attorney, election, qualifications",
+      "publisher": "Missouri Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sl-pa",
+      "url": "https://stlcopa.stlouiscountymo.gov/prosecutor-melissa-price-smith/",
+      "title": "Prosecutor Melissa Price Smith",
+      "publisher": "St. Louis County Prosecuting Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sl26",
+      "url": "https://extcontent.stlouisco.com/BOE/eResults/el261103/Results.pdf",
+      "title": "Cumulative Results Report, General Election 11/3/2026, Official Results (run 11/17/2026)",
+      "publisher": "St. Louis County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

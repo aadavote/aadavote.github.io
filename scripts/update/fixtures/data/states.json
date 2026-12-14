@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "states": {
+    "XX": {
+      "name_en": "Example State",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "state_election_office": {
+        "name_en": "Example Secretary of State",
+        "url": {
+          "v": "https://sos.example.gov/elections",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://sos.example.gov/register",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://sos.example.gov/elections",
+          "title": "Elections",
+          "publisher": "Example Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-charlie",
+  "election_office": {
+    "name_en": "Example County Registrar of Voters",
+    "url": {
+      "v": "https://vote.example.org/xx-charlie",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-555-555-0100",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://vote.example.org/xx-charlie/register",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://vote.example.org/xx-charlie/check",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://vote.example.org/xx-charlie/where",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://vote.example.org/xx-charlie/mail",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://vote.example.org/xx-charlie/results",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_requested",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "zh",
+      "vi",
+      "ko"
+    ],
+    "src": [
+      "s3"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://elections.example.org/xx-charlie/office",
+      "title": "Example election page",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://elections.example.org/xx-charlie/methods",
+      "title": "Example election page",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s3",
+      "url": "https://elections.example.org/xx-charlie/languages",
+      "title": "Example election page",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

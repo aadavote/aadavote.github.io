@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-fairfax",
+  "cycle": 2027,
+  "list_status": {
+    "v": "preliminary",
+    "src": [
+      "ffxnow-dp",
+      "patch-desc"
+    ],
+    "status": "secondary"
+  },
+  "candidates": [
+    {
+      "id": "va-fairfax-2027-descano-steve",
+      "name": "Steve Descano",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "desc-camp"
+        ],
+        "status": "secondary"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "ffx-ca",
+          "patch-desc"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": "https://stevedescano.com/",
+        "src": [
+          "desc-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": "https://www.fairfaxcounty.gov/commonwealthattorney/",
+        "src": [
+          "ffx-ca-home"
+        ],
+        "status": "verified"
+      }
+    },
+    {
+      "id": "va-fairfax-2027-dunn-pirio-brittany",
+      "name": "Brittany Dunn-Pirio",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "ffxnow-dp"
+        ],
+        "status": "secondary"
+      },
+      "incumbent": false,
+      "status": {
+        "v": "declared",
+        "src": [
+          "ffxnow-dp"
+        ],
+        "status": "secondary"
+      },
+      "contest_ids": [
+        "va-fairfax-2027-primary"
+      ],
+      "campaign_url": {
+        "v": "https://www.brittanyforfairfax.com/",
+        "src": [
+          "dp-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ffx-ca",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/about-us",
+      "title": "About Us",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ffx-ca-home",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/",
+      "title": "Office of the Commonwealth's Attorney",
+      "publisher": "Fairfax County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ffxnow-dp",
+      "url": "https://www.ffxnow.com/2026/09/23/former-fairfax-prosecutor-seeks-to-unseat-commonwealths-attorney-steve-descano/",
+      "title": "Prosecutor seeks to unseat Commonwealth's Attorney Steve Descano (2026-09-23)",
+      "publisher": "FFXnow",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "patch-desc",
+      "url": "https://patch.com/virginia/reston/fairfax-prosecutor-challenger-dunn-pirio-gains-endorsements-descano-defends-offices",
+      "title": "Fairfax prosecutor challenger Dunn-Pirio gains endorsements (2026-11-10)",
+      "publisher": "Patch",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "desc-camp",
+      "url": "https://stevedescano.com/",
+      "title": "Steve Descano (campaign site)",
+      "publisher": "Friends of Steve Descano",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dp-camp",
+      "url": "https://www.brittanyforfairfax.com/",
+      "title": "Brittany Dunn-Pirio (campaign site)",
+      "publisher": "Friends of Brittany Dunn-Pirio",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

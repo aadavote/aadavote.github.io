@@ -1,0 +1,83 @@
+name: Monthly update
+
+# Drafts changes to dates, candidates, evidence, score drafts and translations with the
+# Anthropic API and opens a Pull Request. Nothing reaches main until a maintainer merges it.
+# Runs only on schedule or by hand, never on pull requests, so forks never see the API key.
+
+on:
+  schedule:
+    - cron: "17 14 3 * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Steps to run (comma-separated: dates,candidates,evidence,scores,translate). Empty = all."
+        required: false
+        default: ""
+      ids:
+        description: "Jurisdiction or candidate ids (comma-separated). Empty = all in scope."
+        required: false
+        default: ""
+
+permissions: {}
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Install the Anthropic SDK (runner only)
+        run: python -m pip install --disable-pip-version-check -r scripts/update/requirements.txt
+
+      - name: Configure the bot identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run the update pipeline and open a Pull Request
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          INPUT_ONLY: ${{ inputs.only }}
+          INPUT_IDS: ${{ inputs.ids }}
+        run: |
+          set -euo pipefail
+          args=(--open-pr)
+          if [ -n "${INPUT_ONLY:-}" ]; then
+            [[ "$INPUT_ONLY" =~ ^[a-z,]+$ ]] || { echo "invalid steps input"; exit 1; }
+            args+=(--only "$INPUT_ONLY")
+          fi
+          if [ -n "${INPUT_IDS:-}" ]; then
+            [[ "$INPUT_IDS" =~ ^[a-z0-9,-]+$ ]] || { echo "invalid ids input"; exit 1; }
+            args+=(--ids "$INPUT_IDS")
+          fi
+          python -I scripts/update/run.py "${args[@]}"
+
+      - name: Add the run report to the job summary
+        if: always()
+        run: |
+          for f in "${TMPDIR:-/tmp}"/update-pr-body-*.md; do
+            [ -f "$f" ] && cat "$f" >> "$GITHUB_STEP_SUMMARY"
+          done
+          true

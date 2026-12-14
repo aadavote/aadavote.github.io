@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "wa-pierce",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "wa-rcw-36-16-020"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "wa-lawbook-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "top_two_primary",
+      "src": [
+        "wa-top2-faq"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "top_two",
+      "src": [
+        "wa-top2-faq"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Mary Robnett",
+      "src": [
+        "pie-home"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "wa-pierce-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "pie-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Coreen Schnepf",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 166811,
+                "src": [
+                  "pie-2026g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Bryan Chushcoff",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 132176,
+                "src": [
+                  "pie-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 299685,
+            "src": [
+              "pie-2026g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 344265,
+            "src": [
+              "pie-2026g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 601897,
+            "src": [
+              "pie-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wa-rcw-36-16-020",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.16.020",
+      "title": "RCW 36.16.020: Term of county and precinct officers",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-lawbook-2026",
+      "url": "https://www.sos.wa.gov/sites/default/files/2026-09/2026%20Law%20Book%20-%2009222026.pdf",
+      "title": "Washington Election Law Book 2026 (RCW 29A.04.110)",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-top2-faq",
+      "url": "https://www.sos.wa.gov/elections/voters/helpful-information/top-two-primary-faqs-voters",
+      "title": "Top Two Primary: FAQs for Voters",
+      "publisher": "Washington Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pie-2026g",
+      "url": "https://www.piercecountywa.gov/DocumentCenter/View/162346/Election-Results",
+      "title": "General Election, November 3, 2026: Final Report (2026-11-23)",
+      "publisher": "Pierce County Auditor, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pie-home",
+      "url": "https://www.piercecountywa.gov/PC",
+      "title": "Pierce County home page (county leadership: Prosecuting Attorney Mary Robnett)",
+      "publisher": "Pierce County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-tarrant",
+  "election_office": {
+    "name_en": "Tarrant County Elections Administration",
+    "url": {
+      "v": "https://www.tarrantcountytx.gov/en/elections.html",
+      "src": [
+        "tar-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "817-831-8683",
+      "src": [
+        "tar-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.tarrantcountytx.gov/en/elections/register-to-vote.html",
+      "src": [
+        "tar-el"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://goelect.txelections.civixapps.com/ivis-mvp-ui/#/login",
+      "src": [
+        "tx-votetexas"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://goelect.txelections.civixapps.com/ivis-mvp-ui/#/login",
+      "src": [
+        "tx-votetexas"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.tarrantcountytx.gov/en/elections/voting-by-mail.html",
+      "src": [
+        "tar-el"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://results.enr.clarityelections.com/TX/Tarrant/127689/",
+      "src": [
+        "tar-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "excuse_required",
+      "src": [
+        "tx-mail"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "tx-vt-early"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "tx-where"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": false,
+      "src": [
+        "tx-vt-howto"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "tx-vt-reg"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_requested",
+      "src": [
+        "tx-id"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "tx-votetexas",
+      "url": "https://www.votetexas.gov/",
+      "title": "Your Guide to Voting in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-mail",
+      "url": "https://www.votetexas.gov/voting-by-mail/index.html",
+      "title": "Voting by Mail",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-early",
+      "url": "https://www.votetexas.gov/voting/early-voting.html",
+      "title": "Vote Early In Person",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-where",
+      "url": "https://www.votetexas.gov/voting/where.html",
+      "title": "Find Your Polling Place in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-howto",
+      "url": "https://www.votetexas.gov/register-to-vote/update-voter-registration.html",
+      "title": "How to Register/Update your Information",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-reg",
+      "url": "https://www.votetexas.gov/register-to-vote/",
+      "title": "Register to Vote in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-id",
+      "url": "https://www.votetexas.gov/voting/need-id.html",
+      "title": "Voter ID",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tar-el",
+      "url": "https://www.tarrantcountytx.gov/en/elections.html",
+      "title": "Tarrant County Elections",
+      "publisher": "Tarrant County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

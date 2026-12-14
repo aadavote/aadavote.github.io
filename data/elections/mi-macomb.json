@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mi-macomb",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mi-const-vii-4"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Peter J. Lucido",
+      "src": [
+        "mc-sw"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mi-macomb-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "mc24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Peter J. Lucido",
+              "party": "REP",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 279151,
+                "src": [
+                  "mc24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Christina Hines",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 209244,
+                "src": [
+                  "mc24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Write-in",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 2119,
+                "src": [
+                  "mc24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 490514,
+            "src": [
+              "mc24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mi-const-vii-4",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-4",
+      "title": "Michigan Constitution, Article VII, Section 4",
+      "publisher": "Michigan Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mc-sw",
+      "url": "https://www.macombgov.org/departments/prosecutors-office/macomb-county-prosecutor-peter-j-lucido-sworn-second-term",
+      "title": "Macomb County Prosecutor Peter J. Lucido Sworn In for Second Term",
+      "publisher": "Macomb County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mc24",
+      "url": "https://pastelections.macombgov.org/contest/11956",
+      "title": "2024 Nov 5, General, Prosecuting Attorney, Macomb County (precinct results; county totals are the sum of the 308 precinct rows)",
+      "publisher": "Macomb County Clerk's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

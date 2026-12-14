@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-yolo",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ca-lao-2013"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Melinda Aiello",
+      "src": [
+        "yolo-da-about"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-ab759"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-yolo-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-yolo-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-yolo-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "yolo-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Jeff Reisig",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 27419,
+                "src": [
+                  "yolo-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Cynthia Rodriguez",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 18832,
+                "src": [
+                  "yolo-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-lao-2013",
+      "url": "https://www.lao.ca.gov/ballot/2013/130695.aspx",
+      "title": "Initiative Analysis: Term Limits for County Officers (A.G. File No. 13-0044), December 20, 2013",
+      "publisher": "California Legislative Analyst's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?article=II&lawCode=CONS&sectionNum=SEC.+6.",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "California Elections Code, Sections 8140-8142",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-ab759",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB759",
+      "title": "AB-759 Elections: county officers (Elections Code section 1300)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "yolo-2022p",
+      "url": "https://electionstats.elections.yolocounty.gov/contest/65",
+      "title": "June 7, 2022 Primary: District Attorney (official source: Statement of Votes Cast, 2022-06-07 Primary Election.pdf, p. 139)",
+      "publisher": "Yolo County Assessor/Clerk-Recorder/Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "yolo-da-about",
+      "url": "https://yoloda.org/about-us/",
+      "title": "About Us (Yolo County District Attorney Melinda Aiello)",
+      "publisher": "Yolo County District Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

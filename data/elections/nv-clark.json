@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "nv-clark",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "clark-2026-elected"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "clark-2026-cands"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "clark-2026-cands"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "nrs-293-257"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Steve Wolfson",
+      "src": [
+        "clark-2026g",
+        "clark-2026-elected"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "clark-2026-elected"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "nv-clark-2030-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "nv-clark-2030-primary-rep",
+        "type": "primary",
+        "party": "REP",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "nv-clark-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "nv-clark-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "clark-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Steve Wolfson",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 546450,
+                "src": [
+                  "clark-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 546450,
+            "src": [
+              "clark-26ge"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 749358,
+            "src": [
+              "clark-2026g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1528706,
+            "src": [
+              "clark-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "nv-clark-2022-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2022-06-14",
+            "src": [
+              "clark-22p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Steve Wolfson",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 66558,
+                "src": [
+                  "clark-22p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Ozzie Fumo",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 51588,
+                "src": [
+                  "clark-22p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 118146,
+            "src": [
+              "clark-22p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 123142,
+            "src": [
+              "clark-22p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 458639,
+            "src": [
+              "clark-22p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "nv-clark-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "clark-22g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Steve Wolfson",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 379376,
+                "src": [
+                  "clark-22g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Timothy Treffinger",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 287207,
+                "src": [
+                  "clark-22g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 666583,
+            "src": [
+              "clark-22g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 683687,
+            "src": [
+              "clark-22g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1315438,
+            "src": [
+              "clark-22g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "clark-2026-cands",
+      "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:fe5dbe41-e2b2-402e-a651-cbe5e6ea53bc/original/as/Contests-Candidates-All-26.pdf",
+      "title": "2026 Contests and Candidates",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-2026-elected",
+      "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+      "title": "2026 Elected Candidates",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-2026g",
+      "url": "https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain",
+      "title": "2026 General Election: Official Results",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-22p",
+      "url": "https://elections.clarkcountynv.gov/electionresultsTV/results.aspx",
+      "title": "Election Results: 2022 Primary Election (06/14/2022), Official Election Results",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-22g",
+      "url": "https://elections.clarkcountynv.gov/electionresultsTV/results.aspx",
+      "title": "Election Results: 2022 General Election (11/08/2022), Official Election Results",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-26ge",
+      "url": "https://elections.clarkcountynv.gov/electionresultsTV/results.aspx",
+      "title": "Election Results: 2026 General Election (11/03/2026), Official Election Results",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nrs-293-257",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-293.html#NRS293Sec257",
+      "title": "NRS 293.257 (separate primary ballots; party affiliation required to vote a major party primary ballot)",
+      "publisher": "Nevada Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

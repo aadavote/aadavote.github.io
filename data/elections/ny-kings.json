@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-kings",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ny-926"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "k17p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "k17p"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "ny-nassau-faq"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ny-926",
+        "ny-const-13-13"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Eric Gonzalez",
+      "src": [
+        "k25g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2029,
+      "src": [
+        "ny-926"
+      ],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ny-kings-2029-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ny-kings-2029-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2025,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-kings-2025-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2025-11-04",
+            "src": [
+              "k25g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eric Gonzalez",
+              "party": "Democratic / Working Families",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 569823,
+                "src": [
+                  "k25g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 574132,
+            "src": [
+              "k25g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 716069,
+            "src": [
+              "k25g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2021,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-kings-2021-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2021-11-02",
+            "src": [
+              "k21g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eric Gonzalez",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 251389,
+                "src": [
+                  "k21g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 254397,
+            "src": [
+              "k21g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 346203,
+            "src": [
+              "k21g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2017,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-kings-2017-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2017-09-12",
+            "src": [
+              "k17p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eric Gonzalez",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 80291,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Anne J. Swern",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 17469,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Marc Fliedner",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 15474,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Patricia L. Gatling",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 13988,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Vincent J. Gentile",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 13323,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Ama Dwimoh",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10983,
+                "src": [
+                  "k17p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 151722,
+            "src": [
+              "k17p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 166381,
+            "src": [
+              "k17p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ny-kings-2017-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2017-11-07",
+            "src": [
+              "k17g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eric Gonzalez",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 255619,
+                "src": [
+                  "k17g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Vincent J. Gentile",
+              "party": "Reform",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 31322,
+                "src": [
+                  "k17g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 288586,
+            "src": [
+              "k17g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 358085,
+            "src": [
+              "k17g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ny-926",
+      "url": "https://www.nysenate.gov/legislation/laws/CNT/926",
+      "title": "New York County Law § 926",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-nassau-faq",
+      "url": "https://www.nassaucountyny.gov/FAQ.aspx?QID=97",
+      "title": "Board of Elections FAQ: What is a primary?",
+      "publisher": "Nassau County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "k25g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2025/20251104General%20Election/00300800012Kings%20District%20Attorney%20Kings%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Kings), November 4, 2025",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "k21g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2021/20211102General%20Election/00300600012Kings%20District%20Attorney%20Kings%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Kings), November 2, 2021",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "k17p",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2017/20170912Primary%20Election/01301900012Kings%20Democratic%20District%20Attorney%20Kings%20Recap.csv",
+      "title": "Certified results: Democratic Primary, District Attorney (Kings), September 12, 2017",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "k17g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2017/20171107General%20Election/00301900012Kings%20District%20Attorney%20Kings%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Kings), November 7, 2017",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-const-13-13",
+      "url": "https://www.nysenate.gov/legislation/laws/CNS/A13S13",
+      "title": "New York State Constitution, Article XIII, Section 13",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

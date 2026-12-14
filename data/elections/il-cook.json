@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "il-cook",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "il-const-vi"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Eileen O'Neill Burke",
+      "src": [
+        "ck-sao"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-cook-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "ck24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eileen O'Neill Burke",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 1315970,
+                "src": [
+                  "ck24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Robert W. Fioretti",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 551617,
+                "src": [
+                  "ck24"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Andrew Charles Kopinski",
+              "party": "Libertarian",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 86174,
+                "src": [
+                  "ck24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 1953761,
+            "src": [
+              "ck24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "il-const-vi",
+      "url": "https://lrb.ilga.gov/Commission/lrb/con6.htm",
+      "title": "Illinois Constitution, Article VI, Section 19",
+      "publisher": "Illinois General Assembly, Legislative Reference Bureau",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ck-sao",
+      "url": "https://www.cookcountystatesattorney.org/",
+      "title": "Cook County State's Attorney's Office",
+      "publisher": "Cook County State's Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ck24",
+      "url": "https://www.cookcountyclerkil.gov/sites/default/files/pdfs/Combined%20Summary%20Report_20241126105538116_FINAL.pdf",
+      "title": "Cook County & City of Chicago General Election November 5, 2024, Combined Summary Report (certified November 26, 2024)",
+      "publisher": "Cook County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

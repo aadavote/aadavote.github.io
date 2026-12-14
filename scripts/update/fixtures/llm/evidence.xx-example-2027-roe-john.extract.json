@@ -1,0 +1,38 @@
+{
+  "data": {
+    "items": [
+      {
+        "dimension": "bail",
+        "type": "C",
+        "source_type": "debate_record",
+        "summary_en": "In an interview, John Roe said bail decisions belong to judges.",
+        "quote": "bail decisions belong to judges",
+        "url": "https://johnroe.example.org/interview",
+        "publisher": "John Roe campaign",
+        "published": ""
+      }
+    ],
+    "searched": [
+      {
+        "source_type": "campaign_website",
+        "found": false
+      },
+      {
+        "source_type": "current_office_website",
+        "found": false
+      },
+      {
+        "source_type": "local_newspaper_questionnaire",
+        "found": false
+      },
+      {
+        "source_type": "ballotpedia_questionnaire",
+        "found": false
+      },
+      {
+        "source_type": "debate_record",
+        "found": true
+      }
+    ]
+  }
+}

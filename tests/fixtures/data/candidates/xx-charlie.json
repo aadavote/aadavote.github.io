@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-charlie",
+  "cycle": 2028,
+  "list_status": {
+    "v": "none_yet",
+    "src": [
+      "s1"
+    ],
+    "status": "verified"
+  },
+  "candidates": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://elections.example.org/filings",
+      "title": "Candidate filings",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://elections.example.org/news/candidates",
+      "title": "Candidate announcements",
+      "publisher": "Example Daily",
+      "tier": "secondary",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-alpha",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Avery Example",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2025-01-06",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "s2"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "xx-alpha-2027-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": "2027-06-08",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "contest_id": "xx-alpha-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "xx-alpha-2027-primary-dem-registration_deadline",
+        "contest_id": "xx-alpha-2027-primary-dem",
+        "kind": "registration_deadline",
+        "date": {
+          "v": "2027-05-24",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": "postmarked_by",
+        "rev": 1
+      },
+      {
+        "id": "xx-alpha-2027-primary-dem-mail_ballot_return_deadline",
+        "contest_id": "xx-alpha-2027-primary-dem",
+        "kind": "mail_ballot_return_deadline",
+        "date": {
+          "v": "2027-06-08",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        },
+        "time_local": "20:00",
+        "note_code": "received_by",
+        "rev": 0
+      },
+      {
+        "id": "xx-alpha-2027-primary-dem-election_day",
+        "contest_id": "xx-alpha-2027-primary-dem",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-06-08",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-alpha-2027-primary-dem-early_voting_start",
+        "contest_id": "xx-alpha-2027-primary-dem",
+        "kind": "early_voting_start",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-alpha-2027-general-election_day",
+        "contest_id": "xx-alpha-2027-general",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-alpha-2027-general-registration_deadline",
+        "contest_id": "xx-alpha-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2023,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "xx-alpha-2023-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2023-06-06",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Avery Example",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 30000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Blake Sample",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 40000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 42000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 150000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "xx-alpha-2023-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2023-06-06",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Casey Placeholder",
+              "party": "REP",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 20000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 20000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 21000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 120000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "xx-alpha-2023-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2023-11-07",
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Avery Example",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 101000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Casey Placeholder",
+              "party": "REP",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 99000,
+                "src": [
+                  "s2"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 200000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 210000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 300000,
+            "src": [
+              "s2"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://elections.example.org/xx-alpha/calendar",
+      "title": "Example election page",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s2",
+      "url": "https://elections.example.org/xx-alpha/results",
+      "title": "Certified results",
+      "publisher": "Example County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    },
+    {
+      "id": "s3",
+      "url": "https://elections.example.org/xx-alpha/news",
+      "title": "Local news report",
+      "publisher": "Example Daily",
+      "tier": "secondary",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

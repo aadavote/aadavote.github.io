@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-solano",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ca-lao-2013"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ca-lao-2013"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Krishna Abrams",
+      "src": [
+        "sol-2022p"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "sol-2022p"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-ab759",
+        "sol-2026p"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-solano-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-solano-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-solano-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "sol-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Krishna Abrams",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 41917,
+                "src": [
+                  "sol-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Sharon Henry",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 28070,
+                "src": [
+                  "sol-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 77927,
+            "src": [
+              "sol-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 259032,
+            "src": [
+              "sol-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-ab759",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB759",
+      "title": "AB-759 Elections: county officers (Elections Code section 1300)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sol-2022p",
+      "url": "https://www.livevoterturnout.com/ENR/solanocaenr/12/en/Index_12.html",
+      "title": "June 7, 2022 Statewide Direct Primary Election: Official Election Results",
+      "publisher": "Solano County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sol-2026p",
+      "url": "https://www.livevoterturnout.com/ENR/solanocaenr/20/en/Index_20.html",
+      "title": "June 2, 2026 Statewide Direct Primary Election: Results",
+      "publisher": "Solano County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-lao-2013",
+      "url": "https://www.lao.ca.gov/ballot/2013/130695.aspx",
+      "title": "Initiative Analysis: Term Limits for County Officers (A.G. File No. 13-0044), December 20, 2013",
+      "publisher": "California Legislative Analyst's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

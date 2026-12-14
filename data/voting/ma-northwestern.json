@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ma-northwestern",
+  "election_office": {
+    "name_en": "Massachusetts Elections Division (Secretary of the Commonwealth) and local city or town clerks",
+    "url": {
+      "v": "https://www.sec.state.ma.us/divisions/elections/elections-and-voting.htm",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "617-727-2828",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.sec.state.ma.us/OVR/",
+      "src": [
+        "ma-reg"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://www.sec.state.ma.us/VoterRegistrationSearch/MyVoterRegStatus.aspx",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.sec.state.ma.us/WhereDoIVoteMA/WhereDoIVote",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-by-mail.htm",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-early.htm",
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://electionstats.state.ma.us/",
+      "src": [
+        "ma-stats"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "ma-mail"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ma-early"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ma-mail",
+        "ma-ed"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ma-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "ma-reg"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ma-id"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "ma-stats",
+      "url": "https://electionstats.state.ma.us/",
+      "title": "PD43+ Massachusetts Election Statistics",
+      "publisher": "Massachusetts Secretary of the Commonwealth",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-ed",
+      "url": "https://www.sec.state.ma.us/divisions/elections/elections-and-voting.htm",
+      "title": "Elections Division",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-reg",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+      "title": "Registering to Vote",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-mail",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-by-mail.htm",
+      "title": "Voting by Mail",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-early",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-early.htm",
+      "title": "How to Vote Early",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-id",
+      "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/identification-requirements.htm",
+      "title": "Identification Requirements",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

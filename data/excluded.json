@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "acs_vintage": 2024,
+  "states": [
+    {
+      "state": "AK",
+      "reason_code": "statewide_prosecution",
+      "source": {
+        "id": "ak-law-criminal",
+        "url": "https://law.alaska.gov/department/criminal/criminal_div.html",
+        "title": "Criminal Division",
+        "publisher": "Alaska Department of Law",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "qualifying_counties": [
+        {
+          "fips": "02016",
+          "name_en": "Aleutians West Census Area",
+          "asian_alone_share": 0.3971,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "02150",
+          "name_en": "Kodiak Island Borough",
+          "asian_alone_share": 0.222,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "02013",
+          "name_en": "Aleutians East Borough",
+          "asian_alone_share": 0.1902,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "02282",
+          "name_en": "Yakutat City and Borough",
+          "asian_alone_share": 0.1765,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "02195",
+          "name_en": "Petersburg Borough",
+          "asian_alone_share": 0.1244,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "02060",
+          "name_en": "Bristol Bay Borough",
+          "asian_alone_share": 0.1002,
+          "rule": "jurisdiction_share"
+        }
+      ]
+    },
+    {
+      "state": "CT",
+      "reason_code": "appointed_other",
+      "source": {
+        "id": "ct-cjc",
+        "url": "https://portal.ct.gov/dcj/criminal-justice-commission/common-elements/about-the-criminal-justice-commission",
+        "title": "About the Criminal Justice Commission",
+        "publisher": "Connecticut Division of Criminal Justice",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "qualifying_counties": []
+    },
+    {
+      "state": "DE",
+      "reason_code": "statewide_prosecution",
+      "source": {
+        "id": "de-doj-divisions",
+        "url": "https://attorneygeneral.delaware.gov/divisions/",
+        "title": "Divisions of the Department of Justice",
+        "publisher": "Delaware Department of Justice",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "qualifying_counties": []
+    },
+    {
+      "state": "NJ",
+      "reason_code": "appointed_by_governor",
+      "source": {
+        "id": "nj-const",
+        "url": "https://www.njleg.state.nj.us/constitution",
+        "title": "New Jersey Constitution, Article VII, Section II, paragraph 1",
+        "publisher": "New Jersey Legislature",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "qualifying_counties": [
+        {
+          "fips": "34023",
+          "name_en": "Middlesex County",
+          "asian_alone_share": 0.2554,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34035",
+          "name_en": "Somerset County",
+          "asian_alone_share": 0.1965,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34017",
+          "name_en": "Hudson County",
+          "asian_alone_share": 0.1699,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34003",
+          "name_en": "Bergen County",
+          "asian_alone_share": 0.1688,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34021",
+          "name_en": "Mercer County",
+          "asian_alone_share": 0.1244,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34027",
+          "name_en": "Morris County",
+          "asian_alone_share": 0.1078,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "34001",
+          "name_en": "Atlantic County",
+          "asian_alone_share": 0.0785,
+          "rule": "place_share"
+        }
+      ]
+    },
+    {
+      "state": "RI",
+      "reason_code": "statewide_prosecution",
+      "source": {
+        "id": "ri-ag-criminal",
+        "url": "https://riag.ri.gov/about-our-office/divisions-and-units/criminal-division",
+        "title": "Criminal Division",
+        "publisher": "Rhode Island Office of the Attorney General",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "qualifying_counties": []
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "hi-maui",
+      "state": "HI",
+      "name_en": "Maui County",
+      "reason_code": "appointed_by_mayor",
+      "source": {
+        "id": "hi-maui-charter",
+        "url": "https://www.mauicounty.us/wp-content/uploads/2023/07/CHARTER-January-2023.pdf",
+        "title": "Charter of the County of Maui, January 2023 edition (Section 8-3.2)",
+        "publisher": "County of Maui",
+        "tier": "official",
+        "retrieved": "2026-12-13",
+        "archived_url": null
+      },
+      "census": {
+        "total_pop": 164522,
+        "asian_alone_share": 0.2817,
+        "asian_cvap": 32153
+      }
+    }
+  ]
+}

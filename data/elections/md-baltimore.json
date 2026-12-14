@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "md-baltimore",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "md-const-v"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Scott D. Shellenberger",
+      "src": [
+        "md-bco"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-baltimore-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-06-23",
+            "src": [
+              "md-cal26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sarah R. David",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 45988,
+                "src": [
+                  "md4p26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Lauren Lipscomb",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 16828,
+                "src": [
+                  "md4p26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Scott Shellenberger",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 22680,
+                "src": [
+                  "md4p26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 85496,
+            "src": [
+              "md4p26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-baltimore-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "md-idx26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Sarah R. David",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 228550,
+                "src": [
+                  "md4g26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 236489,
+            "src": [
+              "md4g26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "md-const-v",
+      "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+      "title": "Maryland Constitution, Article V, Section 7",
+      "publisher": "Maryland State Archives",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-primary",
+      "url": "https://elections.maryland.gov/voting/primary.html",
+      "title": "Primary Elections",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-cal26",
+      "url": "https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf",
+      "title": "2026 Election Calendar",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-idx26",
+      "url": "https://elections.maryland.gov/elections/2026/index.html",
+      "title": "2026 Gubernatorial Election",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md4p26",
+      "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_4.html",
+      "title": "2026 Gubernatorial Primary Election results, Baltimore County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md4g26",
+      "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_by_county_4.html",
+      "title": "2026 Gubernatorial General Election results, Baltimore County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-bco",
+      "url": "https://msa.maryland.gov/msa/mdmanual/36loc/bco/stattorneys/former/html/00list.html",
+      "title": "Baltimore County, Maryland - State's Attorneys",
+      "publisher": "Maryland State Archives (Maryland Manual On-Line)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

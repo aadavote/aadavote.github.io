@@ -1,0 +1,6 @@
+{
+  "https://vote.example.gov/2027/calendar": "calendar.html",
+  "https://vote.example.gov/2027/candidates": "candidates.html",
+  "https://janedoe.example.org/platform": "doe-platform.html",
+  "https://janedoe.example.org/office-policy": "doe-policy.html"
+}

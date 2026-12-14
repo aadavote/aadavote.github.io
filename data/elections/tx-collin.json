@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-collin",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "c26p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "c26p",
+        "c26g"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "tx-elec-162"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Greg Willis",
+      "src": [
+        "c26g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "tx-collin-2030-primary-rep",
+        "type": "primary",
+        "party": "REP",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "tx-collin-2030-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "tx-collin-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-collin-2026-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2026-03-03",
+            "src": [
+              "c26p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 69171,
+                "src": [
+                  "c26p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 69171,
+            "src": [
+              "c26p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 104260,
+            "src": [
+              "c26p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-collin-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "c26g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 249379,
+                "src": [
+                  "c26g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 249379,
+            "src": [
+              "c26g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 464206,
+            "src": [
+              "c26g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 795862,
+            "src": [
+              "c26g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-collin-2022-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2022-03-01",
+            "src": [
+              "c22p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 50588,
+                "src": [
+                  "c22p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 50588,
+            "src": [
+              "c22p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-collin-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "c22u"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-collin-2018-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2018-03-06",
+            "src": [
+              "c18p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 38813,
+                "src": [
+                  "c18p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Casey Davis",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10549,
+                "src": [
+                  "c18p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 49362,
+            "src": [
+              "c18p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-collin-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "c18g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Greg Willis",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 212982,
+                "src": [
+                  "c18g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 212982,
+            "src": [
+              "c18g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 357034,
+            "src": [
+              "c18g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 581684,
+            "src": [
+              "c18g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "c26p",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/results-archive/march-3-2026-primary-election-summary-report-official-final.pdf?sfvrsn=13303697_7",
+      "title": "March 3, 2026 Primary Election Summary Report (Official Final)",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "c26g",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/election-results/november-3-2026---general-and-special-elections---summary-results-report---offical-final.pdf?sfvrsn=ef18b7a_5",
+      "title": "November 3, 2026 General and Special Elections Summary Results Report (Official Final)",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "c22p",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/results-archive/march-1-2022-combined-election-day-and-early-ballots-accumulated-totals.pdf?sfvrsn=fa7ad49d_0",
+      "title": "March 1, 2022 Primary: Combined Election Day and Early Ballots Accumulated Totals",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "c22u",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/results-archive/november-8-2022-general-and-special-elections-unopposed-candidates-declared-elected.pdf?sfvrsn=3fd7eaa3_0",
+      "title": "November 8, 2022 General and Special Elections: Unopposed Candidates Declared Elected",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "c18p",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/results-archive/march-6-2018-combined-election-day-and-early-ballots-accumulated-totals.pdf?sfvrsn=77fe0444_0",
+      "title": "March 6, 2018 Primary: Combined Election Day and Early Ballots Accumulated Totals",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "c18g",
+      "url": "https://www.collincountytx.gov/docs/default-source/elections/results-archive/november-6-2018-combined-election-day-and-early-ballots-accumulated-totals.pdf?sfvrsn=2618a37b_0",
+      "title": "November 6, 2018 General: Combined Election Day and Early Ballots Accumulated Totals",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-162",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.162.htm",
+      "title": "Texas Election Code, Chapter 162, Section 162.003 (Affiliation by voting in primary)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

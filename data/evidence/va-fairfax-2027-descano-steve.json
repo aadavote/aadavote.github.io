@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "candidate_id": "va-fairfax-2027-descano-steve",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "bail",
+      "type": "A",
+      "summary_en": "The office's About page states that the Commonwealth's Attorney has stopped requesting cash bail.",
+      "quote": "stopped requesting cash bail",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/about-us",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "diversion",
+      "type": "A",
+      "summary_en": "An office page says the office relies heavily on diverting low-risk people out of the criminal justice system.",
+      "quote": "our office depends heavily on diverting low-risk individuals from the criminal justice system",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/taking-root",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "low_level",
+      "type": "A",
+      "summary_en": "An office page says some conduct is charged as a misdemeanor rather than a felony when the office considers it appropriate.",
+      "quote": "charges some conduct as misdemeanors - not felonies - when appropriate",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/common-misconceptions",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e4",
+      "dimension": "enhancements",
+      "type": "A",
+      "summary_en": "An office page says the Commonwealth's Attorney personally decides charges in cases that may involve mandatory minimums or life sentences.",
+      "quote": "cases potentially involving mandatory minimums or life sentences are personally made by the Commonwealth’s Attorney",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/common-misconceptions",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e5",
+      "dimension": "police_accountability",
+      "type": "A",
+      "summary_en": "An office page says the Commonwealth's Attorney personally makes charging decisions in officer use-of-force cases.",
+      "quote": "charging decisions in officer use-of-force cases",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/common-misconceptions",
+      "publisher": "Office of the Commonwealth's Attorney for Fairfax County and the City of Fairfax",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e6",
+      "dimension": "diversion",
+      "type": "B",
+      "summary_en": "The campaign site says he has added new diversion programs since taking office in 2020.",
+      "quote": "Since taking office in 2020, Steve has implemented new diversion programs",
+      "url": "https://stevedescano.com/stevesvision",
+      "publisher": "Friends of Steve Descano (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

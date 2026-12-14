@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "candidate_id": "va-fairfax-2027-dunn-pirio-brittany",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "bail",
+      "type": "B",
+      "summary_en": "The campaign site says she obtained long sentences for violent and sexual offenders without requesting cash bail.",
+      "quote": "secured lengthy prison sentences for sexual and violent offenders, all without ever once requesting cash bail",
+      "url": "https://www.brittanyforfairfax.com/",
+      "publisher": "Friends of Brittany Dunn-Pirio (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "diversion",
+      "type": "B",
+      "summary_en": "The campaign platform proposes an adult behavioral health docket so that eligible people receive treatment instead of jail.",
+      "quote": "An Adult Behavioral Health Docket, so eligible people get treatment instead of jail.",
+      "url": "https://www.brittanyforfairfax.com/",
+      "publisher": "Friends of Brittany Dunn-Pirio (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "low_level",
+      "type": "B",
+      "summary_en": "The campaign site frames the race around distinguishing first-time nonviolent offenders from violent or sexual offenders.",
+      "quote": "a first-time nonviolent offender who deserves a second chance and a violent or sexual offender who doesn’t",
+      "url": "https://www.brittanyforfairfax.com/",
+      "publisher": "Friends of Brittany Dunn-Pirio (campaign site)",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

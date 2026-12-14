@@ -1,0 +1,66 @@
+name: Approve scores
+
+# Marks the listed candidates' score drafts as reviewed and opens a Pull Request.
+# Run this only after reading every evidence item behind the drafts.
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidates:
+        description: "Candidate ids to approve (comma-separated), e.g. xx-example-2027-doe-jane"
+        required: true
+
+permissions: {}
+
+concurrency:
+  group: approve-scores
+  cancel-in-progress: false
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Mark drafts as reviewed
+        env:
+          CANDIDATES: ${{ inputs.candidates }}
+        run: |
+          set -euo pipefail
+          [[ "$CANDIDATES" =~ ^[a-z0-9,\ -]+$ ]] || { echo "invalid candidate list"; exit 1; }
+          python -I scripts/update/approve.py --candidates "$CANDIDATES"
+
+      - name: Validate score files
+        run: python -I scripts/validate_data.py --only scores,evidence,candidates
+
+      - name: Open a Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATES: ${{ inputs.candidates }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- data/scores)" ]; then
+            echo "Nothing to approve."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="approve/$(date -u +%Y%m%d%H%M)-${GITHUB_RUN_ID}"
+          git switch -c "$branch"
+          git add -- data/scores
+          git commit -m "Approve score drafts (maintainer review)"
+          git push --set-upstream origin "$branch"
+          printf 'Marks these score drafts as reviewed (by maintainer):\n\n' > "$RUNNER_TEMP/body.md"
+          tr ', ' '\n\n' <<< "$CANDIDATES" | sed '/^$/d; s/.*/- `&`/' >> "$RUNNER_TEMP/body.md"
+          printf '\nMerging this Pull Request publishes the scores on the site.\n' >> "$RUNNER_TEMP/body.md"
+          gh pr create --base main --head "$branch" --title "Approve score drafts" --body-file "$RUNNER_TEMP/body.md"

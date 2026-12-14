@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "az-maricopa",
+  "election_office": {
+    "name_en": "Maricopa County Elections Department",
+    "url": {
+      "v": "https://elections.maricopa.gov/",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "602-506-1511",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://elections.maricopa.gov/voter-registration/register-to-vote.html",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": "https://elections.maricopa.gov/voting/where-to-vote.html",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://elections.maricopa.gov/voting/request-mail-ballot.html",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://elections.maricopa.gov/results-and-data/election-results.html",
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "az-sos-early"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "az-sos-id"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "az-sos-id"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "az-mar-el"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "az-mar-el",
+      "url": "https://elections.maricopa.gov/",
+      "title": "Maricopa County Elections Department",
+      "publisher": "Maricopa County Elections Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "az-sos-early",
+      "url": "https://azsos.gov/elections/voters/early-voting",
+      "title": "Early Voting",
+      "publisher": "Arizona Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "az-sos-id",
+      "url": "https://azsos.gov/elections/voters/voting-elections/id-person-voting",
+      "title": "ID for in-person Voting",
+      "publisher": "Arizona Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

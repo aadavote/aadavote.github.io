@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mo-st-louis",
+  "election_office": {
+    "name_en": "St. Louis County Board of Elections",
+    "url": {
+      "v": "https://stlouiscountymo.gov/st-louis-county-government/board-of-elections/",
+      "src": [
+        "sl-boe"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "314-615-1800",
+      "src": [
+        "sl-boe"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "check_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "polling_place_lookup": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "mail_ballot": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_voting": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "early_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_day_in_person": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "sl-boe",
+      "url": "https://stlouiscountymo.gov/st-louis-county-government/board-of-elections/",
+      "title": "Board of Elections",
+      "publisher": "St. Louis County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

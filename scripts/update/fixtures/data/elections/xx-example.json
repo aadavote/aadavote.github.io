@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-example",
+  "incumbent": {
+    "name": {
+      "v": "Jane Doe",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "xx-example-2027-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2027-06-08",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "contest_id": "xx-example-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "xx-example-2027-primary-election_day",
+        "contest_id": "xx-example-2027-primary",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-06-08",
+          "src": [
+            "s1"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "xx-example-2027-general-registration_deadline",
+        "contest_id": "xx-example-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      }
+    ]
+  },
+  "history": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://vote.example.gov/2027/calendar-old",
+      "title": "Calendar",
+      "publisher": "Example County",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

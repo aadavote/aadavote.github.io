@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-queens",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ny-926"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "q23p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "q23p"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "ny-nassau-faq"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ny-926",
+        "ny-const-13-13"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Melinda Katz",
+      "src": [
+        "q-lead"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2020-01-01",
+      "src": [
+        "ny-926",
+        "q-lead"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "q-lead"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "ny-926"
+      ],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ny-queens-2027-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2027-06-22",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ny-queens-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "ny-queens-2027-general-election_day",
+        "contest_id": "ny-queens-2027-general",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-queens-2027-general-registration_deadline",
+        "contest_id": "ny-queens-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": "2027-10-23",
+          "src": [
+            "nys-dl"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": "received_by",
+        "rev": 0
+      },
+      {
+        "id": "ny-queens-2027-general-early_voting_start",
+        "contest_id": "ny-queens-2027-general",
+        "kind": "early_voting_start",
+        "date": {
+          "v": "2027-10-23",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-queens-2027-general-early_voting_end",
+        "contest_id": "ny-queens-2027-general",
+        "kind": "early_voting_end",
+        "date": {
+          "v": "2027-10-31",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-queens-2027-general-mail_ballot_return_deadline",
+        "contest_id": "ny-queens-2027-general",
+        "kind": "mail_ballot_return_deadline",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": "postmarked_by",
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2023,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-queens-2023-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2023-06-27",
+            "src": [
+              "q23p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Melinda Katz",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 44601,
+                "src": [
+                  "q23p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "George A. Grasso",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 8969,
+                "src": [
+                  "q23p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Devian S. Daniels",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 8799,
+                "src": [
+                  "q23p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 62817,
+            "src": [
+              "q23p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 64560,
+            "src": [
+              "q23p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ny-queens-2023-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2023-11-07",
+            "src": [
+              "q23g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Melinda Katz",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 101181,
+                "src": [
+                  "q23g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Michael Mossa",
+              "party": "Republican / Conservative",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 40563,
+                "src": [
+                  "q23g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "George A. Grasso",
+              "party": "Public Safety",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 7529,
+                "src": [
+                  "q23g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 150718,
+            "src": [
+              "q23g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 155389,
+            "src": [
+              "q23g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ny-926",
+      "url": "https://www.nysenate.gov/legislation/laws/CNT/926",
+      "title": "New York County Law § 926",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-nassau-faq",
+      "url": "https://www.nassaucountyny.gov/FAQ.aspx?QID=97",
+      "title": "Board of Elections FAQ: What is a primary?",
+      "publisher": "Nassau County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "q-lead",
+      "url": "https://queensda.org/leadership-team/",
+      "title": "Leadership Team",
+      "publisher": "Queens County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "q23p",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20230627Primary%20Election/01401400013Queens%20Democratic%20District%20Attorney%20Queens%20Recap.csv",
+      "title": "Certified results: Democratic Primary, District Attorney (Queens), June 27, 2023",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "q23g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20231107General%20Election/00401200013Queens%20District%20Attorney%20Queens%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Queens), November 7, 2023",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-dl",
+      "url": "https://elections.ny.gov/registration-and-voting-deadlines",
+      "title": "Registration Deadlines",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-abs",
+      "url": "https://elections.ny.gov/request-ballot",
+      "title": "Request a Ballot: Voting by Early Mail Ballot or Absentee Ballot",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-cf27",
+      "url": "https://elections.ny.gov/2027-campaign-finance-filing-calendar",
+      "title": "2027 Filing Calendar, Campaign Financial Disclosure",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-const-13-13",
+      "url": "https://www.nysenate.gov/legislation/laws/CNS/A13S13",
+      "title": "New York State Constitution, Article XIII, Section 13",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

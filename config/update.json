@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "model": "claude-opus-5-5",
+  "translation_model": "claude-opus-5-5",
+  "effort": "high",
+  "translation_effort": "medium",
+  "lookahead_months": 18,
+  "max_jurisdictions_per_run": 12,
+  "max_searches_per_jurisdiction": 8,
+  "max_candidates_per_run": 40,
+  "max_searches_per_candidate": 6,
+  "web_search_tool_type": "web_search_20260209",
+  "server_side_fallback": {
+    "enabled": true,
+    "beta": "server-side-fallback-2026-07-01",
+    "fallbacks": "default"
+  },
+  "max_tokens": {
+    "search": 32000,
+    "extract": 16000,
+    "score": 32000,
+    "translate": 64000
+  },
+  "max_continuations": 5,
+  "evidence_source_types": [
+    "campaign_website",
+    "current_office_website",
+    "local_newspaper_questionnaire",
+    "ballotpedia_questionnaire",
+    "debate_record"
+  ],
+  "evidence_domains": ["ballotpedia.org"],
+  "evidence_domains_by_jurisdiction": {},
+  "death_penalty_states": null,
+  "translate_targets": ["evidence", "scores", "ui", "pages"],
+  "fetch": {
+    "timeout_seconds": 30,
+    "max_bytes": 8000000,
+    "user_agent": "da-voter-guide-update/1.0 (automated fact check; GitHub Actions)"
+  }
+}

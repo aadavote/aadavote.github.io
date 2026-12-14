@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-collin",
+  "election_office": {
+    "name_en": "Collin County Elections",
+    "url": {
+      "v": "https://www.collincountytx.gov/elections",
+      "src": [
+        "coll-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "972-547-1990",
+      "src": [
+        "coll-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.votetexas.gov/register-to-vote/",
+      "src": [
+        "tx-reg"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://goelect.txelections.civixapps.com/ivis-mvp-ui/#/login",
+      "src": [
+        "tx-vt-reg"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.votetexas.gov/voting/where.html",
+      "src": [
+        "tx-where"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.votetexas.gov/voting-by-mail/index.html",
+      "src": [
+        "tx-mail"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.collincountytx.gov/elections/details",
+      "src": [
+        "col-faq"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://www.collincountytx.gov/elections/election-results",
+      "src": [
+        "col-results"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "excuse_required",
+      "src": [
+        "tx-mail"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "tx-vt-early"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "tx-where"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": false,
+      "src": [
+        "tx-vt-howto"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "tx-vt-reg"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_requested",
+      "src": [
+        "tx-id"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "tx-reg",
+      "url": "https://www.votetexas.gov/register-to-vote/",
+      "title": "Register to Vote in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-where",
+      "url": "https://www.votetexas.gov/voting/where.html",
+      "title": "Find Your Polling Place in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-mail",
+      "url": "https://www.votetexas.gov/voting-by-mail/index.html",
+      "title": "Voting by Mail",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-id",
+      "url": "https://www.votetexas.gov/voting/need-id.html",
+      "title": "Voter ID",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "coll-el",
+      "url": "https://www.collincountytx.gov/elections",
+      "title": "Elections",
+      "publisher": "Collin County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-reg",
+      "url": "https://www.votetexas.gov/register-to-vote/",
+      "title": "Register to Vote in Texas",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-howto",
+      "url": "https://www.votetexas.gov/register-to-vote/update-voter-registration.html",
+      "title": "How to Register/Update your Information",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-vt-early",
+      "url": "https://www.votetexas.gov/voting/early-voting.html",
+      "title": "Vote Early In Person",
+      "publisher": "Texas Secretary of State (VoteTexas.gov)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "col-results",
+      "url": "https://www.collincountytx.gov/elections/election-results",
+      "title": "Election Results",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "col-faq",
+      "url": "https://www.collincountytx.gov/elections/FAQ",
+      "title": "Elections: Frequently Asked Questions",
+      "publisher": "Collin County Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

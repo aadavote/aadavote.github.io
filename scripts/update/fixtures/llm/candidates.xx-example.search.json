@@ -1,0 +1,10 @@
+{
+  "text": "The official list shows Jane Doe (Democratic, filed) and John Roe (Republican, filed).",
+  "citations": [
+    {
+      "url": "https://vote.example.gov/2027/candidates",
+      "title": "Candidates",
+      "cited_text": "Jane Doe - Democratic - Filed"
+    }
+  ]
+}

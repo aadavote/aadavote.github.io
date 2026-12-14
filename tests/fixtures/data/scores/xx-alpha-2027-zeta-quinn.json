@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "candidate_id": "xx-alpha-2027-zeta-quinn",
+  "rubric_version": 1,
+  "status": "draft",
+  "drafted": {
+    "date": "2026-12-01",
+    "model": "fixture",
+    "run_id": "fixture"
+  },
+  "reviewed": null,
+  "dimensions": {
+    "bail": {
+      "score": 4,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "diversion": {
+      "score": 4,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "low_level": {
+      "score": 4,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "enhancements": {
+      "score": 4,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    }
+  },
+  "composite": {
+    "value": 4.4,
+    "min": 4,
+    "max": 5,
+    "n_dims": 4,
+    "confidence": "medium"
+  },
+  "summary": {
+    "en": "Fixture draft summary that must never be displayed."
+  },
+  "history": []
+}

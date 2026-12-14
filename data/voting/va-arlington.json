@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "va-arlington",
+  "election_office": {
+    "name_en": "Arlington County Voting and Elections",
+    "url": {
+      "v": "https://vote.arlingtonva.gov/",
+      "src": [
+        "arl-elect"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "703-228-3456",
+      "src": [
+        "arl-elect"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.elections.virginia.gov/citizen-portal/",
+      "src": [
+        "va-portal"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://vote.elections.virginia.gov/VoterInformation?lang=en",
+      "src": [
+        "va-voterinfo"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.elections.virginia.gov/casting-a-ballot/polling-place-lookup/",
+      "src": [
+        "va-polling"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.elections.virginia.gov/casting-a-ballot/early-absentee/",
+      "src": [
+        "va-early"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.elections.virginia.gov/casting-a-ballot/early-absentee/",
+      "src": [
+        "va-early"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.elections.virginia.gov/about-us/language-requirements/",
+      "src": [
+        "va-lang"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://www.elections.virginia.gov/resultsreports/election-results/",
+      "src": [
+        "va-results"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "va-700",
+        "va-early"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "va-early"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "va-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "va-early"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "va-portal"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "va-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "id_requested",
+      "src": [
+        "va-voterid"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "va-portal",
+      "url": "https://www.elections.virginia.gov/citizen-portal/",
+      "title": "Citizen Portal",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-voterinfo",
+      "url": "https://vote.elections.virginia.gov/VoterInformation?lang=en",
+      "title": "Voter Information",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-polling",
+      "url": "https://www.elections.virginia.gov/casting-a-ballot/polling-place-lookup/",
+      "title": "Polling Place Lookup",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-early",
+      "url": "https://www.elections.virginia.gov/casting-a-ballot/early-absentee/",
+      "title": "Early and Absentee Voting",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-lang",
+      "url": "https://www.elections.virginia.gov/about-us/language-requirements/",
+      "title": "Language Requirements",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-results",
+      "url": "https://www.elections.virginia.gov/resultsreports/election-results/",
+      "title": "Election Results",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-700",
+      "url": "https://law.lis.virginia.gov/vacode/24.2-700/",
+      "title": "Code of Virginia § 24.2-700",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-voterid",
+      "url": "https://www.elections.virginia.gov/registration/voterid/",
+      "title": "Voter ID",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-sdr",
+      "url": "https://www.elections.virginia.gov/registration/same-day-voter-registration/",
+      "title": "Same Day Voter Registration",
+      "publisher": "Virginia Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "arl-elect",
+      "url": "https://vote.arlingtonva.gov/",
+      "title": "Voting and Elections",
+      "publisher": "Arlington County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "md-baltimore",
+  "election_office": {
+    "name_en": "Baltimore County Board of Elections",
+    "url": {
+      "v": "https://www.baltimorecountymd.gov/departments/elections",
+      "src": [
+        "bco-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "410-887-5700",
+      "src": [
+        "bco-el"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://voterservices.elections.maryland.gov/OnlineVoterRegistration",
+      "src": [
+        "md-reg"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterservices.elections.maryland.gov/VoterSearch",
+      "src": [
+        "md-search"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://voterservices.elections.maryland.gov/PollingPlaceSearch",
+      "src": [
+        "md-poll"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://elections.maryland.gov/voting/absentee.html",
+      "src": [
+        "md-abs"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://elections.maryland.gov/voting/early_voting.html",
+      "src": [
+        "md-ev"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://elections.maryland.gov/elections/2026/index.html",
+      "src": [
+        "md-idx26"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "md-abs"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "md-ev",
+        "md-idx26"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "md-idx26"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "md-idx26"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "md-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "md-ev"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "md-eday-faq"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": null,
+    "src": [],
+    "status": "unverified"
+  },
+  "sources": [
+    {
+      "id": "md-reg",
+      "url": "https://elections.maryland.gov/voter_registration/index.html",
+      "title": "Voter Registration",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-search",
+      "url": "https://voterservices.elections.maryland.gov/VoterSearch",
+      "title": "Voter Services: Voter Search",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-poll",
+      "url": "https://voterservices.elections.maryland.gov/PollingPlaceSearch",
+      "title": "Voter Services: Polling Place Search",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-abs",
+      "url": "https://elections.maryland.gov/voting/absentee.html",
+      "title": "Mail-in Voting",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-ev",
+      "url": "https://elections.maryland.gov/voting/early_voting.html",
+      "title": "Early Voting",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-idx26",
+      "url": "https://elections.maryland.gov/elections/2026/index.html",
+      "title": "2026 Gubernatorial Election",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-eday-faq",
+      "url": "https://elections.maryland.gov/voting/election_day_questions.html",
+      "title": "Election Day Questions",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "bco-el",
+      "url": "https://www.baltimorecountymd.gov/departments/elections",
+      "title": "Board of Elections",
+      "publisher": "Baltimore County Government",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

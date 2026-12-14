@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "candidate_id": "xx-alpha-2027-example-avery",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "bail",
+      "type": "A",
+      "summary_en": "Fixture: office policy memo on pretrial release.",
+      "quote": "fixture quote text for testing only",
+      "url": "https://da.example.org/policy",
+      "publisher": "Example County DA",
+      "published": "2025-03-01",
+      "retrieved": "2026-12-01",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

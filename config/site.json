@@ -1,0 +1,10 @@
+{
+  "site_name_key": "site.name",
+  "base_url": "https://aadavote.github.io/",
+  "repo_url": "https://github.com/aadavote/aadavote.github.io",
+  "uid_suffix": "da-voter-guide",
+  "default_lang": "en",
+  "upcoming_window_months": 18,
+  "analytics": {"collector_url": "", "consent_mode": "none", "retention_months": 24, "min_cell": 10},
+  "survey": {"url": ""}
+}

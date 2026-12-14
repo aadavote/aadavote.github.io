@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min_en": "More lenient approach",
+    "label_max_en": "Stricter approach"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Pretrial release and cash bail",
+      "question_en": "Fixture question for bail.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for bail.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for bail.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for bail."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Diversion and alternatives to incarceration",
+      "question_en": "Fixture question for diversion.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for diversion.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for diversion.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for diversion."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Prosecution of low-level offenses",
+      "question_en": "Fixture question for low_level.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for low_level.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for low_level.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for low_level."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Sentence enhancements and mandatory minimums",
+      "question_en": "Fixture question for enhancements.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for enhancements.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for enhancements.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for enhancements."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Transfer of juveniles to adult court",
+      "question_en": "Fixture question for juvenile.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for juvenile.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for juvenile.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for juvenile."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name_en": "Death penalty",
+      "question_en": "Fixture question for death_penalty.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for death_penalty.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for death_penalty.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for death_penalty."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name_en": "Accountability for police misconduct",
+      "question_en": "Fixture question for police_accountability.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for police_accountability.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for police_accountability.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for police_accountability."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name_en": "Prosecution of hate crimes",
+      "question_en": "Fixture question for hate_crimes.",
+      "anchors_en": {
+        "1": "Fixture anchor 1 for hate_crimes.",
+        "2": "Between 1 and 3.",
+        "3": "Fixture anchor 3 for hate_crimes.",
+        "4": "Between 3 and 5.",
+        "5": "Fixture anchor 5 for hate_crimes."
+      }
+    }
+  ],
+  "evidence_rules_en": [
+    "Fixture evidence rule one.",
+    "Fixture evidence rule two."
+  ],
+  "confidence_rules_en": {
+    "high": "Fixture high.",
+    "medium": "Fixture medium.",
+    "low": "Fixture low."
+  }
+}

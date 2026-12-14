@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "candidate_id": "va-arlington-2027-dehghani-tafti-parisa",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "bail",
+      "type": "A",
+      "summary_en": "The office biography lists not requesting cash bail among her policies.",
+      "quote": "not requesting cash bail",
+      "url": "https://www.arlingtonva.us/Government/Departments/Courts/Commonwealth-Attorney/Meet-Parisa",
+      "publisher": "Arlington County Commonwealth's Attorney",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "juvenile",
+      "type": "A",
+      "summary_en": "The office biography lists not certifying children as adults among her policies.",
+      "quote": "not certifying children as adults",
+      "url": "https://www.arlingtonva.us/Government/Departments/Courts/Commonwealth-Attorney/Meet-Parisa",
+      "publisher": "Arlington County Commonwealth's Attorney",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "diversion",
+      "type": "A",
+      "summary_en": "The office biography lists expanding Drug Court among her initiatives.",
+      "quote": "expanding Drug Court",
+      "url": "https://www.arlingtonva.us/Government/Departments/Courts/Commonwealth-Attorney/Meet-Parisa",
+      "publisher": "Arlington County Commonwealth's Attorney",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e4",
+      "dimension": "diversion",
+      "type": "A",
+      "summary_en": "The office biography lists establishing a mental health docket among her initiatives.",
+      "quote": "establishing a new mental health docket",
+      "url": "https://www.arlingtonva.us/Government/Departments/Courts/Commonwealth-Attorney/Meet-Parisa",
+      "publisher": "Arlington County Commonwealth's Attorney",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

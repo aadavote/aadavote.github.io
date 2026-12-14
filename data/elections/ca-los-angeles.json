@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-los-angeles",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Nathan Hochman",
+      "src": [
+        "la-2024g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2024-12-03",
+      "src": [
+        "lada-meet"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "la-2024g"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-los-angeles-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-los-angeles-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-los-angeles-2024-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2024-03-05",
+            "src": [
+              "la-2024p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "George Gascón",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 370654,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Nathan Hochman",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 234509,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jonathan Hatami",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 194755,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Debra Archuleta",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 125306,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jeff Chemerinsky",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 116064,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Maria Ramirez",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 105088,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "John McKinney",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 87903,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Eric Siddall",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 82993,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "David S. Milton",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 63044,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Craig J. Mitchell",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 44326,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Lloyd \"Bobcat\" Masson",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 29306,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Dan Kapelovitz",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 17622,
+                "src": [
+                  "la-2024p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 1641715,
+            "src": [
+              "ca-sov-2024p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 5654222,
+            "src": [
+              "ca-sov-2024p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ca-los-angeles-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "la-2024g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Nathan Hochman",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 1983802,
+                "src": [
+                  "la-2024g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "George Gascón",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 1328710,
+                "src": [
+                  "la-2024g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 3793106,
+            "src": [
+              "ca-sov-2024g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 5745214,
+            "src": [
+              "ca-sov-2024g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sov-2024g",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/sov/03-voter-participation-stats-by-county.pdf",
+      "title": "Statement of Vote, November 5, 2024 General: Voter Participation Statistics by County",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sov-2024p",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2024-primary/sov/03-voter-participation-stats-by-county.pdf",
+      "title": "Statement of Vote, March 5, 2024 Primary: Voter Participation Statistics by County",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-2024g",
+      "url": "https://results.lavote.gov/electionresults/json?electionid=4324",
+      "title": "November 5, 2024 General Election: Final Official Results",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "la-2024p",
+      "url": "https://results.lavote.gov/electionresults/json?electionid=4316",
+      "title": "March 5, 2024 Presidential Primary Election: Final Official Results",
+      "publisher": "Los Angeles County Registrar-Recorder/County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "lada-meet",
+      "url": "https://da.lacounty.gov/about/meet-the-da",
+      "title": "Meet the DA",
+      "publisher": "Los Angeles County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

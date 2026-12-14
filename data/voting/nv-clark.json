@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "nv-clark",
+  "election_office": {
+    "name_en": "Clark County Election Department",
+    "url": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-702-455-8683",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://registertovote.nv.gov/",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/voter_services.php",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/services/vote-centers-election-day-voting",
+      "src": [
+        "cl-vc"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/services/mail-ballots",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/services/early-voting",
+      "src": [
+        "cl-early"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/services/minority-language-requirements",
+      "src": [
+        "cl-lang"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://www.clarkcountynv.gov/government/departments/elections/election-night-results",
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "clark-mail"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "clark-sdr"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "clark-sdr"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "cl-mb"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "clark-home"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "clark-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "signature_match",
+      "src": [
+        "cl-eday"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "tl"
+    ],
+    "src": [
+      "cl-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "clark-home",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/",
+      "title": "Election Department",
+      "publisher": "Clark County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-mail",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/mail-ballots",
+      "title": "Mail Ballots",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "clark-sdr",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/voter_registration/sdr",
+      "title": "Same Day Registration and Updates",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "cl-lang",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/minority-language-requirements",
+      "title": "Minority Language Requirements",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "cl-early",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/early-voting",
+      "title": "Early Voting",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "cl-vc",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/vote-centers-election-day-voting",
+      "title": "Vote Centers: Find Where to Vote on Election Day",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "cl-mb",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/mb",
+      "title": "Mail Ballot Voting",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "cl-eday",
+      "url": "https://www.clarkcountynv.gov/government/departments/elections/services/election-day-voting",
+      "title": "Election Day Voting",
+      "publisher": "Clark County Election Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

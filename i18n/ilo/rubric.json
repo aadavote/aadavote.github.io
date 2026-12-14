@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Ad-adda a nalag-an a wagas",
+    "label_max": "Ad-adda a nasarut a wagas"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Basbassit a pannakaipatpateg",
+    "label_max": "Dakdakkel a pannakaipatpateg"
+  },
+  "note": "Ilawlawag ti indeks dagiti naidokumento a posision ken rekord. Ti nangato wenno nababa a pateg ket saan a nasaysayaat wenno nadadakes.",
+  "evidence_types": {
+    "A": "Rekord iti ruangan ken naisurat a palisi ti opisina",
+    "B": "Plataporma ti kampanya, wenno kuestionario a napirmaan ti kandidato",
+    "C": "Diretso a sinao manipud iti debate wenno interbiu",
+    "D": "Ladawan manipud iti maikatlo a paset (pangrugian laeng, saan a mausar para kadagiti iskor)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Panangwayawaya sakbay ti pannakaukom ken cash bail",
+      "question": "Kaano a kiddawen ti kandidato wenno opisina ti cash bail wenno ti pannakabalud sakbay ti pannakaukom?",
+      "anchors": {
+        "1": "Suportaranna ti panangikkat iti cash bail, wenno ti palisi ti opisina ket mangibilin kadagiti piskal a saan a mangkiddaw iti cash bail para iti kaaduan a kaso.",
+        "2": "Suportaranna ti nalawa a limitasion iti cash bail, kas iti saan a panangkiddaw iti dayta para iti kaaduan a bassit a krimen ken adu a saan a nauyong a naruay a krimen, ngem mapagtalinaed a magun-od para kadagiti sabali a kaso.",
+        "3": "Mapagtalinaedna ti cash bail kas pagpilian ken suportaranna dagiti limitado a panagbaliw para kadagiti basbassit, saan a nauyong a kaso. Mangikeddeng segun iti tunggal kaso.",
+        "4": "Kiddawenna ti cash bail iti kaaduan a kaso a nangatngato ngem iti kababaan a nivel ken suportaranna dagiti kiddaw a pannakabalud para iti nalawlawa a bilang dagiti kaso. Mabalin laeng a mangawat kadagiti bassit a panagbaliw.",
+        "5": "Maibusorna ti reporma iti bail, suportaranna ti panangnayon iti pannakabalud sakbay ti pannakaukom, ken kadawyan a kiddawenna ti cash bail."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Diversion ken dagiti sabali a wagas a saan a pannakabalud",
+      "question": "Kasano a nalawa ti panangusar ti kandidato wenno opisina iti programa ti diversion imbes a panagdemanda wenno pannakabalud?",
+      "anchors": {
+        "1": "Isu ti kadawyan a wagas ti diversion para kadagiti nalawa a kategoria dagiti kaso, agraman dagiti dadduma a naruay a krimen, ken suportaranna ti panangpalawa iti dayta.",
+        "2": "Suportaranna ti panangpalawa iti diversion a lab-awan dagiti umuna a nagbasol ken basbassit a kaso agingga kadagiti napili a naruay a krimen, a kategoria ti mangikeddeng iti kuwalipikasion.",
+        "3": "Suportaranna ti agdama a diversion para kadagiti umuna a nagbasol ken basbassit a kaso, a addaan kadagiti kondision.",
+        "4": "Suportaranna ti diversion para laeng iti bassit a bilang dagiti umuna a nagbasol ken basbassit a kaso ken kayatna ti nasikkil a kuwalipikasion wenno kondision.",
+        "5": "Suportaranna ti panangbassit wenno panangpatingga kadagiti programa ti diversion ken pagpatpategna ti panagdemanda."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Panagdemanda kadagiti basbassit a krimen",
+      "question": "Kasano nga aywanan ti kandidato wenno opisina dagiti basbassit a krimen ken dagiti krimen maipapan iti kappia ti publiko?",
+      "anchors": {
+        "1": "Naipablaak ti listaan dagiti krimen a kadawyan a saan nga idemanda ti opisina (kas iti simple a panagtengngel iti droga wenno saan a panagbayad iti pamasahe), wenno umasping a palisi.",
+        "2": "Saan nga idemanda wenno ibaw-ing dagiti dadduma a kategoria dagiti basbassit a krimen segun iti palisi, ngem awan ti nalawa a listaan dagiti saan a maidemanda.",
+        "3": "Idemandana dagiti basbassit a krimen, ngem kadawyan a pabassiten ti kargo wenno ited ti tiket. Mangikeddeng segun iti tunggal kaso.",
+        "4": "Idemandana ti kaaduan a basbassit a krimen segun iti kargo ken kayatna ti nasapsapa a panangipatungpal kadagiti napili a krimen, kas iti panagtakaw iti tiendaan.",
+        "5": "Mamatalged nga idemandana dagiti amin a basbassit a krimen ken krimen maipapan iti kappia ti publiko, agraman ti panagtakaw iti tiendaan, ken mangpatingga kadagiti palisi a saan nga agdemanda."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Panangnayon iti sentensia ken kasapulan a kaababaan a sentensia",
+      "question": "Kasano nga usaren ti kandidato wenno opisina dagiti panangnayon iti sentensia, kasapulan a kaababaan a sentensia, ken three-strikes a kargo?",
+      "anchors": {
+        "1": "Ibabawalna wenno nasikkil a limitaranna ti panangusar iti panangnayon iti sentensia, kasapulan a kaababaan a sentensia, ken three-strikes a kargo.",
+        "2": "Limitaranna dagiti panangnayon iti naipalawag a bunggoy dagiti naruay a kaso ken kiddawenna ti pammalubos ti supervisor wenno umasping a panangsukimat.",
+        "3": "Piliennan ti panangusar kadagiti panangnayon, iti naruay a nauyong a kaso laeng.",
+        "4": "Usarenna dagiti panangnayon iti kaaduan a kaso a mayanatup, ngem saanna a kiddawen dagiti baro a kasapulan a kaababaan a sentensia.",
+        "5": "Mamatalged nga usarenna dagiti amin a magun-od a panangnayon ken suportaranna dagiti nabayag a sentensia wenno baro a kasapulan a kaababaan a sentensia."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Panangiyalis kadagiti minor iti korte dagiti nataengan",
+      "question": "Kaano a kiddawen ti kandidato wenno opisina ti panangiyalis kadagiti minor iti korte dagiti nataengan?",
+      "anchors": {
+        "1": "Mamatalged a saanna nga iyalis dagiti minor iti korte dagiti nataengan.",
+        "2": "Kiddawenna laeng ti panangiyalis iti nainget a kaso babaen ti nailet a naisurat a pagbatayan, nga addaan iti naibaga a pammati a maibusor iti dayta.",
+        "3": "Kiddawenna laeng ti panangiyalis kadagiti individual a kaso a mainaig kadagiti kaaduan a naruay a nauyong a krimen.",
+        "4": "Kiddawenna ti panangiyalis iti nalawlawa a kaso ken suportaranna a mapagtalinaed dagiti agdama a linteg ti panangiyalis.",
+        "5": "Suportaranna ti panangpalawa iti panangiyalis iti korte dagiti nataengan wenno ti panangkiddaw kadagiti nasarut a dusa para kadagiti minor."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Dusa a patay",
+      "question": "Iti estado nga ipalubos ti linteg ti dusa a patay, kaano a kiddawen ti kandidato wenno opisina dayta?",
+      "anchors": {
+        "1": "Mamatalged a saanna a kiddawen ti dusa a patay.",
+        "2": "Kiddawenna laeng iti naisangsangayan a kaso, babaen ti naibaga a palisi a mangpabassit iti posibilidad ti kiddaw.",
+        "3": "Kiddawenna laeng iti bassit a bilang dagiti naisangsangayan a kaso.",
+        "4": "Pagpanunotenna a kiddawen iti kaaduan a kaso a mangtungpal kadagiti pagbatayan ti linteg, kalpasan ti panangsukimat iti kaso.",
+        "5": "Kiddawenna iti tunggal panagpalubos ti linteg."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Pananagutan para iti saan a umno nga aramid ti pulis",
+      "question": "Kasano ti pannakaipatpateg ti kandidato wenno opisina iti panangsukimat ken panagdemanda iti saan a umno nga aramid ti pulis? (1 = basbassit a pannakaipatpateg, 5 = dakdakkel a pannakaipatpateg)",
+      "anchors": {
+        "1": "Agsalalay kadagiti uneg a pamay-an ti pulis ken maibusorna ti independiente a panangsukimat.",
+        "2": "Sukimatenna dagiti kaso a naipatulod dagiti pulis wenno dagiti ahensia a mangsarsaruno, nga awan ti bukod nga independiente a pamay-an ti opisina.",
+        "3": "Ibagana a idemanda ti opisina dagiti saan a umno nga aramid segun iti linteg, nga awan ti naisangsangayan a wagas.",
+        "4": "Mangibaga iti uray maysa laeng a naisangsangayan a wagas, kas iti independiente a pamay-an ti panangsukimat wenno ti panangipakaammo kadagiti opisial a addaan kadagiti nabirukan maipapan iti credibility, nga awan ti naan-anay a programa.",
+        "5": "Addaan iti naisangsangayan a pammatalged wenno aramid: independiente a yunit ti panagsukisok, publiko a listaan ti Brady, ken naipablaak a data maipapan kadagiti mainaig a kaso."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Panagdemanda kadagiti krimen gapu iti gura",
+      "question": "Kasano ti pannakaipatpateg ti kandidato wenno opisina iti panagdemanda kadagiti krimen gapu iti gura? (1 = basbassit a pannakaipatpateg, 5 = dakdakkel a pannakaipatpateg)",
+      "anchors": {
+        "1": "Ibagana a nainayon laeng koma ti panangusar kadagiti kargo wenno panangnayon maipapan kadagiti krimen gapu iti gura.",
+        "2": "Ipakitana ti panagduadua kadagiti kargo maipapan kadagiti krimen gapu iti gura, ngem usarenna dagita iti nalawag a kaso.",
+        "3": "Ibagana iti gagangay a pagsasao nga idemanda ti opisina dagiti krimen gapu iti gura.",
+        "4": "Mangibaga iti uray maysa laeng a naisangsangayan a wagas, kas iti naituding a piskal wenno serbisio ti pagsasao para kadagiti biktima.",
+        "5": "Addaan iti naisangsangayan a pammatalged wenno aramid: naituding a yunit wenno piskal, serbisio ti pagsasao para kadagiti biktima, naipablaak a data ti kaso, ken panagtulong iti komunidad."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Dagiti kita ti ebidensia: ti A ket ti rekord iti ruangan ken naisurat a palisi ti opisina; ti B ket ti plataporma ti kampanya wenno kuestionario a napirmaan ti kandidato; ti C ket diretso a sinao manipud iti debate wenno interbiu; ti D ket ladawan manipud iti maikatlo a paset. Maipatpateg ti A ken B, sumaruno ti C, ken ti D ket pangrugian laeng ken saan a pulos a mausar para iti iskor.",
+    "Maiskorian laeng ti maysa a dimension no adda uray maysa laeng nga ebidensia a kita A wenno B, wenno dua nga ebidensia a kita C manipud iti nadumaduma a gubuayan. No saan, awan ti iskor ti dimension.",
+    "Maipakita laeng ti naitipon nga indeks no naiskorian ti tallo wenno ad-adu pay a naitipon a dimension. No saan, maipadamag a saan a umdas ti impormasion.",
+    "Maipatpateg ti ebidensia iti napalabas nga uppat a tawen. No agsusuon ti rekord ti agdama nga opisial ken dagiti sao iti kampanya, ad-adu ti pateg ti rekord ken naisurat iti rason ti panagsusuon.",
+    "Ti isu met laeng a bunggoy dagiti kita ti gubuayan ti sapulen para iti tunggal kandidato iti maysa nga eleksion: website ti kampanya, agdama a website ti opisina, kuestionario dagiti kandidato manipud kadagiti kangrunaan a lokal a pagiwarnak, kuestionario ti kandidato iti Ballotpedia, ken rekord dagiti publiko a debate. Mapagtalinaed ti rekord ti panagsapul tapno maidilig ti sakop.",
+    "Ti tunggal sinipi ket saan a nasursurok iti 25 a sao ken masapul a agpada sao-por-sao iti panid ti gubuayan. Ti proseso ti panagpabaro ket mangala manen iti dayta a panid tapno masingkedan.",
+    "Ti awan ti ebidensia ket saan a mangipasimudaag iti aniaman nga iskor. No awan ti ebidensia, awan ti iskor."
+  ],
+  "composite_rule": "Ti naitipon nga indeks ket ti aritmetiko a pagtengnga dagiti naiskorian a naitipon a dimension, naiturong iti maysa a desimal, ken maipakita a kadua dagiti kababaan ken kangatuan nga iskor ti dimension ken ti bilang dagiti naiskorian a dimension. Dagiti dua a dimension a naiyanatup a naipakita ket naiyaabay a naipakita ken saan a paset ti naitipon nga indeks.",
+  "confidence_rules": {
+    "high": "Tunggal maysa kadagiti uppat wenno ad-adu pay a naitipon a dimension ket addaan iti ebidensia a kita A wenno B, ken agpada dagiti ebidensia.",
+    "medium": "Naabot ti pagbatayan ti panagiskor, ngem dadduma a dimension ket agsalalay laeng iti ebidensia a kita C, wenno adda naidokumento a panagsusuon.",
+    "low": "Nakaabot laeng iti pagbatayan, wenno nagduma iti nasursurok a maysa a punto ti dua nga independiente a panagiskor iti aniaman a dimension."
+  }
+}

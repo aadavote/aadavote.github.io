@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-fort-bend",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "tx-const-5"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "fb-p26"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "fb-p26",
+        "fb-g26"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "tx-elec-162"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Brian M. Middleton",
+      "src": [
+        "fb-da",
+        "fb-g26"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2030,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "tx-fort-bend-2030-primary-rep",
+        "type": "primary",
+        "party": "REP",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "tx-fort-bend-2030-primary-dem",
+        "type": "primary",
+        "party": "DEM",
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "tx-fort-bend-2030-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-fort-bend-2026-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2026-03-03",
+            "src": [
+              "fb-res"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Shawn McDonald",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 32088,
+                "src": [
+                  "fb-p26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Mark Rubal",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 10749,
+                "src": [
+                  "fb-p26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 42837,
+            "src": [
+              "fb-p26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-fort-bend-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-03-03",
+            "src": [
+              "fb-res"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Brian M. Middleton",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 61771,
+                "src": [
+                  "fb-p26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 61771,
+            "src": [
+              "fb-p26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-fort-bend-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "fb-res"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Brian M. Middleton",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 192670,
+                "src": [
+                  "fb-g26"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Shawn McDonald",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 127964,
+                "src": [
+                  "fb-g26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 320634,
+            "src": [
+              "fb-g26"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 336301,
+            "src": [
+              "fb-recon-g26"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 588503,
+            "src": [
+              "fb-recon-g26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fb-res",
+      "url": "https://www.fortbendcountytx.gov/government/departments/elections-voter-registration/2026-election-results",
+      "title": "2026 Election Results",
+      "publisher": "Fort Bend County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fb-g26",
+      "url": "https://results.enr.clarityelections.com/TX/Fort_Bend/127480/",
+      "title": "November 3, 2026 General Election, Official Results",
+      "publisher": "Fort Bend County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fb-p26",
+      "url": "https://results.enr.clarityelections.com/TX/Fort_Bend/125940/",
+      "title": "March 3, 2026 Joint Primary Election, Official Results",
+      "publisher": "Fort Bend County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fb-da",
+      "url": "https://www.fortbendcountytx.gov/government/departments/district-attorney",
+      "title": "District Attorney",
+      "publisher": "Fort Bend County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fb-recon-g26",
+      "url": "https://www.fortbendcountytx.gov/sites/default/files/document-central/document-central/elections-documents/elections-results/2026/Election-Reconciliation---Official-Totals_2.pdf",
+      "title": "Election Reconciliation - Official Totals, November 3 2026 General (Texas SOS form 12-2)",
+      "publisher": "Fort Bend County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-const-5",
+      "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm",
+      "title": "Texas Constitution, Article 5, Section 21 (County Attorneys; District Attorneys)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-162",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.162.htm",
+      "title": "Texas Election Code, Chapter 162, Section 162.003 (Affiliation by voting in primary)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-kings",
+  "election_office": {
+    "name_en": "Board of Elections in the City of New York",
+    "url": {
+      "v": "https://vote.nyc/",
+      "src": [
+        "nyc-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "1-866-868-3692",
+      "src": [
+        "nyc-contact"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://vote.nyc/page/register-vote",
+      "src": [
+        "nyc-register"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://voterlookup.elections.ny.gov/",
+      "src": [
+        "nys-lookup"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://findmypollsite.vote.nyc/",
+      "src": [
+        "nyc-poll"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://vote.nyc/RequestBallot",
+      "src": [
+        "nyc-mail"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://elections.ny.gov/early-voting",
+      "src": [
+        "nys-ev"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://vote.nyc/page/election-results-summary-2025",
+      "src": [
+        "nyc-res"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "nyc-mail"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "nyc-ar25"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "nyc-poll"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "nyc-register"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "nyc-id"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "zh"
+    ],
+    "src": [
+      "fr-203-2021"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "nyc-contact",
+      "url": "https://vote.nyc/page/contact-us",
+      "title": "Contact Us",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-home",
+      "url": "https://vote.nyc/",
+      "title": "NYC Board of Elections",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-register",
+      "url": "https://vote.nyc/page/register-vote",
+      "title": "Register to Vote",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-lookup",
+      "url": "https://voterlookup.elections.ny.gov/",
+      "title": "Voter Lookup",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-poll",
+      "url": "https://findmypollsite.vote.nyc/",
+      "title": "Find My Poll Site",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-mail",
+      "url": "https://vote.nyc/RequestBallot",
+      "title": "Request an Early Mail or Absentee Ballot",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-res",
+      "url": "https://vote.nyc/page/election-results-summary-2025",
+      "title": "Election Results Summary 2025",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-id",
+      "url": "https://vote.nyc/page/voter-id",
+      "title": "Voter ID",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nyc-ar25",
+      "url": "https://vote.nyc/sites/default/files/pdf/annualreports/BOE_Annual_Report_2025.pdf",
+      "title": "Annual Report 2025",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-ev",
+      "url": "https://elections.ny.gov/early-voting",
+      "title": "Early Voting",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-203-2021",
+      "url": "https://www.federalregister.gov/documents/2021/12/08/2021-26547/voting-rights-act-amendments-of-2006-determinations-under-section-203",
+      "title": "Voting Rights Act Amendments of 2006, Determinations Under Section 203 (86 FR 69611)",
+      "publisher": "U.S. Census Bureau (Federal Register)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

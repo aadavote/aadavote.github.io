@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "hi-kauai",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "other",
+      "src": [
+        "hi-manual-2024"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "hi-manual-2026"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Rebecca V. Like",
+      "src": [
+        "hi-oe-elected"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "hi-2024p-cok"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "hi-oe-elected",
+        "hi-oe-cok-pa"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "hi-kauai-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "hi-kauai-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "hi-kauai-2024-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2024-08-10",
+            "src": [
+              "hi-2024p-cok"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rebecca V. Like",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 7611,
+                "src": [
+                  "hi-2024p-cok"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 14721,
+            "src": [
+              "hi-2024p-cok"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 46980,
+            "src": [
+              "hi-2024p-cok"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "special",
+      "contests": [
+        {
+          "contest_id": "hi-kauai-2022-special",
+          "type": "special",
+          "party": null,
+          "date": {
+            "v": "2022-02-26",
+            "src": [
+              "hpr-kauai-2022"
+            ],
+            "status": "secondary"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rebecca V. Like",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            },
+            {
+              "name": "Shaylene Iseri",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "registered_voters": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2021,
+      "kind": "special",
+      "contests": [
+        {
+          "contest_id": "hi-kauai-2021-special",
+          "type": "special",
+          "party": null,
+          "date": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Rebecca V. Like",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            },
+            {
+              "name": "Shaylene Iseri",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": null,
+                "src": [],
+                "status": "unverified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "registered_voters": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hi-2024p-cok",
+      "url": "https://files.hawaii.gov/elections/files/results/2024/Primary/cok.pdf",
+      "title": "Primary Election 2024, County of Kauai: Summary Report (Final)",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2024",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2024-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2024 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-manual-2026",
+      "url": "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf",
+      "title": "Candidate's Manual, 2026 Elections",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-cok-pa",
+      "url": "https://elections.hawaii.gov/cok-prosecuting-attorney/",
+      "title": "Prosecuting Attorney (County of Kauai)",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-oe-elected",
+      "url": "https://elections.hawaii.gov/resources/elected-officials/",
+      "title": "Elected Officials",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hpr-kauai-2022",
+      "url": "https://www.hawaiipublicradio.org/local-news/2022-02-14/rebecca-like-shaylene-iseri-general-election-kauai-prosecuting-attorney",
+      "title": "Kauai prosecuting attorney special general election",
+      "publisher": "Hawaii Public Radio",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

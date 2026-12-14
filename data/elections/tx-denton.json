@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-denton",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "tx-const-5"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "tx-elec-172"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "tx-elec-172"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "tx-elec-162"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Paul Johnson",
+      "src": [
+        "den-dir"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-denton-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "den-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Paul Johnson",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 217473,
+                "src": [
+                  "den-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 217473,
+            "src": [
+              "den-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-denton-2022-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2022-03-01",
+            "src": [
+              "den-enr-list"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Paul Johnson",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 46057,
+                "src": [
+                  "den-es-6068"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-denton-2018-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2018-03-06",
+            "src": [
+              "den-enr-list"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Paul Johnson",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 26775,
+                "src": [
+                  "den-es-6068"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Brent Bowen",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 14500,
+                "src": [
+                  "den-es-6746"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-denton-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "den-enr-list"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Paul Johnson",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 184319,
+                "src": [
+                  "den-es-6068"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tx-const-5",
+      "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm",
+      "title": "Texas Constitution, Article 5, Section 21 (County Attorneys; District Attorneys)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-172",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.172.htm",
+      "title": "Texas Election Code, Chapter 172, Section 172.001 (Nominating by primary election required)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-162",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.162.htm",
+      "title": "Texas Election Code, Chapter 162, Section 162.003 (Affiliation by voting in primary)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "den-2026g",
+      "url": "https://results.enr.clarityelections.com/TX/Denton/127398/web.345435/#/summary",
+      "title": "Denton County 2026 General Election: Official Results (Clarity results page, last updated 12/7/2026)",
+      "publisher": "Denton County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "den-enr-list",
+      "url": "https://results.enr.clarityelections.com/TX/Denton/",
+      "title": "Denton County Election Night Reporting: election list",
+      "publisher": "Denton County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "den-es-6068",
+      "url": "https://electionstats.votedenton.gov/candidate/6068",
+      "title": "Paul Johnson: Candidate Election History (Denton County Elections Database)",
+      "publisher": "Denton County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "den-es-6746",
+      "url": "https://electionstats.votedenton.gov/candidate/6746",
+      "title": "Brent Bowen: Candidate Election History (Denton County Elections Database)",
+      "publisher": "Denton County Elections Administration",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "den-dir",
+      "url": "https://www.dentoncounty.gov/directory.aspx?eid=45",
+      "title": "Staff Directory: Paul Johnson, Criminal District Attorney",
+      "publisher": "Denton County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

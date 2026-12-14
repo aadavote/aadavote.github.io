@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-mateo",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Stephen M. Wagstaffe",
+      "src": [
+        "smc-da-profile"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "smc-2022p"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-ab759",
+        "smc-2026p"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-san-mateo-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-san-mateo-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-mateo-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "smc-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Stephen M. Wagstaffe",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 118491,
+                "src": [
+                  "smc-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 166391,
+            "src": [
+              "smc-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 433539,
+            "src": [
+              "smc-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-mateo-2018-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2018-06-05",
+            "src": [
+              "smc-2018p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Stephen M. Wagstaffe",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 120939,
+                "src": [
+                  "smc-2018p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 172168,
+            "src": [
+              "sos-sov-2018p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 388456,
+            "src": [
+              "sos-sov-2018p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2014,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-mateo-2014-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2014-06-03",
+            "src": [
+              "smc-2014p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Stephen M. Wagstaffe",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 70778,
+                "src": [
+                  "smc-2014p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 97447,
+            "src": [
+              "sos-sov-2014p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 354994,
+            "src": [
+              "sos-sov-2014p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-ab759",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB759",
+      "title": "AB-759 Elections: county officers (Elections Code section 1300)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-2014p",
+      "url": "https://smcacre.gov/elections/june-3-2014-election-results",
+      "title": "June 3, 2014 Election Results",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-2018p",
+      "url": "https://smcacre.gov/elections/june-5-2018-election-results",
+      "title": "June 5, 2018 Election Results",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-2022p",
+      "url": "https://smcacre.gov/system/files/2022-07/43_ElectionSummaryReport_FINAL.pdf",
+      "title": "June 7, 2022 Statewide Primary Election: Election Summary Report (Final)",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-2026p",
+      "url": "https://smcacre.gov/system/files/2026-06/51_ElectionSummaryReportFINAL.pdf",
+      "title": "June 2, 2026 Statewide Primary Election: Election Summary Report (Final)",
+      "publisher": "San Mateo County Assessor-County Clerk-Recorder & Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "smc-da-profile",
+      "url": "https://www.smcgov.org/da/profile/stephen-m-wagstaffe",
+      "title": "Stephen M. Wagstaffe, District Attorney",
+      "publisher": "County of San Mateo",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sos-sov-2014p",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2014-primary/pdf/2014-complete-sov.pdf",
+      "title": "Statement of Vote, June 3, 2014 Statewide Direct Primary Election: Voter Participation Statistics by County",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sos-sov-2018p",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2018-primary/sov/03-voter-participation-stats-by-county.pdf",
+      "title": "Statement of Vote, June 5, 2018 Statewide Direct Primary Election: Voter Participation Statistics by County",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

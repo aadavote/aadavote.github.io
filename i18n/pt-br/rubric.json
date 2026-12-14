@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Abordagem mais branda",
+    "label_max": "Abordagem mais rigorosa"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Menos ênfase",
+    "label_max": "Mais ênfase"
+  },
+  "note": "O índice descreve posições e registros documentados. Um valor mais alto ou mais baixo não é melhor nem pior.",
+  "evidence_types": {
+    "A": "Histórico no cargo e política escrita do escritório",
+    "B": "Plataforma de campanha, ou questionário assinado pelo candidato",
+    "C": "Citação direta de um debate ou entrevista",
+    "D": "Descrição de terceiros (apenas como contexto, não usada nas pontuações)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Liberdade antes do julgamento e fiança em dinheiro",
+      "question": "Quando o candidato ou o escritório pede fiança em dinheiro ou prisão preventiva?",
+      "anchors": {
+        "1": "Apoia o fim da fiança em dinheiro, ou a política do escritório orienta os promotores a não pedir fiança em dinheiro na maioria das acusações.",
+        "2": "Apoia limites amplos à fiança em dinheiro, como não pedi-la na maioria dos delitos leves e em muitos crimes graves não violentos, mantendo-a disponível para outras acusações.",
+        "3": "Mantém a fiança em dinheiro como opção e apoia mudanças limitadas para casos de menor gravidade e não violentos. Decide caso a caso.",
+        "4": "Pede fiança em dinheiro na maioria dos casos acima do nível mais baixo e apoia pedidos de prisão para um conjunto mais amplo de acusações. Aberto apenas a mudanças pequenas.",
+        "5": "Opõe-se à reforma da fiança, apoia a ampliação da prisão preventiva e pede fiança em dinheiro como prática rotineira."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Desvio e alternativas ao encarceramento",
+      "question": "Com que amplitude o candidato ou o escritório usa programas de desvio em vez de acusação ou encarceramento?",
+      "anchors": {
+        "1": "Trata o desvio como padrão para categorias amplas de casos, incluindo alguns crimes graves, e apoia sua ampliação.",
+        "2": "Apoia estender o desvio além dos casos de primeira infração e de menor gravidade para crimes graves selecionados, com a elegibilidade definida por categoria.",
+        "3": "Apoia o desvio existente para casos de primeira infração e de menor gravidade, com condições.",
+        "4": "Apoia o desvio apenas para um conjunto restrito de casos de primeira infração e de menor gravidade e prefere elegibilidade ou condições mais rígidas.",
+        "5": "Apoia a redução ou o fim dos programas de desvio e enfatiza a acusação."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Acusação de infrações de menor gravidade",
+      "question": "Como o candidato ou o escritório trata as infrações de menor gravidade e contra a ordem pública?",
+      "anchors": {
+        "1": "Tem uma lista publicada de infrações que o escritório em geral se recusa a processar (por exemplo, posse simples de drogas ou evasão de tarifa), ou uma política semelhante.",
+        "2": "Deixa de processar ou desvia algumas categorias de infrações de menor gravidade por política, sem uma lista ampla de não acusação.",
+        "3": "Processa infrações de menor gravidade, mas tende a reduzir as acusações ou aplicar multas. Decide caso a caso.",
+        "4": "Processa a maioria das infrações de menor gravidade conforme a acusação e prefere uma fiscalização mais firme de infrações selecionadas, como o furto em lojas.",
+        "5": "Compromete-se a processar todas as infrações de menor gravidade e contra a ordem pública, incluindo o furto em lojas, e a acabar com as políticas de não acusação."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Agravantes da pena e penas mínimas obrigatórias",
+      "question": "Como o candidato ou o escritório usa agravantes da pena, penas mínimas obrigatórias e acusações de \"três infrações\" (three strikes)?",
+      "anchors": {
+        "1": "Proíbe ou limita rigorosamente o uso de agravantes da pena, penas mínimas obrigatórias e acusações de \"três infrações\" (three strikes).",
+        "2": "Limita os agravantes a um conjunto definido de casos graves e exige a aprovação de um supervisor ou uma revisão semelhante.",
+        "3": "Usa os agravantes de forma seletiva, apenas em casos graves de violência.",
+        "4": "Usa os agravantes na maioria dos casos em que se aplicam, sem buscar novas penas mínimas obrigatórias.",
+        "5": "Compromete-se a usar todos os agravantes disponíveis e apoia penas mais longas ou novas penas mínimas obrigatórias."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Transferência de menores para tribunal de adultos",
+      "question": "Quando o candidato ou o escritório busca transferir menores para tribunal de adultos?",
+      "anchors": {
+        "1": "Compromete-se a não transferir menores para tribunal de adultos.",
+        "2": "Buscaria a transferência apenas em casos raros, segundo um critério escrito restrito, com uma presunção declarada contra ela.",
+        "3": "Busca a transferência apenas em casos individuais que envolvem os crimes violentos mais graves.",
+        "4": "Busca a transferência em uma gama mais ampla de casos graves e apoia a manutenção das leis de transferência atuais.",
+        "5": "Apoia ampliar a transferência para tribunal de adultos ou buscar penas mais pesadas para menores."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Pena de morte",
+      "question": "Em um estado onde a pena de morte é legal, quando o candidato ou o escritório a pede?",
+      "anchors": {
+        "1": "Compromete-se a não pedir a pena de morte.",
+        "2": "Pediria apenas em casos excepcionais, segundo uma política declarada que torna um pedido improvável.",
+        "3": "Pediria apenas em um pequeno número de casos excepcionais.",
+        "4": "Consideraria pedir na maioria dos casos que atendam aos critérios legais, após a revisão do caso.",
+        "5": "Pediria sempre que a lei permitir."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Responsabilização por má conduta policial",
+      "question": "Que ênfase o candidato ou o escritório dá a investigar e processar a má conduta policial? (1 = menos ênfase, 5 = mais ênfase)",
+      "anchors": {
+        "1": "Apoia-se nos procedimentos internos da polícia e se opõe à revisão independente.",
+        "2": "Revisa casos encaminhados pela polícia ou por órgãos de fiscalização, sem um processo independente próprio do escritório.",
+        "3": "Declara que o escritório processará a má conduta conforme a lei, sem um mecanismo específico.",
+        "4": "Cita pelo menos um mecanismo específico, como um processo de revisão independente ou a divulgação de policiais com conclusões sobre sua credibilidade, sem um programa completo.",
+        "5": "Tem compromissos ou práticas específicos: uma unidade de investigação independente, uma lista Brady pública e dados publicados sobre os casos relacionados."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Acusação de crimes de ódio",
+      "question": "Que ênfase o candidato ou o escritório dá a processar crimes de ódio? (1 = menos ênfase, 5 = mais ênfase)",
+      "anchors": {
+        "1": "Declara que as acusações ou os agravantes por crime de ódio devem ser menos usados.",
+        "2": "Expressa reservas sobre as acusações por crime de ódio, mas as usaria em casos claros.",
+        "3": "Declara em termos gerais que o escritório processará crimes de ódio.",
+        "4": "Cita pelo menos uma medida específica, como um promotor designado ou serviços de idioma para as vítimas.",
+        "5": "Tem compromissos ou práticas específicos: uma unidade ou um promotor dedicados, serviços de idioma para as vítimas, dados de casos publicados e contato com a comunidade."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Tipos de evidência: A é o histórico no cargo e a política escrita do escritório; B é a plataforma de campanha ou um questionário assinado pelo candidato; C é uma citação direta de um debate ou entrevista; D é uma descrição de terceiros. A e B são preferidas, C vem em seguida, e D é apenas contexto e nunca é usada para uma pontuação.",
+    "Uma dimensão só é pontuada quando tem pelo menos um item do tipo A ou B, ou pelo menos dois itens do tipo C de fontes diferentes. Caso contrário, a dimensão fica sem pontuação.",
+    "O índice composto só é exibido quando pelo menos três dimensões compostas são pontuadas. Caso contrário, ele é informado como informações insuficientes.",
+    "Evidências dos últimos quatro anos são preferidas. Quando o histórico de um titular e as declarações de campanha entram em conflito, o histórico pesa mais e a justificativa registra o conflito.",
+    "O mesmo conjunto de tipos de fonte é pesquisado para todos os candidatos de uma eleição: site da campanha, site atual do escritório, questionários de candidatos dos principais jornais locais, questionários de candidatos da Ballotpedia e registros de debates públicos. O registro da pesquisa é mantido para que a cobertura possa ser comparada.",
+    "Cada citação tem no máximo 25 palavras e deve aparecer palavra por palavra na página de origem. O processo de atualização busca a página novamente para conferir.",
+    "A falta de evidências não implica nenhuma pontuação. Sem evidências, não há pontuação."
+  ],
+  "composite_rule": "O índice composto é a média aritmética das dimensões compostas pontuadas, arredondada para uma casa decimal, exibida com as pontuações mais baixa e mais alta das dimensões e o número de dimensões pontuadas. As duas dimensões independentes são exibidas separadamente e não fazem parte do índice composto.",
+  "confidence_rules": {
+    "high": "Pelo menos quatro dimensões compostas têm, cada uma, evidências do tipo A ou B, e as evidências são consistentes.",
+    "medium": "O limite de pontuação é atingido, mas algumas dimensões dependem apenas de evidências do tipo C, ou há um conflito documentado.",
+    "low": "O limite é atingido por pouco, ou duas rodadas de pontuação independentes diferem em mais de um ponto em alguma dimensão."
+  }
+}

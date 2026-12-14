@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "il-will",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "il-const-vi"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "James W. Glasgow",
+      "src": [
+        "wl-sao"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-will-2024-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2024-03-19",
+            "src": [
+              "wl24p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "James W. Glasgow",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 31054,
+                "src": [
+                  "wl24p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 31054,
+            "src": [
+              "wl24p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "il-will-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "wl24"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "James W. Glasgow",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 244633,
+                "src": [
+                  "wl24"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 244633,
+            "src": [
+              "wl24"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-will-2020-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2020-11-03",
+            "src": [
+              "wl20g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "James W. Glasgow",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 265676,
+                "src": [
+                  "wl20g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 265676,
+            "src": [
+              "wl20g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2016,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "il-will-2016-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2016-03-15",
+            "src": [
+              "wl16p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "James W. Glasgow",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 77531,
+                "src": [
+                  "wl16p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 77531,
+            "src": [
+              "wl16p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "il-will-2016-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2016-11-08",
+            "src": [
+              "wl16g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "James W. Glasgow",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 240362,
+                "src": [
+                  "wl16g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 240362,
+            "src": [
+              "wl16g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "il-const-vi",
+      "url": "https://lrb.ilga.gov/Commission/lrb/con6.htm",
+      "title": "Illinois Constitution, Article VI, Section 19",
+      "publisher": "Illinois General Assembly, Legislative Reference Bureau",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl-sao",
+      "url": "https://willcountysao.com/",
+      "title": "Will County State's Attorney's Office",
+      "publisher": "Will County State's Attorney",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl24",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2024GeneralElection/CanvassBook.pdf",
+      "title": "General Election November 5, 2024, Election Canvass",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl24p",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2024GeneralPrimary/DemCanvass.pdf",
+      "title": "March 19, 2024 General Primary Election: Democratic Canvass Book",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl20g",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/CanvassBooks/2020s/2020/November2020CanvassBook.pdf",
+      "title": "November 3, 2020 General Election: Canvass Book (certificate of canvass dated November 24, 2020)",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl16p",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/CanvassBooks/2010s/2016/March2016DemocraticCanvassBook.pdf",
+      "title": "March 15, 2016 General Primary Election: Democratic Canvass Book",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wl16g",
+      "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/CanvassBooks/2010s/2016/November2016CanvassBook.pdf",
+      "title": "November 8, 2016 General Election: Canvass Book",
+      "publisher": "Will County Clerk",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

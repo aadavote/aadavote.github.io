@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "md-frederick",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "md-const-v"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "md-primary"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "J. Charles Smith III",
+      "src": [
+        "md-fr"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-frederick-2026-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2026-06-23",
+            "src": [
+              "md-cal26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 13127,
+                "src": [
+                  "md11p26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 13127,
+            "src": [
+              "md11p26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-frederick-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "md-idx26"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 70820,
+                "src": [
+                  "md11g26"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 75747,
+            "src": [
+              "md11g26"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-frederick-2022-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2022-07-19",
+            "src": [
+              "md22i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 16838,
+                "src": [
+                  "md22p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 16838,
+            "src": [
+              "md22p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-frederick-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "md22i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 71936,
+                "src": [
+                  "md22g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 75256,
+            "src": [
+              "md22g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-frederick-2018-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2018-06-26",
+            "src": [
+              "md18i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 13443,
+                "src": [
+                  "md18p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 13443,
+            "src": [
+              "md18p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-frederick-2018-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2018-11-06",
+            "src": [
+              "md18i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 74596,
+                "src": [
+                  "md18g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2014,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "md-frederick-2014-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2014-06-24",
+            "src": [
+              "md14i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Teresa Rivera Bean",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 10418,
+                "src": [
+                  "md14p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 10418,
+            "src": [
+              "md14p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-frederick-2014-primary-rep",
+          "type": "primary",
+          "party": "REP",
+          "date": {
+            "v": "2014-06-24",
+            "src": [
+              "md14i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 15311,
+                "src": [
+                  "md14p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 15311,
+            "src": [
+              "md14p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "md-frederick-2014-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2014-11-04",
+            "src": [
+              "md14i"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Charlie Smith",
+              "party": "Republican",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 47918,
+                "src": [
+                  "md14g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Teresa Rivera Bean",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 28667,
+                "src": [
+                  "md14g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "md-const-v",
+      "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+      "title": "Maryland Constitution, Article V, Section 7",
+      "publisher": "Maryland State Archives",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-primary",
+      "url": "https://elections.maryland.gov/voting/primary.html",
+      "title": "Primary Elections",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-cal26",
+      "url": "https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf",
+      "title": "2026 Election Calendar",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-idx26",
+      "url": "https://elections.maryland.gov/elections/2026/index.html",
+      "title": "2026 Gubernatorial Election",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md11p26",
+      "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_11.html",
+      "title": "2026 Gubernatorial Primary Election results, Frederick County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md11g26",
+      "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_by_county_11.html",
+      "title": "2026 Gubernatorial General Election results, Frederick County",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-fr",
+      "url": "https://msa.maryland.gov/msa/mdmanual/36loc/fr/stattorneys/former/html/00list.html",
+      "title": "Frederick County, Maryland - State's Attorneys",
+      "publisher": "Maryland State Archives (Maryland Manual On-Line)",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md22g",
+      "url": "https://elections.maryland.gov/elections/archive/2022/general_results/gen_results_2022_by_county_11.html",
+      "title": "2022 Gubernatorial General Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md22p",
+      "url": "https://elections.maryland.gov/elections/archive/2022/primary_results/gen_results_2022_by_county_11.html",
+      "title": "2022 Gubernatorial Primary Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md22i",
+      "url": "https://elections.maryland.gov/elections/archive/2022/index.html",
+      "title": "2022 Election: calendar and archive index (primary moved to July 19, 2022)",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md18g",
+      "url": "https://elections.maryland.gov/elections/archive/2018/results/general/gen_results_2018_2_by_county_11-1.html",
+      "title": "2018 Gubernatorial General Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md18p",
+      "url": "https://elections.maryland.gov/elections/archive/2018/results/primary/gen_results_2018_1_by_county_110.html",
+      "title": "2018 Gubernatorial Primary Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md18i",
+      "url": "https://elections.maryland.gov/elections/archive/2018/index.html",
+      "title": "2018 Election: calendar and archive index",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md14g",
+      "url": "https://elections.maryland.gov/elections/archive/2014/results/general/gen_results_2014_2_by_county_110.html",
+      "title": "2014 Gubernatorial General Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md14p",
+      "url": "https://elections.maryland.gov/elections/archive/2014/results/primary/gen_results_2014_1_by_county_110.html",
+      "title": "2014 Gubernatorial Primary Election: Frederick County results, State's Attorney",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md14i",
+      "url": "https://elections.maryland.gov/elections/archive/2014/index.html",
+      "title": "2014 Election: calendar and archive index",
+      "publisher": "Maryland State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

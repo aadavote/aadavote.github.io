@@ -1,0 +1,65 @@
+name: Report a translation error
+description: A translated page says something different from the English version, or uses a wrong or unclear term.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the translations. Translations on this site are machine-generated and may contain errors.
+        Please do not include personal information (your address, phone number or voter registration details) in this report.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Español
+        - 简体中文
+        - 繁體中文
+        - 한국어
+        - 日本語
+        - Tiếng Việt
+        - Filipino
+        - Ilokano
+        - Hmoob
+        - ខ្មែរ
+        - ไทย
+        - हिन्दी
+        - বাংলা
+        - ਪੰਜਾਬੀ
+        - ગુજરાતી
+        - తెలుగు
+        - தமிழ்
+        - اردو
+        - العربية
+        - فارسی
+        - Português (Brasil)
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: Copy the address of the page from your browser.
+      placeholder: https://…/zh-hans/j/…/
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Text as it appears now
+      description: Copy the sentence or phrase that is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+      description: Your suggested wording, and a short note on why, if helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Official term (optional)
+      description: If an election office uses a specific term in this language, please give the term and a link to the official page.

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "states": {
+    "XX": {
+      "name_en": "Example State",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "closed",
+        "src": [
+          "s2"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": "presidential_years",
+      "state_election_office": {
+        "name_en": "Example Secretary of State",
+        "url": {
+          "v": "https://sos.example.org/elections",
+          "src": [
+            "s2"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://sos.example.org/register",
+          "src": [
+            "s2"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/state/law",
+          "title": "Example State election code",
+          "publisher": "Example Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        },
+        {
+          "id": "s2",
+          "url": "https://elections.example.org/state/sos",
+          "title": "Elections division",
+          "publisher": "Example Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    "XZ": {
+      "name_en": "Example Appointed State",
+      "elects_local_prosecutor": false,
+      "office_title_code": "other",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": "mixed",
+      "state_election_office": {
+        "name_en": "Example Appointed State Elections",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": []
+    }
+  }
+}

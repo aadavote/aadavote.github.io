@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Txoj kev uas mos dua",
+    "label_max": "Txoj kev uas hnyav dua"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min": "Hais tsawg dua",
+    "label_max": "Hais ntau dua"
+  },
+  "note": "Daim ntawv qhia no piav txog cov tswv yim thiab cov ntaub ntawv uas muaj pov thawj. Tus nqi siab dua los yog qis dua tsis yog zoo dua los yog phem dua.",
+  "evidence_types": {
+    "A": "Cov ntaub ntawv hauv kev ua haujlwm thiab cov cai sau cia ntawm lub chaw ua haujlwm",
+    "B": "Cov hom phiaj sib tw, los yog daim ntawv nug uas tus neeg sib tw kos npe",
+    "C": "Cov lus hais ncaj qha los ntawm kev sib cav los yog kev xam phaj",
+    "D": "Kev piav qhia los ntawm tus neeg thib peb (cov ntaub ntawv keeb kwm xwb, tsis siv rau qhab nia)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name": "Kev tso tawm ua ntej txiav txim thiab nyiaj ntsuab cog lus tso tawm",
+      "question": "Thaum twg tus neeg sib tw los yog lub chaw ua haujlwm thov nyiaj ntsuab cog lus tso tawm los yog kev kaw neeg ua ntej txiav txim?",
+      "anchors": {
+        "1": "Txhawb nqa kev tshem nyiaj ntsuab cog lus tso tawm, los yog txoj cai ntawm lub chaw ua haujlwm qhia cov kws lij choj foob neeg tsis thov nyiaj ntsuab cog lus tso tawm rau feem coob ntawm cov kev foob.",
+        "2": "Txhawb nqa kev txwv dav dav rau nyiaj ntsuab cog lus tso tawm, xws li tsis thov rau feem coob ntawm cov kev txhaum me thiab ntau yam kev txhaum loj uas tsis muaj kev ua phem, thaum tseem muaj rau lwm yam kev foob.",
+        "3": "Khaws nyiaj ntsuab cog lus tso tawm ua ib txoj kev xaiv thiab txhawb nqa kev hloov me me rau cov rooj plaub me uas tsis muaj kev ua phem. Txiav txim ib rooj ib rooj.",
+        "4": "Thov nyiaj ntsuab cog lus tso tawm hauv feem coob ntawm cov rooj plaub siab dua qib qis tshaj plaws thiab txhawb nqa kev thov kaw neeg rau ntau yam kev foob. Qhib rau kev hloov me me xwb.",
+        "5": "Tawm tsam kev hloov kho txoj cai cog lus tso tawm, txhawb nqa kev nthuav kev kaw neeg ua ntej txiav txim, thiab thov nyiaj ntsuab cog lus tso tawm ua ib qho kev coj ua tas li."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name": "Kev hloov txoj kev tsis foob thiab lwm txoj hauv kev uas tsis kaw neeg",
+      "question": "Tus neeg sib tw los yog lub chaw ua haujlwm siv cov kev pab cuam hloov txoj kev tsis foob es tsis foob los yog kaw neeg dav npaum li cas?",
+      "anchors": {
+        "1": "Suav tias kev hloov txoj kev tsis foob yog qhov pib rau ntau hom rooj plaub, suav nrog qee yam kev txhaum loj, thiab txhawb nqa kev nthuav ntxiv.",
+        "2": "Txhawb nqa kev nthuav kev hloov txoj kev tsis foob dhau ntawm cov neeg ua txhaum thawj zaug thiab cov rooj plaub me mus rau qee yam kev txhaum loj, thiab teev cai raws li hom.",
+        "3": "Txhawb nqa kev hloov txoj kev tsis foob uas twb muaj rau cov neeg ua txhaum thawj zaug thiab cov rooj plaub me, nrog cov xwm txheej.",
+        "4": "Txhawb nqa kev hloov txoj kev tsis foob rau ib pawg me me xwb ntawm cov rooj plaub me ntawm cov neeg ua txhaum thawj zaug, thiab nyiam kom txwv ntau dua cov cai los yog cov xwm txheej.",
+        "5": "Txhawb nqa kev txo los yog xaus cov kev pab cuam hloov txoj kev tsis foob thiab hais txog kev foob."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name": "Kev foob cov kev txhaum me me",
+      "question": "Tus neeg sib tw los yog lub chaw ua haujlwm tswj cov kev txhaum me thiab cov kev txhaum txog kev thaj yeeb nyab xeeb hauv zej zog li cas?",
+      "anchors": {
+        "1": "Muaj daim ntawv teev tshaj tawm txog cov kev txhaum uas lub chaw ua haujlwm feem ntau tsis foob (piv txwv li, muaj tshuaj yeeb me me, los yog caij tsheb tsis them nyiaj), los yog txoj cai zoo sib xws.",
+        "2": "Tsis foob los yog hloov txoj kev tsis foob rau qee hom kev txhaum me raws li txoj cai, tsis muaj daim ntawv teev tsis foob dav dav.",
+        "3": "Foob cov kev txhaum me tab sis nyiam txo cov kev foob los yog muab daim ntawv hu. Txiav txim ib rooj ib rooj.",
+        "4": "Foob feem coob ntawm cov kev txhaum me raws li qhov foob thiab nyiam siv txoj cai nruj dua rau qee yam kev txhaum, xws li nyiag khoom hauv khw.",
+        "5": "Cog lus tias yuav foob txhua yam kev txhaum me thiab kev txhaum txog kev thaj yeeb nyab xeeb hauv zej zog, suav nrog nyiag khoom hauv khw, thiab xaus cov cai tsis foob."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name": "Kev ntxiv txim thiab txim tsawg kawg nkaus uas yuav tsum muab",
+      "question": "Tus neeg sib tw los yog lub chaw ua haujlwm siv kev ntxiv txim, txim tsawg kawg nkaus uas yuav tsum muab thiab kev foob peb zaug li cas?",
+      "anchors": {
+        "1": "Txwv tsis pub los yog txwv nruj heev rau kev siv kev ntxiv txim, txim tsawg kawg nkaus uas yuav tsum muab thiab kev foob peb zaug.",
+        "2": "Txwv kev ntxiv txim rau ib pawg rooj plaub loj uas teev tseg thiab yuav tsum muaj tus saib xyuas pom zoo los yog kev tshuaj xyuas zoo sib xws.",
+        "3": "Siv kev ntxiv txim xaiv xaiv, tsuas yog hauv cov rooj plaub ua phem loj xwb.",
+        "4": "Siv kev ntxiv txim hauv feem coob ntawm cov rooj plaub uas siv tau, tsis nrhiav txim tsawg kawg nkaus tshiab uas yuav tsum muab.",
+        "5": "Cog lus tias yuav siv txhua yam kev ntxiv txim uas muaj thiab txhawb nqa kev txim ntev dua los yog txim tsawg kawg nkaus tshiab uas yuav tsum muab."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name": "Kev hloov cov menyuam yaus mus rau tsev hais plaub rau neeg laus",
+      "question": "Thaum twg tus neeg sib tw los yog lub chaw ua haujlwm nrhiav hloov cov menyuam yaus mus rau tsev hais plaub rau neeg laus?",
+      "anchors": {
+        "1": "Cog lus tias yuav tsis hloov cov menyuam yaus mus rau tsev hais plaub rau neeg laus.",
+        "2": "Yuav nrhiav hloov tsuas yog hauv cov rooj plaub tsawg heev raws li tus qauv sau cia nruj, nrog rau kev xav ua ntej tias tsis hloov.",
+        "3": "Nrhiav hloov tsuas yog hauv ib co rooj plaub uas muaj kev txhaum ua phem loj tshaj plaws.",
+        "4": "Nrhiav hloov hauv ntau hom rooj plaub loj dua thiab txhawb nqa kev khaws cov cai hloov uas muaj tam sim no.",
+        "5": "Txhawb nqa kev nthuav kev hloov mus rau tsev hais plaub rau neeg laus los yog nrhiav txim hnyav dua rau cov menyuam yaus."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name": "Txim tuag",
+      "question": "Hauv ib lub xeev uas txim tuag raug cai, thaum twg tus neeg sib tw los yog lub chaw ua haujlwm nrhiav txim no?",
+      "anchors": {
+        "1": "Cog lus tias yuav tsis nrhiav txim tuag.",
+        "2": "Yuav nrhiav tsuas yog hauv cov rooj plaub tshwj xeeb, raws li txoj cai uas teev tseg uas ua rau kev thov tsis tshua muaj.",
+        "3": "Yuav nrhiav tsuas yog hauv ib co rooj plaub tshwj xeeb tsawg heev.",
+        "4": "Yuav xav txog kev nrhiav hauv feem coob ntawm cov rooj plaub uas ua tau raws li cov qauv raws cai, tom qab tshuaj xyuas rooj plaub.",
+        "5": "Yuav nrhiav txhua zaus uas txoj cai pub."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Kev lav ris rau tub ceev xwm ua txhaum txoj cai",
+      "question": "Tus neeg sib tw los yog lub chaw ua haujlwm hais txog kev tshawb nrhiav thiab foob tub ceev xwm uas ua txhaum txoj cai npaum li cas? (1 = hais tsawg dua, 5 = hais ntau dua)",
+      "anchors": {
+        "1": "Vam khom cov kev ua hauv tub ceev xwm thiab tawm tsam kev tshuaj xyuas ywj pheej.",
+        "2": "Tshuaj xyuas cov rooj plaub uas tub ceev xwm los yog cov tuam haujlwm saib xyuas xa tuaj, tsis muaj txheej txheem ywj pheej ntawm lub chaw ua haujlwm tus kheej.",
+        "3": "Hais tias lub chaw ua haujlwm yuav foob tub ceev xwm uas ua txhaum raws li txoj cai, tsis muaj txoj kev tshwj xeeb.",
+        "4": "Hais txog tsawg kawg ib txoj kev tshwj xeeb, xws li txheej txheem tshuaj xyuas ywj pheej los yog kev qhia npe cov tub ceev xwm uas muaj kev tshawb pom txog kev ntseeg tau, tsis muaj kev pab cuam tiav.",
+        "5": "Muaj cov lus cog tseg los yog kev coj ua tshwj xeeb: ib pawg tshawb nrhiav ywj pheej, daim ntawv teev Brady rau pej xeem, thiab cov ntaub ntawv tshaj tawm txog cov rooj plaub cuam tshuam."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name": "Kev foob kev ua txhaum cai vim kev ntxub ntxaug",
+      "question": "Tus neeg sib tw los yog lub chaw ua haujlwm hais txog kev foob kev ua txhaum cai vim kev ntxub ntxaug npaum li cas? (1 = hais tsawg dua, 5 = hais ntau dua)",
+      "anchors": {
+        "1": "Hais tias yuav tsum siv kev foob los yog kev ntxiv txim rau kev ua txhaum cai vim kev ntxub ntxaug tsawg dua.",
+        "2": "Qhia kev txhawj xeeb txog kev foob kev ua txhaum cai vim kev ntxub ntxaug tab sis yuav siv hauv cov rooj plaub meej.",
+        "3": "Hais dav dav tias lub chaw ua haujlwm yuav foob kev ua txhaum cai vim kev ntxub ntxaug.",
+        "4": "Hais txog tsawg kawg ib qho kev ntsuas tshwj xeeb, xws li tus kws lij choj foob neeg uas tau muab tso rau los yog kev pab txog lus rau cov neeg raug kev txom nyem.",
+        "5": "Muaj cov lus cog tseg los yog kev coj ua tshwj xeeb: ib pawg los yog tus kws lij choj foob neeg tshwj xeeb, kev pab txog lus rau cov neeg raug kev txom nyem, cov ntaub ntawv rooj plaub tshaj tawm, thiab kev mus cuag zej zog."
+      }
+    }
+  ],
+  "evidence_rules": [
+    "Cov hom pov thawj: A yog cov ntaub ntawv hauv kev ua haujlwm thiab cov cai sau cia ntawm lub chaw ua haujlwm; B yog cov hom phiaj sib tw los yog daim ntawv nug uas tus neeg sib tw kos npe; C yog cov lus hais ncaj qha los ntawm kev sib cav los yog kev xam phaj; D yog kev piav qhia los ntawm tus neeg thib peb. Nyiam A thiab B ua ntej, tom qab ntawd C, thiab D yog cov ntaub ntawv keeb kwm xwb thiab tsis siv rau qhab nia.",
+    "Ib qhov ntsuas yuav muab qhab nia tsuas yog thaum nws muaj tsawg kawg ib yam pov thawj hom A los yog B, los yog tsawg kawg ob yam pov thawj hom C los ntawm cov chaw sib txawv. Yog tsis ua li ntawd, qhov ntsuas ntawd tsis muaj qhab nia.",
+    "Daim ntawv qhia ua ke qhia tsuas yog thaum muaj tsawg kawg peb qhov ntsuas ua ke tau muab qhab nia. Yog tsis ua li ntawd, yuav qhia tias cov ntaub ntawv tsis txaus.",
+    "Nyiam cov pov thawj ntawm plaub xyoo dhau los. Thaum tus tab tom ua haujlwm cov ntaub ntawv ua haujlwm thiab cov lus sib tw tsis sib haum, cov ntaub ntawv ua haujlwm hnyav dua thiab qhov laj thawj sau tseg txog qhov tsis sib haum.",
+    "Tshawb nrhiav tib pawg hom chaw los rau txhua tus neeg sib tw hauv kev xaiv tsa: lub vev xaib sib tw, lub vev xaib ntawm lub chaw ua haujlwm tam sim no, cov ntawv nug neeg sib tw los ntawm cov ntawv xov xwm loj hauv zos, cov ntawv nug neeg sib tw ntawm Ballotpedia, thiab cov ntaub ntawv sib cav rau pej xeem. Khaws cov ntaub ntawv tshawb nrhiav kom piv tau qhov uas suav nrog.",
+    "Txhua kab lus hais tsis pub tshaj 25 lo lus thiab yuav tsum tshwm sim lo lus rau lo lus ntawm nplooj ntawv qhov chaw los. Cov txheej txheem hloov tshiab rub nplooj ntawv ntawd dua los xyuas.",
+    "Tsis muaj pov thawj tsis txhais hais tias muaj qhab nia twg. Tsis muaj pov thawj yog tsis muaj qhab nia."
+  ],
+  "composite_rule": "Daim ntawv qhia ua ke yog qhov nruab nrab suav ntawm cov qhov ntsuas ua ke uas tau muab qhab nia, muab txiav rau ib tug lej tom qab qhov taw, qhia nrog cov qhab nia qhov ntsuas qis tshaj thiab siab tshaj thiab tus naj npawb ntawm cov qhov ntsuas uas tau muab qhab nia. Ob qhov ntsuas uas qhia cais yog qhia cais thiab tsis yog ib feem ntawm daim ntawv qhia ua ke.",
+  "confidence_rules": {
+    "high": "Tsawg kawg plaub qhov ntsuas ua ke txhua qhov muaj pov thawj hom A los yog B, thiab cov pov thawj sib haum.",
+    "medium": "Ncav cuag qhov ntsuas muab qhab nia, tab sis qee qhov ntsuas vam khom pov thawj hom C xwb, los yog muaj kev tsis sib haum uas tau sau tseg.",
+    "low": "Ncav cuag qhov ntsuas tsuas yog tsis ntev, los yog ob zaug muab qhab nia ywj pheej txawv tshaj 1 qhab nia ntawm ib qhov ntsuas twg."
+  }
+}

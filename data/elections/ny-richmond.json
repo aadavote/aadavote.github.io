@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-richmond",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "ny-926"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "r15pc"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "r15pc"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "closed",
+      "src": [
+        "ny-nassau-faq"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": "none",
+      "src": [
+        "ny-926",
+        "ny-const-13-13"
+      ],
+      "status": "verified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Michael E. McMahon",
+      "src": [
+        "r23g"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2016-01-01",
+      "src": [
+        "ny-926",
+        "r15g"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "r15g"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2027,
+      "src": [
+        "ny-926"
+      ],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ny-richmond-2027-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": "2027-06-22",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        },
+        "conditional": true
+      },
+      {
+        "contest_id": "ny-richmond-2027-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "key_dates": [
+      {
+        "id": "ny-richmond-2027-general-election_day",
+        "contest_id": "ny-richmond-2027-general",
+        "kind": "election_day",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-dl",
+            "nys-cf27"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-richmond-2027-general-registration_deadline",
+        "contest_id": "ny-richmond-2027-general",
+        "kind": "registration_deadline",
+        "date": {
+          "v": "2027-10-23",
+          "src": [
+            "nys-dl"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": "received_by",
+        "rev": 0
+      },
+      {
+        "id": "ny-richmond-2027-general-early_voting_start",
+        "contest_id": "ny-richmond-2027-general",
+        "kind": "early_voting_start",
+        "date": {
+          "v": "2027-10-23",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-richmond-2027-general-early_voting_end",
+        "contest_id": "ny-richmond-2027-general",
+        "kind": "early_voting_end",
+        "date": {
+          "v": "2027-10-31",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": null,
+        "rev": 0
+      },
+      {
+        "id": "ny-richmond-2027-general-mail_ballot_return_deadline",
+        "contest_id": "ny-richmond-2027-general",
+        "kind": "mail_ballot_return_deadline",
+        "date": {
+          "v": "2027-11-02",
+          "src": [
+            "nys-abs"
+          ],
+          "status": "verified"
+        },
+        "time_local": null,
+        "note_code": "postmarked_by",
+        "rev": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "cycle": 2023,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-richmond-2023-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2023-11-07",
+            "src": [
+              "r23g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Michael E. McMahon",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 20328,
+                "src": [
+                  "r23g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 21745,
+            "src": [
+              "r23g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 32903,
+            "src": [
+              "r23g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2019,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-richmond-2019-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2019-11-05",
+            "src": [
+              "r19g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Michael E. McMahon",
+              "party": "Democratic / Independence",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 41972,
+                "src": [
+                  "r19g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 42810,
+            "src": [
+              "r19g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 58475,
+            "src": [
+              "r19g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2015,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ny-richmond-2015-primary-con",
+          "type": "primary",
+          "party": "CON",
+          "date": {
+            "v": "2015-09-10",
+            "src": [
+              "r15pc"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Joan Illuzzi (write-in)",
+              "party": "Conservative",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 530,
+                "src": [
+                  "r15pc"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Michael E. McMahon",
+              "party": "Conservative",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 430,
+                "src": [
+                  "r15pc"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 965,
+            "src": [
+              "r15pc"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 971,
+            "src": [
+              "r15pc"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ny-richmond-2015-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2015-11-03",
+            "src": [
+              "r15g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Michael E. McMahon",
+              "party": "Democratic / Independence",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 22947,
+                "src": [
+                  "r15g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Joan Illuzzi",
+              "party": "Republican / Conservative / Reform",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 18877,
+                "src": [
+                  "r15g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 41907,
+            "src": [
+              "r15g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 41992,
+            "src": [
+              "r15g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ny-926",
+      "url": "https://www.nysenate.gov/legislation/laws/CNT/926",
+      "title": "New York County Law § 926",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-nassau-faq",
+      "url": "https://www.nassaucountyny.gov/FAQ.aspx?QID=97",
+      "title": "Board of Elections FAQ: What is a primary?",
+      "publisher": "Nassau County Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "r23g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20231107General%20Election/00501200014Richmond%20District%20Attorney%20Richmond%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Richmond), November 7, 2023",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "r19g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2019/20191105General%20Election/00501900014Richmond%20District%20Attorney%20Richmond%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Richmond), November 5, 2019",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "r15pc",
+      "url": "https://vote.nyc/sites/default/files/downloads/csv/election_results/2015/20150910Primary%20Election/03501900014Richmond%20Conservative%20District%20Attorney%20Richmond%20Recap.csv",
+      "title": "Certified results: Conservative Primary, District Attorney (Richmond), September 10, 2015",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "r15g",
+      "url": "https://vote.nyc/sites/default/files/downloads/csv/election_results/2015/20151103General%20Election/00501900014Richmond%20District%20Attorney%20Richmond%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Richmond), November 3, 2015",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-dl",
+      "url": "https://elections.ny.gov/registration-and-voting-deadlines",
+      "title": "Registration Deadlines",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-abs",
+      "url": "https://elections.ny.gov/request-ballot",
+      "title": "Request a Ballot: Voting by Early Mail Ballot or Absentee Ballot",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nys-cf27",
+      "url": "https://elections.ny.gov/2027-campaign-finance-filing-calendar",
+      "title": "2027 Filing Calendar, Campaign Financial Disclosure",
+      "publisher": "New York State Board of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-const-13-13",
+      "url": "https://www.nysenate.gov/legislation/laws/CNS/A13S13",
+      "title": "New York State Constitution, Article XIII, Section 13",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

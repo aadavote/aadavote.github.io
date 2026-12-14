@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "rubric_version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "label_min_en": "More lenient approach",
+    "label_max_en": "Stricter approach"
+  },
+  "standalone_scale": {
+    "min": 1,
+    "max": 5,
+    "label_min_en": "Less emphasis",
+    "label_max_en": "More emphasis"
+  },
+  "note_en": "The index describes documented positions and records. A higher or lower value is not better or worse.",
+  "evidence_types_en": {
+    "A": "Record in office and written office policy",
+    "B": "Campaign platform, or a questionnaire signed by the candidate",
+    "C": "Direct quotation from a debate or interview",
+    "D": "Description by a third party (background only, not used for scores)"
+  },
+  "dimensions": [
+    {
+      "code": "bail",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Pretrial release and cash bail",
+      "question_en": "When does the candidate or office request cash bail or pretrial detention?",
+      "anchors_en": {
+        "1": "Supports ending cash bail, or office policy directs prosecutors not to request cash bail for most charges.",
+        "2": "Supports broad limits on cash bail, such as not requesting it for most misdemeanors and many non-violent felonies, while keeping it available for other charges.",
+        "3": "Keeps cash bail as an option and supports limited changes for low-level, non-violent cases. Decides case by case.",
+        "4": "Requests cash bail in most cases above the lowest level and supports detention requests for a wider set of charges. Open only to minor changes.",
+        "5": "Opposes bail reform, supports expanding pretrial detention, and requests cash bail as a routine practice."
+      }
+    },
+    {
+      "code": "diversion",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Diversion and alternatives to incarceration",
+      "question_en": "How widely does the candidate or office use diversion programs instead of prosecution or incarceration?",
+      "anchors_en": {
+        "1": "Treats diversion as the default for broad categories of cases, including some felonies, and supports expanding it.",
+        "2": "Supports extending diversion beyond first-time and low-level cases to selected felonies, with eligibility set by category.",
+        "3": "Supports existing diversion for first-time and low-level cases, with conditions.",
+        "4": "Supports diversion only for a narrow set of first-time, low-level cases and favors tighter eligibility or conditions.",
+        "5": "Supports narrowing or ending diversion programs and emphasizes prosecution."
+      }
+    },
+    {
+      "code": "low_level",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Prosecution of low-level offenses",
+      "question_en": "How does the candidate or office handle low-level and public-order offenses?",
+      "anchors_en": {
+        "1": "Has a published list of offenses the office generally declines to prosecute (for example, simple drug possession or fare evasion), or a similar policy.",
+        "2": "Declines or diverts some categories of low-level offenses by policy, without a broad non-prosecution list.",
+        "3": "Prosecutes low-level offenses but tends toward reduced charges or citations. Decides case by case.",
+        "4": "Prosecutes most low-level offenses as charged and favors stronger enforcement of selected offenses, such as retail theft.",
+        "5": "Commits to prosecuting all low-level and public-order offenses, including retail theft, and to ending non-prosecution policies."
+      }
+    },
+    {
+      "code": "enhancements",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Sentencing enhancements and mandatory minimums",
+      "question_en": "How does the candidate or office use sentencing enhancements, mandatory minimum sentences and three-strikes charges?",
+      "anchors_en": {
+        "1": "Prohibits or strictly limits the use of sentencing enhancements, mandatory minimums and three-strikes charges.",
+        "2": "Limits enhancements to a defined set of serious cases and requires supervisor approval or a similar review.",
+        "3": "Uses enhancements selectively, only in serious violent cases.",
+        "4": "Uses enhancements in most cases where they apply, without seeking new mandatory minimums.",
+        "5": "Commits to using every available enhancement and supports longer sentences or new mandatory minimums."
+      }
+    },
+    {
+      "code": "juvenile",
+      "group": "composite",
+      "applies": "all",
+      "name_en": "Transfer of minors to adult court",
+      "question_en": "When does the candidate or office seek to transfer minors to adult court?",
+      "anchors_en": {
+        "1": "Commits to not transferring minors to adult court.",
+        "2": "Would seek transfer only in rare cases under a narrow written standard, with a stated presumption against it.",
+        "3": "Seeks transfer only in individual cases involving the most serious violent offenses.",
+        "4": "Seeks transfer in a broader range of serious cases and supports keeping current transfer laws.",
+        "5": "Supports expanding transfer to adult court or seeking heavier penalties for minors."
+      }
+    },
+    {
+      "code": "death_penalty",
+      "group": "composite",
+      "applies": "death_penalty_states",
+      "name_en": "Death penalty",
+      "question_en": "In a state where the death penalty is legal, when does the candidate or office seek it?",
+      "anchors_en": {
+        "1": "Commits to not seeking the death penalty.",
+        "2": "Would seek it only in exceptional cases, under a stated policy that makes a request unlikely.",
+        "3": "Would seek it only in a small number of exceptional cases.",
+        "4": "Would consider seeking it in most cases that meet the legal criteria, after case review.",
+        "5": "Would seek it whenever the law allows."
+      }
+    },
+    {
+      "code": "police_accountability",
+      "group": "standalone",
+      "applies": "all",
+      "name_en": "Accountability for police misconduct",
+      "question_en": "How much emphasis does the candidate or office place on investigating and prosecuting police misconduct? (1 = less emphasis, 5 = more emphasis)",
+      "anchors_en": {
+        "1": "Relies on internal police procedures and opposes independent review.",
+        "2": "Reviews cases referred by police or oversight bodies, without an independent process of the office's own.",
+        "3": "States that the office will prosecute misconduct under the law, without a specific mechanism.",
+        "4": "Names at least one specific mechanism, such as an independent review process or disclosure of officers with credibility findings, without a full program.",
+        "5": "Has specific commitments or practices: an independent investigation unit, a public Brady list, and published data on related cases."
+      }
+    },
+    {
+      "code": "hate_crimes",
+      "group": "standalone",
+      "applies": "all",
+      "name_en": "Prosecution of hate crimes",
+      "question_en": "How much emphasis does the candidate or office place on prosecuting hate crimes? (1 = less emphasis, 5 = more emphasis)",
+      "anchors_en": {
+        "1": "States that hate crime charges or enhancements should be used less.",
+        "2": "Expresses reservations about hate crime charges but would use them in clear cases.",
+        "3": "States in general terms that the office will prosecute hate crimes.",
+        "4": "Names at least one specific measure, such as a designated prosecutor or language services for victims.",
+        "5": "Has specific commitments or practices: a dedicated unit or prosecutor, language services for victims, published case data, and community outreach."
+      }
+    }
+  ],
+  "evidence_rules_en": [
+    "Evidence types: A is the record in office and written office policy; B is the campaign platform or a questionnaire signed by the candidate; C is a direct quotation from a debate or interview; D is a description by a third party. A and B are preferred, C comes next, and D is background only and is never used for a score.",
+    "A dimension is scored only when it has at least one item of type A or B, or at least two items of type C from different sources. Otherwise the dimension has no score.",
+    "The composite index is shown only when at least three composite dimensions are scored. Otherwise it is reported as insufficient information.",
+    "Evidence from the last four years is preferred. When an incumbent's record and campaign statements conflict, the record carries more weight and the rationale notes the conflict.",
+    "The same set of source types is searched for every candidate in an election: campaign website, current office website, candidate questionnaires from major local newspapers, Ballotpedia candidate questionnaires, and public debate records. The search record is kept so the coverage can be compared.",
+    "Each quotation is at most 25 words and must appear word for word on the source page. The update pipeline fetches the page again to check it.",
+    "Missing evidence does not imply any score. Without evidence there is no score."
+  ],
+  "composite_rule_en": "The composite index is the arithmetic mean of the scored composite dimensions, rounded to one decimal place, shown with the lowest and highest dimension scores and the number of dimensions scored. The two standalone dimensions are shown separately and are not part of the composite.",
+  "confidence_rules_en": {
+    "high": "At least four composite dimensions each have evidence of type A or B, and the evidence is consistent.",
+    "medium": "The scoring threshold is met, but some dimensions rely only on type C evidence, or there is a documented conflict.",
+    "low": "The threshold is only just met, or two independent scoring passes differ by more than one point on any dimension."
+  }
+}

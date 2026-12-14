@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-santa-clara",
+  "election_office": {
+    "name_en": "Santa Clara County Registrar of Voters",
+    "url": {
+      "v": "https://vote.santaclaracounty.gov/",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-408-299-8683",
+      "src": [
+        "sc-rov-contacts"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://vote.santaclaracounty.gov/register-vote/how-register-vote",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://rovservices.sccgov.org/Home/IndexPost?selected=vr",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://vote.santaclaracounty.gov/vote-person/find-vote-center",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://vote.santaclaracounty.gov/vote-mail/returning-vote-mail-ballots",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://vote.santaclaracounty.gov/vote-person/official-vote-center-list-and-schedule",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "results": {
+      "v": "https://vote.santaclaracounty.gov/elections/past-election-information-and-results",
+      "src": [
+        "sc-rov-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "zh",
+      "es",
+      "tl",
+      "vi",
+      "hi",
+      "ja",
+      "ko",
+      "km"
+    ],
+    "src": [
+      "sc-rov-contacts"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sc-rov-contacts",
+      "url": "https://vote.santaclaracounty.gov/contacts",
+      "title": "Contact the Registrar of Voters",
+      "publisher": "County of Santa Clara",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sc-rov-home",
+      "url": "https://vote.santaclaracounty.gov/",
+      "title": "Registrar of Voters",
+      "publisher": "County of Santa Clara",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

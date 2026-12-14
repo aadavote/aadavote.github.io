@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "tx-dallas",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "tx-const-5"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": true,
+      "src": [
+        "tx-elec-172"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "partisan_primary_general",
+      "src": [
+        "tx-elec-172"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "open",
+      "src": [
+        "tx-elec-162"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "John Creuzot",
+      "src": [
+        "dal-officials"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "tx-dallas-2026-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2026-03-03",
+            "src": [
+              "dal-2026p"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Amber Givens",
+              "party": "Democratic",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 134615,
+                "src": [
+                  "dal-2026p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "John Creuzot",
+              "party": "Democratic",
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 115482,
+                "src": [
+                  "dal-2026p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 250097,
+            "src": [
+              "dal-2026p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "tx-dallas-2026-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2026-11-03",
+            "src": [
+              "dal-2026g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Amber Givens",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 593230,
+                "src": [
+                  "dal-2026g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 621297,
+            "src": [
+              "dal-2026g"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 792814,
+            "src": [
+              "dal-2026g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 1497907,
+            "src": [
+              "dal-2026g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tx-const-5",
+      "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm",
+      "title": "Texas Constitution, Article 5, Section 21 (County Attorneys; District Attorneys)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-172",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.172.htm",
+      "title": "Texas Election Code, Chapter 172, Section 172.001 (Nominating by primary election required)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-elec-162",
+      "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.162.htm",
+      "title": "Texas Election Code, Chapter 162, Section 162.003 (Affiliation by voting in primary)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dal-2026g",
+      "url": "https://www.dallascountyvotes.org/wp-content/uploads/2026/11/Unofficial-Final.pdf",
+      "title": "Summary Results Report, General and Joint, November 3, 2026 (Unofficial Final, run 2026-11-10)",
+      "publisher": "Dallas County Elections Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dal-officials",
+      "url": "https://www.dallascounty.org/government/elected-officials/",
+      "title": "Elected Officials",
+      "publisher": "Dallas County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "dal-2026p",
+      "url": "https://www.dallascountyvotes.org/wp-content/uploads/2026/03/Democratic-Party-Unofficial-Final-Results_03.12.26.pdf",
+      "title": "Democratic Party Primary, March 3, 2026: Unofficial Final Summary Results Report (posted March 12, 2026)",
+      "publisher": "Dallas County Elections Department",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

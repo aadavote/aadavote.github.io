@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "states": [
+    {
+      "state": "XZ",
+      "reason_code": "appointed_by_governor",
+      "source": {
+        "id": "s1",
+        "url": "https://elections.example.org/xz/constitution",
+        "title": "Example Appointed State constitution",
+        "publisher": "Example Appointed State",
+        "tier": "official",
+        "retrieved": "2026-12-01",
+        "archived_url": null
+      },
+      "qualifying_counties": [
+        {
+          "fips": "98001",
+          "name_en": "Juliet County",
+          "asian_alone_share": 0.21,
+          "rule": "jurisdiction_share"
+        },
+        {
+          "fips": "98003",
+          "name_en": "Kilo County",
+          "asian_alone_share": 0.064,
+          "rule": "place_share"
+        }
+      ]
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "xy-lima",
+      "state": "XX",
+      "name_en": "Lima County",
+      "reason_code": "appointed_by_mayor",
+      "source": {
+        "id": "lima-charter",
+        "url": "https://elections.example.org/lima/charter",
+        "title": "Lima County charter",
+        "publisher": "Lima County",
+        "tier": "official",
+        "retrieved": "2026-12-01",
+        "archived_url": null
+      },
+      "census": {
+        "total_pop": 150000,
+        "asian_alone_share": 0.137,
+        "asian_cvap": 12000
+      }
+    }
+  ]
+}

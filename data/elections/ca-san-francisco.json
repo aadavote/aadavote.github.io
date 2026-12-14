@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-francisco",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Brooke Jenkins",
+      "src": [
+        "sf-2024g",
+        "sf-jenkins-sworn"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2022-07-08",
+      "src": [
+        "sf-jenkins-sworn"
+      ],
+      "status": "verified"
+    },
+    "how": {
+      "v": "appointed",
+      "src": [
+        "sf-jenkins-sworn"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-san-francisco-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-san-francisco-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "sf-2024g"
+            ],
+            "status": "verified"
+          },
+          "system": "rcv",
+          "candidates": [
+            {
+              "name": "Brooke Jenkins",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 228999,
+                "src": [
+                  "sf-2024g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Ryan Khojasteh",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 118375,
+                "src": [
+                  "sf-2024g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 412231,
+            "src": [
+              "sf-2024g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 522265,
+            "src": [
+              "sf-2024g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": true,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sf-2024g",
+      "url": "https://www.sfelections.org/results/20241105/",
+      "title": "November 5, 2024 Consolidated General Election: Final Results",
+      "publisher": "San Francisco Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sf-jenkins-sworn",
+      "url": "https://www.sf.gov/news--brooke-jenkins-sworn-san-francisco-district-attorney",
+      "title": "Brooke Jenkins Sworn in as San Francisco District Attorney",
+      "publisher": "Office of the Mayor, City and County of San Francisco",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

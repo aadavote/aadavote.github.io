@@ -1,0 +1,32 @@
+{
+  "data": {
+    "list_status": "official_filed",
+    "list_source_url": "https://vote.example.gov/2027/candidates",
+    "candidates": [
+      {
+        "name": "Jane Doe",
+        "party": "Democratic",
+        "status": "filed",
+        "contest_type": "primary",
+        "source_url": "https://vote.example.gov/2027/candidates",
+        "page_text": "Jane Doe - Democratic - Filed"
+      },
+      {
+        "name": "John Roe",
+        "party": "Republican",
+        "status": "filed",
+        "contest_type": "primary",
+        "source_url": "https://vote.example.gov/2027/candidates",
+        "page_text": "Roe, John - Republican - Filed"
+      },
+      {
+        "name": "Richard Moe",
+        "party": "",
+        "status": "qualified",
+        "contest_type": "primary",
+        "source_url": "https://vote.example.gov/2027/candidates",
+        "page_text": "Richard Moe"
+      }
+    ]
+  }
+}

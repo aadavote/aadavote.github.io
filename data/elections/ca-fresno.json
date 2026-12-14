@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-fresno",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Lisa A. Smittcamp",
+      "src": [
+        "fr-2022p"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "fr-2022p"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [
+        "ca-ab759",
+        "fr-2026p"
+      ],
+      "status": "verified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-fresno-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-fresno-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-fresno-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "fr-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Lisa A. Smittcamp",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 109908,
+                "src": [
+                  "fr-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 136114,
+            "src": [
+              "fr-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 498698,
+            "src": [
+              "fr-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2018,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-fresno-2018-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2018-06-05",
+            "src": [
+              "fr-2018p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Lisa A. Smittcamp",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 109640,
+                "src": [
+                  "fr-2018p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 111145,
+            "src": [
+              "fr-2018p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 136388,
+            "src": [
+              "fr-2018p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 438782,
+            "src": [
+              "fr-2018p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2014,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-fresno-2014-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2014-06-03",
+            "src": [
+              "fr-2014p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Lisa A. Smittcamp",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 60505,
+                "src": [
+                  "fr-2014p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Elizabeth A. Egan",
+              "party": null,
+              "incumbent": true,
+              "winner": false,
+              "votes": {
+                "v": 41330,
+                "src": [
+                  "fr-2014p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 102262,
+            "src": [
+              "fr-2014p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 107805,
+            "src": [
+              "fr-2014p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 412127,
+            "src": [
+              "fr-2014p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-ab759",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB759",
+      "title": "AB-759 Elections: county officers (Elections Code section 1300)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-2014p",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2014/RESULTS-OF-JUNE-3-2014-STATEWIDE-DIRECT-PRIMARY-ELECTION",
+      "title": "Results of June 3, 2014 Statewide Direct Primary Election (Final)",
+      "publisher": "Fresno County Clerk/Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-2018p",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2018/RESULTS-FOR-JUNE-5-2018-STATEWIDE-PRIMARY-ELECTION",
+      "title": "Results for June 5, 2018 Statewide Primary Election (Official Final)",
+      "publisher": "Fresno County Clerk/Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-2022p",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2022/RESULTS-FOR-JUNE-7-2022-STATEWIDE-DIRECT-PRIMARY-ELECTION",
+      "title": "Results for June 7, 2022 Statewide Direct Primary Election (Final Official)",
+      "publisher": "Fresno County Clerk/Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fr-2026p",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-JUNE-2-2026-CONSOLIDATED-STATEWIDE-PRIMARY-ELECTION",
+      "title": "Results for June 2, 2026 Consolidated Statewide Primary Election (Official)",
+      "publisher": "Fresno County Clerk/Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

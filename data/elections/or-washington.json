@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "or-washington",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "or-ors-8"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "or-ors-249",
+        "orw-2026p"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Kevin Barton",
+      "src": [
+        "orw-officials"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "or-washington-2026-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2026-05-19",
+            "src": [
+              "orw-2026p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Kevin Barton",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 85380,
+                "src": [
+                  "orw-2026p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 86904,
+            "src": [
+              "orw-2026p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 153488,
+            "src": [
+              "orw-2026p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 399172,
+            "src": [
+              "orw-2026p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "or-washington-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-05-17",
+            "src": [
+              "orw-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Kevin Barton",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 66660,
+                "src": [
+                  "orw-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Brian Decker",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 54957,
+                "src": [
+                  "orw-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 121973,
+            "src": [
+              "orw-2022p"
+            ],
+            "status": "verified"
+          },
+          "ballots_cast": {
+            "v": 141228,
+            "src": [
+              "orw-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 382707,
+            "src": [
+              "orw-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "or-ors-249",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors249.html",
+      "title": "ORS Chapter 249 (ORS 249.002 Definitions: nonpartisan office)",
+      "publisher": "Oregon State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "or-ors-8",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors008.html",
+      "title": "ORS Chapter 8 (ORS 8.610 Election and term of office)",
+      "publisher": "Oregon State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "orw-2026p",
+      "url": "https://www.washingtoncountyor.gov/elections/documents/may-19-2026-primary-election-accumulative-summary-certified/download?inline",
+      "title": "Ballots Cast per Contest - Accumulative Summary, May 19, 2026 Primary Election (Official Results, certified 2026-06-12), p. 9",
+      "publisher": "Washington County Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "orw-officials",
+      "url": "https://www.washingtoncountyor.gov/elections/county-officials",
+      "title": "County Officials",
+      "publisher": "Washington County, Oregon",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "orw-2022p",
+      "url": "https://www.washingtoncountyor.gov/elections/documents/may-2022-accumulative-summary/download?inline",
+      "title": "May 17, 2022 Primary: Ballots Cast per Contest, Accumulative Summary (Official Results)",
+      "publisher": "Washington County Elections Division",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

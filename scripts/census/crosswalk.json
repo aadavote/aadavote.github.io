@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "notes": [
+    "Hand-researched mapping from county FIPS codes to prosecutor jurisdictions. See docs/data-notes/census.md.",
+    "states.<XX>.default = single_county means a cited state law gives every county its own elected prosecutor; counties not listed under jurisdictions become single-county units with that source.",
+    "states.<XX>.default = null means the state uses districts or circuits; every qualifying county there must be listed explicitly, otherwise its structure is written as unverified.",
+    "tz null at state level marks a state with more than one time zone; tz_by_county must then cover each qualifying county.",
+    "appointed_offices lists local prosecutor offices that are filled by appointment, not by election. Their counties are left out of data/jurisdictions.json and written to the jurisdictions array of data/excluded.json.",
+    "skip_counties lists counties that belong to no prosecutor jurisdiction in this guide. They are dropped before grouping and appear in neither output file."
+  ],
+  "sources": [
+    {
+      "id": "ak-law-criminal",
+      "url": "https://law.alaska.gov/department/criminal/criminal_div.html",
+      "title": "Criminal Division",
+      "publisher": "Alaska Department of Law",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ar-19w",
+      "url": "https://governor.arkansas.gov/news_post/sanders-announces-appointment/",
+      "title": "Appointment announcement, Prosecuting Attorney, Nineteenth West Judicial District",
+      "publisher": "Office of the Governor of Arkansas",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "az-const-xii-3",
+      "url": "https://www.azleg.gov/const/12/3.htm",
+      "title": "Arizona Constitution, Article 12, Section 3",
+      "publisher": "Arizona State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-xi",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XI",
+      "title": "California Constitution, Article XI, Section 1(b)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ct-cjc",
+      "url": "https://portal.ct.gov/dcj/criminal-justice-commission/common-elements/about-the-criminal-justice-commission",
+      "title": "About the Criminal Justice Commission",
+      "publisher": "Connecticut Division of Criminal Justice",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "de-doj-divisions",
+      "url": "https://attorneygeneral.delaware.gov/divisions/",
+      "title": "Divisions of the Department of Justice",
+      "publisher": "Delaware Department of Justice",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "fl-stat-26-021",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2025/26.021",
+      "title": "Florida Statutes 26.021 Judicial circuits; composition",
+      "publisher": "The Florida Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-ocga-15-6-1",
+      "url": "https://law.justia.com/codes/georgia/2020/title-15/chapter-6/article-1/section-15-6-1",
+      "title": "O.C.G.A. 15-6-1 Composition of judicial circuits (unofficial copy)",
+      "publisher": "Justia",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-2024-proclamation",
+      "url": "https://elections.hawaii.gov/main/2024-proclamation/",
+      "title": "2024 Proclamation",
+      "publisher": "Hawaii Office of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "hi-maui-charter",
+      "url": "https://www.mauicounty.us/wp-content/uploads/2023/07/CHARTER-January-2023.pdf",
+      "title": "Charter of the County of Maui, January 2023 edition (Section 8-3.2)",
+      "publisher": "County of Maui",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "il-const-vi",
+      "url": "https://lrb.ilga.gov/Commission/lrb/con6.htm",
+      "title": "Illinois Constitution, Article VI, Section 19",
+      "publisher": "Illinois General Assembly, Legislative Reference Bureau",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "in-ipac",
+      "url": "https://www.in.gov/ipac/find-your-prosecutor/",
+      "title": "Indiana Prosecuting Attorneys Council: Find Your Prosecutor",
+      "publisher": "Indiana Prosecuting Attorneys Council",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ma-gl-12-13",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section13",
+      "title": "M.G.L. c. 12, section 13 (prosecutorial districts)",
+      "publisher": "Massachusetts Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "md-const-v",
+      "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+      "title": "Maryland Constitution, Article V, Section 7",
+      "publisher": "Maryland State Archives",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mi-const-vii-4",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-4",
+      "title": "Michigan Constitution, Article VII, Section 4",
+      "publisher": "Michigan Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mn-stat-382-01",
+      "url": "https://www.revisor.mn.gov/statutes/cite/382.01",
+      "title": "Minnesota Statutes, section 382.01",
+      "publisher": "Minnesota Office of the Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mo-rsmo-56-010",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=56.010",
+      "title": "RSMo 56.010 Prosecuting attorney, election, qualifications",
+      "publisher": "Missouri Revisor of Statutes",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nc-gs-7a-60",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-60.html",
+      "title": "G.S. 7A-60 District attorneys and prosecutorial districts",
+      "publisher": "North Carolina General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nj-const",
+      "url": "https://www.njleg.state.nj.us/constitution",
+      "title": "New Jersey Constitution, Article VII, Section II, paragraph 1",
+      "publisher": "New Jersey Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "nv-nrs-252",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-252.html",
+      "title": "NRS Chapter 252, District Attorneys (NRS 252.020)",
+      "publisher": "Nevada Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ny-const-xiii-13",
+      "url": "https://www.nysenate.gov/legislation/laws/CNS/A13S13",
+      "title": "New York State Constitution, Article XIII, Section 13",
+      "publisher": "New York State Senate",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "oh-orc-309-01",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-309.01",
+      "title": "Ohio Revised Code 309.01 Election of prosecuting attorney",
+      "publisher": "Ohio Laws",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ok-dac-das",
+      "url": "https://oklahoma.gov/dac/district-attorneys.html",
+      "title": "District Attorneys",
+      "publisher": "Oklahoma District Attorneys Council",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "or-ors-8",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors008.html",
+      "title": "ORS Chapter 8 (ORS 8.610 Election and term of office)",
+      "publisher": "Oregon State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pa-const-ix",
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.009..HTM",
+      "title": "Pennsylvania Constitution, Article IX, Section 4",
+      "publisher": "Pennsylvania General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ri-ag-criminal",
+      "url": "https://riag.ri.gov/about-our-office/divisions-and-units/criminal-division",
+      "title": "Criminal Division",
+      "publisher": "Rhode Island Office of the Attorney General",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tn-dagc-30",
+      "url": "https://www.tndagc.org/district-30/",
+      "title": "Shelby County District Attorney's Office (30th Judicial District)",
+      "publisher": "Tennessee District Attorneys General Conference",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-gov-24",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.24.htm",
+      "title": "Texas Government Code Chapter 24, District Courts (Secs. 24.128, 24.445)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-gov-43",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.43.htm",
+      "title": "Texas Government Code Chapter 43, District Attorneys (Secs. 43.113, 43.181)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "tx-gov-44",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.44.htm",
+      "title": "Texas Government Code Chapter 44, Criminal District Attorneys (Sec. 44.001)",
+      "publisher": "Texas Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ut-lag-2025",
+      "url": "https://le.utah.gov/interim/2025/pdf/00004562.pdf",
+      "title": "Report to the Utah Legislature, Office of the Legislative Auditor General",
+      "publisher": "Utah Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-arlington-oca",
+      "url": "https://www.arlingtonva.us/oca",
+      "title": "Commonwealth's Attorney for Arlington County and the City of Falls Church",
+      "publisher": "Arlington County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-code-15-2-1626",
+      "url": "https://law.lis.virginia.gov/vacode/15.2-1626/",
+      "title": "Code of Virginia 15.2-1626 Attorney for the Commonwealth",
+      "publisher": "Virginia General Assembly",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-fairfax-oca",
+      "url": "https://www.fairfaxcounty.gov/commonwealthattorney/",
+      "title": "Office of the Fairfax Commonwealth's Attorney",
+      "publisher": "Fairfax County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "va-pwc-oca",
+      "url": "https://www.pwcva.gov/department/commonwealth-attorney",
+      "title": "Office of the Commonwealth's Attorney",
+      "publisher": "Prince William County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wa-rcw-36-16-030",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.16.030",
+      "title": "RCW 36.16.030 Elective county officers",
+      "publisher": "Washington State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wi-stat-978-01",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/978/01",
+      "title": "Wis. Stat. 978.01 Number of district attorneys; election; term",
+      "publisher": "Wisconsin State Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "states": {
+    "AR": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": "America/Chicago",
+      "default": null
+    },
+    "AZ": {
+      "office_title_code": "county_attorney",
+      "tz": "America/Phoenix",
+      "default": "single_county",
+      "src": [
+        "az-const-xii-3"
+      ],
+      "status": "verified"
+    },
+    "CA": {
+      "office_title_code": "district_attorney",
+      "tz": "America/Los_Angeles",
+      "default": "single_county",
+      "src": [
+        "ca-const-xi"
+      ],
+      "status": "verified"
+    },
+    "FL": {
+      "office_title_code": "state_attorney",
+      "tz": null,
+      "default": null
+    },
+    "GA": {
+      "office_title_code": "district_attorney",
+      "tz": "America/New_York",
+      "default": null
+    },
+    "HI": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": "Pacific/Honolulu",
+      "default": null
+    },
+    "IL": {
+      "office_title_code": "states_attorney",
+      "tz": "America/Chicago",
+      "default": "single_county",
+      "src": [
+        "il-const-vi"
+      ],
+      "status": "verified"
+    },
+    "IN": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": null,
+      "default": "single_county",
+      "src": [
+        "in-ipac"
+      ],
+      "status": "verified"
+    },
+    "MA": {
+      "office_title_code": "district_attorney",
+      "tz": "America/New_York",
+      "default": null
+    },
+    "MD": {
+      "office_title_code": "states_attorney",
+      "tz": "America/New_York",
+      "default": "single_county",
+      "src": [
+        "md-const-v"
+      ],
+      "status": "verified"
+    },
+    "MI": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": null,
+      "default": "single_county",
+      "src": [
+        "mi-const-vii-4"
+      ],
+      "status": "verified"
+    },
+    "MN": {
+      "office_title_code": "county_attorney",
+      "tz": "America/Chicago",
+      "default": "single_county",
+      "src": [
+        "mn-stat-382-01"
+      ],
+      "status": "verified"
+    },
+    "MO": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": "America/Chicago",
+      "default": "single_county",
+      "src": [
+        "mo-rsmo-56-010"
+      ],
+      "status": "verified"
+    },
+    "NC": {
+      "office_title_code": "district_attorney",
+      "tz": "America/New_York",
+      "default": null
+    },
+    "NV": {
+      "office_title_code": "district_attorney",
+      "tz": "America/Los_Angeles",
+      "default": "single_county",
+      "src": [
+        "nv-nrs-252"
+      ],
+      "status": "verified"
+    },
+    "NY": {
+      "office_title_code": "district_attorney",
+      "tz": "America/New_York",
+      "default": "single_county",
+      "src": [
+        "ny-const-xiii-13"
+      ],
+      "status": "verified"
+    },
+    "OH": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": "America/New_York",
+      "default": "single_county",
+      "src": [
+        "oh-orc-309-01"
+      ],
+      "status": "verified"
+    },
+    "OK": {
+      "office_title_code": "district_attorney",
+      "tz": "America/Chicago",
+      "default": null
+    },
+    "OR": {
+      "office_title_code": "district_attorney",
+      "tz": null,
+      "default": "single_county",
+      "src": [
+        "or-ors-8"
+      ],
+      "status": "verified"
+    },
+    "PA": {
+      "office_title_code": "district_attorney",
+      "tz": "America/New_York",
+      "default": "single_county",
+      "src": [
+        "pa-const-ix"
+      ],
+      "status": "verified"
+    },
+    "TN": {
+      "office_title_code": "district_attorney_general",
+      "tz": null,
+      "default": null
+    },
+    "TX": {
+      "office_title_code": "district_attorney",
+      "tz": null,
+      "default": null
+    },
+    "UT": {
+      "office_title_code": "county_attorney",
+      "tz": "America/Denver",
+      "default": null
+    },
+    "VA": {
+      "office_title_code": "commonwealths_attorney",
+      "tz": "America/New_York",
+      "default": "single_county",
+      "src": [
+        "va-code-15-2-1626"
+      ],
+      "status": "verified"
+    },
+    "WA": {
+      "office_title_code": "prosecuting_attorney",
+      "tz": "America/Los_Angeles",
+      "default": "single_county",
+      "src": [
+        "wa-rcw-36-16-030"
+      ],
+      "status": "verified"
+    },
+    "WI": {
+      "office_title_code": "district_attorney",
+      "tz": "America/Chicago",
+      "default": "single_county",
+      "src": [
+        "wi-stat-978-01"
+      ],
+      "status": "verified"
+    }
+  },
+  "tz_by_county": {
+    "12101": "America/New_York",
+    "12103": "America/New_York",
+    "18005": "America/Indiana/Indianapolis",
+    "18057": "America/Indiana/Indianapolis",
+    "18105": "America/Indiana/Indianapolis",
+    "18157": "America/Indiana/Indianapolis",
+    "26065": "America/Detroit",
+    "26099": "America/Detroit",
+    "26125": "America/Detroit",
+    "26161": "America/Detroit",
+    "26163": "America/Detroit",
+    "41005": "America/Los_Angeles",
+    "41067": "America/Los_Angeles",
+    "47157": "America/Chicago",
+    "48039": "America/Chicago",
+    "48085": "America/Chicago",
+    "48113": "America/Chicago",
+    "48121": "America/Chicago",
+    "48157": "America/Chicago",
+    "48439": "America/Chicago",
+    "48491": "America/Chicago"
+  },
+  "jurisdictions": [
+    {
+      "id": "hi-honolulu",
+      "counties": [
+        "15003"
+      ],
+      "name_en": "Honolulu County",
+      "display_name_en": "City and County of Honolulu",
+      "unit_type": "consolidated_city_county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "hi-2024-proclamation"
+      ]
+    },
+    {
+      "id": "hi-hawaii",
+      "counties": [
+        "15001"
+      ],
+      "name_en": "Hawaii County",
+      "display_name_en": "Hawaii County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "hi-2024-proclamation"
+      ]
+    },
+    {
+      "id": "hi-kauai",
+      "counties": [
+        "15007"
+      ],
+      "name_en": "Kauai County",
+      "display_name_en": "Kauai County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "hi-2024-proclamation"
+      ]
+    },
+    {
+      "id": "ca-san-francisco",
+      "counties": [
+        "06075"
+      ],
+      "name_en": "San Francisco County",
+      "display_name_en": "City and County of San Francisco",
+      "unit_type": "consolidated_city_county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ca-const-xi"
+      ]
+    },
+    {
+      "id": "ny-queens",
+      "counties": [
+        "36081"
+      ],
+      "name_en": "Queens County",
+      "display_name_en": "Queens County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ny-const-xiii-13"
+      ]
+    },
+    {
+      "id": "ny-kings",
+      "counties": [
+        "36047"
+      ],
+      "name_en": "Kings County",
+      "display_name_en": "Kings County (Brooklyn)",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ny-const-xiii-13"
+      ]
+    },
+    {
+      "id": "ny-new-york",
+      "counties": [
+        "36061"
+      ],
+      "name_en": "New York County",
+      "display_name_en": "New York County (Manhattan)",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ny-const-xiii-13"
+      ]
+    },
+    {
+      "id": "ny-richmond",
+      "counties": [
+        "36085"
+      ],
+      "name_en": "Richmond County",
+      "display_name_en": "Richmond County (Staten Island)",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ny-const-xiii-13"
+      ]
+    },
+    {
+      "id": "ny-bronx",
+      "counties": [
+        "36005"
+      ],
+      "name_en": "Bronx County",
+      "display_name_en": "Bronx County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ny-const-xiii-13"
+      ]
+    },
+    {
+      "id": "va-fairfax",
+      "counties": [
+        "51059",
+        "51600"
+      ],
+      "name_en": "Fairfax County and City of Fairfax",
+      "display_name_en": "Fairfax County and City of Fairfax",
+      "unit_type": "county_plus_cities",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "va-fairfax-oca",
+        "va-code-15-2-1626"
+      ]
+    },
+    {
+      "id": "va-arlington",
+      "counties": [
+        "51013",
+        "51610"
+      ],
+      "name_en": "Arlington County and City of Falls Church",
+      "display_name_en": "Arlington County and City of Falls Church",
+      "unit_type": "county_plus_cities",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "va-arlington-oca",
+        "va-code-15-2-1626"
+      ]
+    },
+    {
+      "id": "va-prince-william",
+      "counties": [
+        "51153",
+        "51683",
+        "51685"
+      ],
+      "name_en": "Prince William County, City of Manassas and City of Manassas Park",
+      "display_name_en": "Prince William County, City of Manassas and City of Manassas Park",
+      "unit_type": "county_plus_cities",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "va-pwc-oca",
+        "va-code-15-2-1626"
+      ]
+    },
+    {
+      "id": "ma-middlesex",
+      "counties": [
+        "25017"
+      ],
+      "name_en": "Middlesex County",
+      "display_name_en": "Middlesex County (Northern District)",
+      "unit_type": "county",
+      "district_name_en": "Northern District",
+      "structure_status": "verified",
+      "src": [
+        "ma-gl-12-13"
+      ]
+    },
+    {
+      "id": "ma-norfolk",
+      "counties": [
+        "25021"
+      ],
+      "name_en": "Norfolk County",
+      "display_name_en": "Norfolk County (Norfolk District)",
+      "unit_type": "county",
+      "district_name_en": "Norfolk District",
+      "structure_status": "verified",
+      "src": [
+        "ma-gl-12-13"
+      ]
+    },
+    {
+      "id": "ma-suffolk",
+      "counties": [
+        "25025"
+      ],
+      "name_en": "Suffolk County",
+      "display_name_en": "Suffolk County (Suffolk District)",
+      "unit_type": "county",
+      "district_name_en": "Suffolk District",
+      "structure_status": "verified",
+      "src": [
+        "ma-gl-12-13"
+      ]
+    },
+    {
+      "id": "ma-northwestern",
+      "counties": [
+        "25011",
+        "25015"
+      ],
+      "name_en": "Northwestern District",
+      "display_name_en": "Northwestern District (Franklin and Hampshire Counties)",
+      "unit_type": "multi_county_district",
+      "district_name_en": "Northwestern District",
+      "structure_status": "verified",
+      "src": [
+        "ma-gl-12-13"
+      ]
+    },
+    {
+      "id": "ga-gwinnett",
+      "counties": [
+        "13135"
+      ],
+      "name_en": "Gwinnett County",
+      "display_name_en": "Gwinnett County (Gwinnett Judicial Circuit)",
+      "unit_type": "county",
+      "district_name_en": "Gwinnett Judicial Circuit",
+      "structure_status": "secondary",
+      "src": [
+        "ga-ocga-15-6-1"
+      ]
+    },
+    {
+      "id": "ga-forsyth",
+      "counties": [
+        "13117"
+      ],
+      "name_en": "Forsyth County",
+      "display_name_en": "Forsyth County (Bell-Forsyth Judicial Circuit)",
+      "unit_type": "county",
+      "district_name_en": "Bell-Forsyth Judicial Circuit",
+      "structure_status": "secondary",
+      "src": [
+        "ga-ocga-15-6-1"
+      ]
+    },
+    {
+      "id": "ga-fulton",
+      "counties": [
+        "13121"
+      ],
+      "name_en": "Fulton County",
+      "display_name_en": "Fulton County (Atlanta Judicial Circuit)",
+      "unit_type": "county",
+      "district_name_en": "Atlanta Judicial Circuit",
+      "structure_status": "secondary",
+      "src": [
+        "ga-ocga-15-6-1"
+      ]
+    },
+    {
+      "id": "ga-dekalb",
+      "counties": [
+        "13089"
+      ],
+      "name_en": "DeKalb County",
+      "display_name_en": "DeKalb County (Stone Mountain Judicial Circuit)",
+      "unit_type": "county",
+      "district_name_en": "Stone Mountain Judicial Circuit",
+      "structure_status": "secondary",
+      "src": [
+        "ga-ocga-15-6-1"
+      ]
+    },
+    {
+      "id": "nc-wake",
+      "counties": [
+        "37183"
+      ],
+      "name_en": "Wake County",
+      "display_name_en": "Wake County (Prosecutorial District 10)",
+      "unit_type": "county",
+      "district_name_en": "Prosecutorial District 10",
+      "structure_status": "verified",
+      "src": [
+        "nc-gs-7a-60"
+      ]
+    },
+    {
+      "id": "nc-district-18",
+      "counties": [
+        "37037",
+        "37135"
+      ],
+      "name_en": "Prosecutorial District 18",
+      "display_name_en": "Prosecutorial District 18 (Chatham and Orange Counties)",
+      "unit_type": "multi_county_district",
+      "district_name_en": "Prosecutorial District 18",
+      "structure_status": "verified",
+      "src": [
+        "nc-gs-7a-60"
+      ]
+    },
+    {
+      "id": "fl-sixth-circuit",
+      "counties": [
+        "12101",
+        "12103"
+      ],
+      "name_en": "Sixth Judicial Circuit",
+      "display_name_en": "Sixth Judicial Circuit (Pasco and Pinellas Counties)",
+      "unit_type": "multi_county_district",
+      "district_name_en": "Sixth Judicial Circuit",
+      "structure_status": "verified",
+      "src": [
+        "fl-stat-26-021"
+      ]
+    },
+    {
+      "id": "tn-shelby",
+      "counties": [
+        "47157"
+      ],
+      "name_en": "Shelby County",
+      "display_name_en": "Shelby County (30th Judicial District)",
+      "unit_type": "county",
+      "district_name_en": "30th Judicial District",
+      "structure_status": "verified",
+      "src": [
+        "tn-dagc-30"
+      ]
+    },
+    {
+      "id": "ok-tulsa",
+      "counties": [
+        "40143"
+      ],
+      "name_en": "Tulsa County",
+      "display_name_en": "Tulsa County (District 14)",
+      "unit_type": "county",
+      "district_name_en": "District 14",
+      "structure_status": "verified",
+      "src": [
+        "ok-dac-das"
+      ]
+    },
+    {
+      "id": "ar-benton",
+      "counties": [
+        "05007"
+      ],
+      "name_en": "Benton County",
+      "display_name_en": "Benton County (Nineteenth West Judicial District)",
+      "unit_type": "county",
+      "district_name_en": "Nineteenth West Judicial District",
+      "structure_status": "verified",
+      "src": [
+        "ar-19w"
+      ]
+    },
+    {
+      "id": "tx-collin",
+      "counties": [
+        "48085"
+      ],
+      "name_en": "Collin County",
+      "display_name_en": "Collin County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-44"
+      ],
+      "office_title_code": "criminal_district_attorney"
+    },
+    {
+      "id": "tx-dallas",
+      "counties": [
+        "48113"
+      ],
+      "name_en": "Dallas County",
+      "display_name_en": "Dallas County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-44"
+      ],
+      "office_title_code": "criminal_district_attorney"
+    },
+    {
+      "id": "tx-denton",
+      "counties": [
+        "48121"
+      ],
+      "name_en": "Denton County",
+      "display_name_en": "Denton County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-44"
+      ],
+      "office_title_code": "criminal_district_attorney"
+    },
+    {
+      "id": "tx-tarrant",
+      "counties": [
+        "48439"
+      ],
+      "name_en": "Tarrant County",
+      "display_name_en": "Tarrant County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-44"
+      ],
+      "office_title_code": "criminal_district_attorney"
+    },
+    {
+      "id": "tx-brazoria",
+      "counties": [
+        "48039"
+      ],
+      "name_en": "Brazoria County",
+      "display_name_en": "Brazoria County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-44"
+      ],
+      "office_title_code": "criminal_district_attorney"
+    },
+    {
+      "id": "tx-fort-bend",
+      "counties": [
+        "48157"
+      ],
+      "name_en": "Fort Bend County",
+      "display_name_en": "Fort Bend County (268th Judicial District)",
+      "unit_type": "county",
+      "district_name_en": "268th Judicial District",
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-43",
+        "tx-gov-24"
+      ],
+      "office_title_code": "district_attorney"
+    },
+    {
+      "id": "tx-williamson",
+      "counties": [
+        "48491"
+      ],
+      "name_en": "Williamson County",
+      "display_name_en": "Williamson County (26th Judicial District)",
+      "unit_type": "county",
+      "district_name_en": "26th Judicial District",
+      "structure_status": "verified",
+      "src": [
+        "tx-gov-43",
+        "tx-gov-24"
+      ],
+      "office_title_code": "district_attorney"
+    },
+    {
+      "id": "ut-salt-lake",
+      "counties": [
+        "49035"
+      ],
+      "name_en": "Salt Lake County",
+      "display_name_en": "Salt Lake County",
+      "unit_type": "county",
+      "district_name_en": null,
+      "structure_status": "verified",
+      "src": [
+        "ut-lag-2025"
+      ],
+      "office_title_code": "district_attorney"
+    }
+  ],
+  "appointed_offices": [
+    {
+      "id": "hi-maui",
+      "state": "HI",
+      "name_en": "Maui County",
+      "counties": [
+        "15009"
+      ],
+      "reason_code": "appointed_by_mayor",
+      "source_id": "hi-maui-charter"
+    }
+  ],
+  "skip_counties": [
+    {
+      "fips": "15005",
+      "name_en": "Kalawao County",
+      "reason": "HRS 326-34 says Kalawao is not part of the County of Maui, and it has no elected prosecutor of its own. See docs/data-notes/census.md."
+    }
+  ],
+  "phase1": {
+    "ca-alameda": "west",
+    "ca-contra-costa": "west",
+    "ca-fresno": "west",
+    "ca-los-angeles": "west",
+    "ca-orange": "west",
+    "ca-sacramento": "west",
+    "ca-san-diego": "west",
+    "ca-san-francisco": "west",
+    "ca-san-joaquin": "west",
+    "ca-san-mateo": "west",
+    "ca-santa-clara": "west",
+    "ca-solano": "west",
+    "ga-gwinnett": "east",
+    "hi-hawaii": "west",
+    "hi-honolulu": "west",
+    "hi-kauai": "west",
+    "ma-middlesex": "east",
+    "md-howard": "east",
+    "md-montgomery": "east",
+    "mn-ramsey": "east",
+    "nv-clark": "west",
+    "ny-kings": "east",
+    "ny-new-york": "east",
+    "ny-queens": "east",
+    "ny-richmond": "east",
+    "tx-collin": "east",
+    "tx-fort-bend": "east",
+    "va-arlington": "east",
+    "va-fairfax": "east",
+    "va-loudoun": "east",
+    "va-prince-william": "east",
+    "wa-king": "west"
+  },
+  "excluded_states": [
+    {
+      "state": "AK",
+      "reason_code": "statewide_prosecution",
+      "source_id": "ak-law-criminal"
+    },
+    {
+      "state": "CT",
+      "reason_code": "appointed_other",
+      "source_id": "ct-cjc"
+    },
+    {
+      "state": "DE",
+      "reason_code": "statewide_prosecution",
+      "source_id": "de-doj-divisions"
+    },
+    {
+      "state": "NJ",
+      "reason_code": "appointed_by_governor",
+      "source_id": "nj-const"
+    },
+    {
+      "state": "RI",
+      "reason_code": "statewide_prosecution",
+      "source_id": "ri-ag-criminal"
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-alameda",
+  "office": {
+    "term_years": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "partisan": {
+      "v": false,
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "election_system": {
+      "v": "nonpartisan_majority_primary",
+      "src": [
+        "ca-elec-8140"
+      ],
+      "status": "verified"
+    },
+    "primary_access": {
+      "v": "nonpartisan",
+      "src": [
+        "ca-const-ii-6"
+      ],
+      "status": "verified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Ursula Jones Dickson",
+      "src": [
+        "ala-2026p"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": "2025-02-18",
+      "src": [
+        "pw-jonesdickson"
+      ],
+      "status": "secondary"
+    },
+    "how": {
+      "v": "appointed",
+      "src": [
+        "pw-jonesdickson"
+      ],
+      "status": "secondary"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": 2028,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [
+      {
+        "contest_id": "ca-alameda-2028-primary",
+        "type": "primary",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      {
+        "contest_id": "ca-alameda-2028-general",
+        "type": "general",
+        "party": null,
+        "date": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "conditional": true
+      }
+    ],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2026,
+      "kind": "special",
+      "contests": [
+        {
+          "contest_id": "ca-alameda-2026-special",
+          "type": "special",
+          "party": null,
+          "date": {
+            "v": "2026-06-02",
+            "src": [
+              "ala-2026p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Ursula Jones Dickson",
+              "party": null,
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 230043,
+                "src": [
+                  "ala-2026p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Pamela Price",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 91381,
+                "src": [
+                  "ala-2026p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Gopal Krishan",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 36492,
+                "src": [
+                  "ala-2026p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 415203,
+            "src": [
+              "ala-2026p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 971138,
+            "src": [
+              "ala-2026p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2024,
+      "kind": "recall",
+      "contests": [
+        {
+          "contest_id": "ca-alameda-2024-recall",
+          "type": "recall",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "ala-2024g"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Yes (recall Pamela Price)",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 375442,
+                "src": [
+                  "ala-2024g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "No",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 221285,
+                "src": [
+                  "ala-2024g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 683069,
+            "src": [
+              "ala-2024g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 960649,
+            "src": [
+              "ala-2024g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2022,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "ca-alameda-2022-primary",
+          "type": "primary",
+          "party": null,
+          "date": {
+            "v": "2022-06-07",
+            "src": [
+              "ala-2022p"
+            ],
+            "status": "verified"
+          },
+          "system": "majority",
+          "candidates": [
+            {
+              "name": "Pamela Price",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 117280,
+                "src": [
+                  "ala-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Terry Wiley",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 73595,
+                "src": [
+                  "ala-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Jimmie L Wilson",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 53094,
+                "src": [
+                  "ala-2022p"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Seth Steward",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 27313,
+                "src": [
+                  "ala-2022p"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 308909,
+            "src": [
+              "ala-2022p"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 939402,
+            "src": [
+              "ala-2022p"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "ca-alameda-2022-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2022-11-08",
+            "src": [
+              "ala-2022g"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Pamela Price",
+              "party": null,
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 228954,
+                "src": [
+                  "ala-2022g"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Terry Wiley",
+              "party": null,
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 201827,
+                "src": [
+                  "ala-2022g"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": null,
+            "src": [],
+            "status": "unverified"
+          },
+          "ballots_cast": {
+            "v": 496125,
+            "src": [
+              "ala-2022g"
+            ],
+            "status": "verified"
+          },
+          "registered_voters": {
+            "v": 931086,
+            "src": [
+              "ala-2022g"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ala-2022g",
+      "url": "https://alamedacountyca.gov/rovresults/248/",
+      "title": "November 8, 2022 General Election: Final Results",
+      "publisher": "Alameda County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ala-2022p",
+      "url": "https://alamedacountyca.gov/rovresults/247/indexA.htm",
+      "title": "June 7, 2022 Statewide Primary Election: Final Results",
+      "publisher": "Alameda County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ala-2024g",
+      "url": "https://alamedacountyca.gov/rovresults/252/",
+      "title": "November 5, 2024 General Election: Certified Final Results",
+      "publisher": "Alameda County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ala-2026p",
+      "url": "https://alamedacountyca.gov/rovresults/259/",
+      "title": "June 2, 2026 Statewide Primary Election: Certified Final Results",
+      "publisher": "Alameda County Registrar of Voters",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-const-ii-6",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=II",
+      "title": "California Constitution, Article II, Section 6",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-elec-8140",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+      "title": "Elections Code, Division 8, Part 1, Chapter 1, Article 8 (sections 8140-8150)",
+      "publisher": "California Legislative Information",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "pw-jonesdickson",
+      "url": "https://www.pleasantonweekly.com/public-safety/2025/02/19/ursula-jones-dickson-sworn-in-as-alameda-county-district-attorney/",
+      "title": "Ursula Jones Dickson sworn in as Alameda County District Attorney",
+      "publisher": "Pleasanton Weekly",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

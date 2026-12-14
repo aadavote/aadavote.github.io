@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "candidate_id": "va-prince-william-2027-ashworth-amy",
+  "items": [
+    {
+      "id": "e1",
+      "dimension": "low_level",
+      "type": "B",
+      "summary_en": "The campaign site says the office focuses on the crimes that do the most harm rather than those that put the most people in prison.",
+      "quote": "We focus on the crimes that do the most harm, not the crimes that put the most people in prison.",
+      "url": "https://voteashworth.com/",
+      "publisher": "Amy Ashworth campaign site",
+      "published": null,
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e2",
+      "dimension": "bail",
+      "type": "C",
+      "summary_en": "In 2023 campaign coverage she said her office stopped using cash bond because it punished poor people.",
+      "quote": "We did away with cash bond because it was a punishment for people who were poor.",
+      "url": "https://www.princewilliamtimes.com/news/commonwealths-attorney-candidates-spar-over-rising-crime-partnering-with-police-criminal-justice-reform/article_4dd40d7a-441d-11ee-be8d-7b661295ea0c.html",
+      "publisher": "Prince William Times",
+      "published": "2023-08-26",
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    },
+    {
+      "id": "e3",
+      "dimension": "police_accountability",
+      "type": "C",
+      "summary_en": "In 2023 campaign coverage she said she would hold both police and criminal suspects to the same rules.",
+      "quote": "I will always hold everybody accountable whether it’s the police or it’s criminals, everybody must follow the rules.",
+      "url": "https://www.princewilliamtimes.com/news/commonwealths-attorney-candidates-spar-over-rising-crime-partnering-with-police-criminal-justice-reform/article_4dd40d7a-441d-11ee-be8d-7b661295ea0c.html",
+      "publisher": "Prince William Times",
+      "published": "2023-08-26",
+      "retrieved": "2026-12-13",
+      "quote_check": "passed",
+      "added_by": "research"
+    }
+  ]
+}

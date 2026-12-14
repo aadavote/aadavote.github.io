@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-later",
+  "next_election": {
+    "cycle": {
+      "v": 2031,
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sos.example.gov/elections",
+      "title": "Elections",
+      "publisher": "Example Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

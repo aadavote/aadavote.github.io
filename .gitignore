@@ -1,0 +1,41 @@
+# Build output
+dist/
+
+# Dependencies (never installed into this project)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Cloudflare Wrangler local state and generated deployment config
+.wrangler/
+worker/wrangler.ci.toml
+.dev.vars
+.dev.vars.*
+
+# Local environment and secret files
+.env
+.env.*
+*.local
+*.local.json
+.claude/settings.local.json
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Office documents, screenshots and other files with personal metadata
+*.docx
+*.xlsx
+*.pptx
+*.tmp
+
+# Local preview config (contains a local path)
+.claude/launch.json

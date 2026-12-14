@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "acs": {
+    "dataset": "acs5",
+    "vintage": 2024,
+    "period": "2020-2024",
+    "retrieved": "2026-12-01",
+    "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/",
+    "tables": [
+      "B01003",
+      "B02001",
+      "B02011",
+      "B05003",
+      "B05003D"
+    ]
+  },
+  "jurisdictions": [
+    {
+      "id": "xx-alpha",
+      "state": "XX",
+      "name_en": "Alpha County",
+      "display_name_en": "Alpha County",
+      "office_title_code": "district_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99001",
+          "name_en": "Alpha County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 1,
+        "rank": 1,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 500000,
+        "asian_alone": 100000,
+        "asian_alone_share": 0.2,
+        "asian_aoic": 115000,
+        "asian_aoic_share": 0.23,
+        "cvap_total": 320000,
+        "asian_cvap": 60000,
+        "asian_cvap_moe": 1500,
+        "asian_cvap_share": 0.1875
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9910001",
+          "name_en": "Alpha City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-alpha/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-bravo",
+      "state": "XX",
+      "name_en": "Bravo County",
+      "display_name_en": "Bravo County",
+      "office_title_code": "district_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99002",
+          "name_en": "Bravo County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 1,
+        "rank": 2,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 800000,
+        "asian_alone": 120000,
+        "asian_alone_share": 0.15,
+        "asian_aoic": 144000,
+        "asian_aoic_share": 0.18,
+        "cvap_total": 520000,
+        "asian_cvap": 70000,
+        "asian_cvap_moe": 2000,
+        "asian_cvap_share": 0.1346
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9920001",
+          "name_en": "Bravo City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-bravo/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-charlie",
+      "state": "XX",
+      "name_en": "Charlie County",
+      "display_name_en": "Charlie County",
+      "office_title_code": "district_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99003",
+          "name_en": "Charlie County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 1,
+        "rank": 3,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 300000,
+        "asian_alone": 90000,
+        "asian_alone_share": 0.3,
+        "asian_aoic": 99000,
+        "asian_aoic_share": 0.33,
+        "cvap_total": 190000,
+        "asian_cvap": 50000,
+        "asian_cvap_moe": 1200,
+        "asian_cvap_share": 0.2632
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9930001",
+          "name_en": "Charlie City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-charlie/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-delta",
+      "state": "XX",
+      "name_en": "Delta County",
+      "display_name_en": "Delta County",
+      "office_title_code": "county_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99004",
+          "name_en": "Delta County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 1,
+        "rank": 4,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 200000,
+        "asian_alone": 24000,
+        "asian_alone_share": 0.12,
+        "asian_aoic": 30000,
+        "asian_aoic_share": 0.15,
+        "cvap_total": 130000,
+        "asian_cvap": 14000,
+        "asian_cvap_moe": 900,
+        "asian_cvap_share": 0.1077
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9940001",
+          "name_en": "Delta City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-delta/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-echo",
+      "state": "XX",
+      "name_en": "Echo County",
+      "display_name_en": "Echo County",
+      "office_title_code": "district_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99005",
+          "name_en": "Echo County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 1,
+        "rank": 5,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 400000,
+        "asian_alone": 72000,
+        "asian_alone_share": 0.18,
+        "asian_aoic": 84000,
+        "asian_aoic_share": 0.21,
+        "cvap_total": 260000,
+        "asian_cvap": 40000,
+        "asian_cvap_moe": 1100,
+        "asian_cvap_share": 0.1538
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9950001",
+          "name_en": "Echo City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-echo/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-foxtrot",
+      "state": "XX",
+      "name_en": "Foxtrot County",
+      "display_name_en": "Foxtrot County",
+      "office_title_code": "district_attorney",
+      "unit_type": "county",
+      "district_name_en": null,
+      "counties": [
+        {
+          "fips": "99006",
+          "name_en": "Foxtrot County"
+        }
+      ],
+      "structure": {
+        "v": "single_county",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "place_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 3,
+        "rank": 6,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 250000,
+        "asian_alone": 20000,
+        "asian_alone_share": 0.08,
+        "asian_aoic": 27500,
+        "asian_aoic_share": 0.11,
+        "cvap_total": 170000,
+        "asian_cvap": 11000,
+        "asian_cvap_moe": 800,
+        "asian_cvap_share": 0.0647
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9960001",
+          "name_en": "Foxtrot City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-foxtrot/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    },
+    {
+      "id": "xx-golf",
+      "state": "XX",
+      "name_en": "Golf Judicial District",
+      "display_name_en": "Golf Judicial District",
+      "office_title_code": "district_attorney",
+      "unit_type": "multi_county_district",
+      "district_name_en": "Golf Judicial District",
+      "counties": [
+        {
+          "fips": "99071",
+          "name_en": "Golf County"
+        },
+        {
+          "fips": "99073",
+          "name_en": "Hotel County"
+        },
+        {
+          "fips": "99075",
+          "name_en": "India County"
+        }
+      ],
+      "structure": {
+        "v": "multi_county_district",
+        "src": [
+          "s1"
+        ],
+        "status": "verified"
+      },
+      "tz": "America/Los_Angeles",
+      "inclusion": {
+        "rule": "jurisdiction_share",
+        "qualifying_places": 1
+      },
+      "priority": {
+        "tier": 2,
+        "rank": 7,
+        "phase1": true,
+        "research_pkg": "west"
+      },
+      "census": {
+        "total_pop": 350000,
+        "asian_alone": 38500,
+        "asian_alone_share": 0.11,
+        "asian_aoic": 49000,
+        "asian_aoic_share": 0.14,
+        "cvap_total": 230000,
+        "asian_cvap": 20000,
+        "asian_cvap_moe": 950,
+        "asian_cvap_share": 0.087
+      },
+      "major_city": null,
+      "places": [
+        {
+          "geoid": "9970001",
+          "name_en": "Golf City",
+          "pop_in_jurisdiction": 120000,
+          "asian_alone_share": 0.24
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://elections.example.org/xx-golf/about",
+          "title": "About the office",
+          "publisher": "Example County",
+          "tier": "official",
+          "retrieved": "2026-12-01",
+          "archived_url": null
+        }
+      ]
+    }
+  ]
+}

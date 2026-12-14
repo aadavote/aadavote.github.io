@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-richmond",
+  "cycle": 2027,
+  "list_status": {
+    "v": "none_yet",
+    "src": [],
+    "status": "unverified"
+  },
+  "candidates": [
+    {
+      "id": "ny-richmond-2027-mcmahon-michael",
+      "name": "Michael E. McMahon",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "r23g"
+        ],
+        "status": "verified"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "r-home",
+          "r23g"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": "https://mcmahonforda.com/",
+        "src": [
+          "mcm-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": "https://www.statenislandda.org/",
+        "src": [
+          "r-home"
+        ],
+        "status": "verified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "r-home",
+      "url": "https://www.statenislandda.org/",
+      "title": "Office of the District Attorney, Richmond County",
+      "publisher": "Richmond County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "r23g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20231107General%20Election/00501200014Richmond%20District%20Attorney%20Richmond%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Richmond), November 7, 2023",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "mcm-camp",
+      "url": "https://mcmahonforda.com/",
+      "title": "Re-Elect McMahon for DA (campaign site)",
+      "publisher": "McMahon campaign",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

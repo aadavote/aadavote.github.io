@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "jurisdictions": [
+    {
+      "id": "xx-example",
+      "state": "XX",
+      "name_en": "Example County",
+      "display_name_en": "Example County",
+      "office_title_code": "district_attorney",
+      "priority": {
+        "tier": 1,
+        "rank": 1,
+        "phase1": true,
+        "research_pkg": "west"
+      }
+    },
+    {
+      "id": "xx-later",
+      "state": "XX",
+      "name_en": "Later County",
+      "display_name_en": "Later County",
+      "office_title_code": "district_attorney",
+      "priority": {
+        "tier": 1,
+        "rank": 2,
+        "phase1": true,
+        "research_pkg": "west"
+      }
+    },
+    {
+      "id": "xx-pending",
+      "state": "XX",
+      "name_en": "Pending County",
+      "display_name_en": "Pending County",
+      "office_title_code": "district_attorney",
+      "priority": {
+        "tier": 3,
+        "rank": 3,
+        "phase1": false,
+        "research_pkg": null
+      }
+    }
+  ]
+}

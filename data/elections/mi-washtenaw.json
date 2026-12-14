@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "mi-washtenaw",
+  "coverage": "basic",
+  "office": {
+    "term_years": {
+      "v": 4,
+      "src": [
+        "mi-const-vii-4"
+      ],
+      "status": "verified"
+    },
+    "partisan": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "election_system": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "primary_access": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "term_limit_code": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "incumbent": {
+    "name": {
+      "v": "Eli Savit",
+      "src": [
+        "wt-s"
+      ],
+      "status": "verified"
+    },
+    "since": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "how": {
+      "v": "elected",
+      "src": [
+        "wt-s"
+      ],
+      "status": "verified"
+    }
+  },
+  "next_election": {
+    "cycle": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "contests": [],
+    "key_dates": []
+  },
+  "history": [
+    {
+      "cycle": 2024,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mi-washtenaw-2024-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2024-11-05",
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eli Savit",
+              "party": "DEM",
+              "incumbent": true,
+              "winner": true,
+              "votes": {
+                "v": 158106,
+                "src": [
+                  "wt-arch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 158106,
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    },
+    {
+      "cycle": 2020,
+      "kind": "regular",
+      "contests": [
+        {
+          "contest_id": "mi-washtenaw-2020-primary-dem",
+          "type": "primary",
+          "party": "DEM",
+          "date": {
+            "v": "2020-08-04",
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eli Savit",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 41672,
+                "src": [
+                  "wt-arch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Arianne Slay",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 35378,
+                "src": [
+                  "wt-arch"
+                ],
+                "status": "verified"
+              }
+            },
+            {
+              "name": "Hugo J. Mack",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": false,
+              "votes": {
+                "v": 5504,
+                "src": [
+                  "wt-arch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 82554,
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": false,
+          "rcv_final_round": false,
+          "decided_office": false
+        },
+        {
+          "contest_id": "mi-washtenaw-2020-general",
+          "type": "general",
+          "party": null,
+          "date": {
+            "v": "2020-11-03",
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "system": "plurality",
+          "candidates": [
+            {
+              "name": "Eli Savit",
+              "party": "DEM",
+              "incumbent": false,
+              "winner": true,
+              "votes": {
+                "v": 159998,
+                "src": [
+                  "wt-arch"
+                ],
+                "status": "verified"
+              }
+            }
+          ],
+          "total_votes": {
+            "v": 159998,
+            "src": [
+              "wt-arch"
+            ],
+            "status": "verified"
+          },
+          "uncontested": true,
+          "rcv_final_round": false,
+          "decided_office": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mi-const-vii-4",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-4",
+      "title": "Michigan Constitution, Article VII, Section 4",
+      "publisher": "Michigan Legislature",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wt-s",
+      "url": "https://www.washtenaw.org/3284/Prosecutor-Eli-Savit",
+      "title": "Prosecutor Eli Savit",
+      "publisher": "Washtenaw County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "wt-arch",
+      "url": "https://electionarchive.washtenaw.org/eng/candidates/view/Eli-Savit",
+      "title": "Washtenaw County Elections Database, Candidate: Eli Savit",
+      "publisher": "Washtenaw County Clerk/Register of Deeds",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

@@ -1,0 +1,82 @@
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Validate data
+        run: python -I scripts/validate_data.py
+
+      - name: Python unit tests
+        run: python -m unittest discover -s scripts -p "test_*.py"
+
+      - name: Site tests
+        run: node --test tests/
+        env:
+          PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
+
+      - name: Worker tests
+        run: node --test worker/test/
+
+      - name: Build site (missing translations fall back to English)
+        run: node build/build.mjs --out dist
+        env:
+          SITE_BASE_URL: ${{ steps.pages.outputs.base_url }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ANALYTICS_COLLECTOR_URL: ${{ vars.ANALYTICS_COLLECTOR_URL }}
+          ANALYTICS_CONSENT_MODE: ${{ vars.ANALYTICS_CONSENT_MODE }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

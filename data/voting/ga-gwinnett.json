@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ga-gwinnett",
+  "election_office": {
+    "name_en": "Gwinnett County Voter Registrations and Elections",
+    "url": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections",
+      "src": [
+        "gw-el"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "678-226-7210",
+      "src": [
+        "gw-register"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/register-vote",
+      "src": [
+        "gw-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/polling-place-locator",
+      "src": [
+        "gw-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/voting/absentee",
+      "src": [
+        "gw-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/voting/advance",
+      "src": [
+        "gw-voting"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/language-assistance",
+      "src": [
+        "gw-home"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://www.gwinnettcounty.gov/government/departments/elections/election-results",
+      "src": [
+        "gw-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://mvp.sos.ga.gov/s/",
+      "src": [
+        "ga-mvp"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "no_excuse",
+      "src": [
+        "gw-absentee"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "gw-advance"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "gw-eday"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "gw-advance"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    },
+    "same_day_registration": {
+      "v": false,
+      "src": [
+        "gw-register"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "photo_id_required",
+      "src": [
+        "gw-eday"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es"
+    ],
+    "src": [
+      "gw-home"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "gw-el",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections",
+      "title": "Elections",
+      "publisher": "Gwinnett County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ga-mvp",
+      "url": "https://mvp.sos.ga.gov/s/",
+      "title": "My Voter Page",
+      "publisher": "Georgia Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-home",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections",
+      "title": "Elections",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-voting",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting",
+      "title": "Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-register",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/register-vote",
+      "title": "Register to Vote",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-absentee",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting/absentee",
+      "title": "Absentee Voting",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-advance",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting/advance",
+      "title": "Advance Voting and Drop Box Locations",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "gw-eday",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting/election-day",
+      "title": "Election Day",
+      "publisher": "Gwinnett County Voter Registrations and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

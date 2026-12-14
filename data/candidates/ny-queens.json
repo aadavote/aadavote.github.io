@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ny-queens",
+  "cycle": 2027,
+  "list_status": {
+    "v": "none_yet",
+    "src": [],
+    "status": "unverified"
+  },
+  "candidates": [
+    {
+      "id": "ny-queens-2027-katz-melinda",
+      "name": "Melinda Katz",
+      "ballot_order": null,
+      "party": {
+        "v": "DEM",
+        "src": [
+          "q23g"
+        ],
+        "status": "verified"
+      },
+      "incumbent": true,
+      "status": {
+        "v": "incumbent_undeclared",
+        "src": [
+          "q-lead",
+          "usat-katz"
+        ],
+        "status": "verified"
+      },
+      "contest_ids": [],
+      "campaign_url": {
+        "v": "https://www.katzforny.com/",
+        "src": [
+          "katz-camp"
+        ],
+        "status": "secondary"
+      },
+      "official_url": {
+        "v": "https://queensda.org/",
+        "src": [
+          "q-home"
+        ],
+        "status": "verified"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "q-lead",
+      "url": "https://queensda.org/leadership-team/",
+      "title": "Leadership Team",
+      "publisher": "Queens County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "q-home",
+      "url": "https://queensda.org/",
+      "title": "Office of the District Attorney, Queens County",
+      "publisher": "Queens County District Attorney's Office",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "q23g",
+      "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20231107General%20Election/00401200013Queens%20District%20Attorney%20Queens%20Recap.csv",
+      "title": "Certified results: General Election, District Attorney (Queens), November 7, 2023",
+      "publisher": "Board of Elections in the City of New York",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "usat-katz",
+      "url": "https://www.yahoo.com/news/politics/articles/ny-republicans-eager-challenge-aoc-100323102.html",
+      "title": "USA TODAY via Yahoo News (updated 2026-12-12)",
+      "publisher": "USA TODAY",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "katz-camp",
+      "url": "https://www.katzforny.com/",
+      "title": "Melinda Katz for DA (campaign site)",
+      "publisher": "Katz campaign",
+      "tier": "secondary",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

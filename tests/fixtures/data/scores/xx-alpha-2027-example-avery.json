@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "candidate_id": "xx-alpha-2027-example-avery",
+  "rubric_version": 1,
+  "status": "reviewed",
+  "drafted": {
+    "date": "2026-11-01",
+    "model": "fixture",
+    "run_id": "fixture"
+  },
+  "reviewed": {
+    "by": "maintainer",
+    "date": "2026-11-20"
+  },
+  "dimensions": {
+    "bail": {
+      "score": 2,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "diversion": {
+      "score": 2,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "low_level": {
+      "score": 3,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "enhancements": {
+      "score": 2,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "juvenile": {
+      "score": null,
+      "confidence": null,
+      "evidence_ids": [],
+      "rationale_en": "Fixture rationale."
+    },
+    "death_penalty": {
+      "score": null,
+      "na": true,
+      "confidence": null,
+      "evidence_ids": [],
+      "rationale_en": "Fixture: does not apply."
+    },
+    "police_accountability": {
+      "score": 4,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    },
+    "hate_crimes": {
+      "score": 5,
+      "confidence": "medium",
+      "evidence_ids": [
+        "e1"
+      ],
+      "rationale_en": "Fixture rationale."
+    }
+  },
+  "composite": {
+    "value": 2.3,
+    "min": 2,
+    "max": 3,
+    "n_dims": 4,
+    "confidence": "medium"
+  },
+  "summary": {
+    "en": "Fixture reviewed summary of documented positions."
+  },
+  "history": []
+}

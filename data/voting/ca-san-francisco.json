@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-san-francisco",
+  "election_office": {
+    "name_en": "San Francisco Department of Elections",
+    "url": {
+      "v": "https://www.sf.gov/departments--department-elections",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-415-558-6100",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://www.sf.gov/register-to-vote/",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://sfelections.org/tools/portal/",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://sfelections.org/tools/portal/",
+      "src": [
+        "sf-inperson"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://www.sf.gov/ways-to-vote/",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://www.sf.gov/vote-in-person",
+      "src": [
+        "sf-inperson"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://www.sf.gov/elections-language-access",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://sf.gov/results",
+      "src": [
+        "sf-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "zh",
+      "es",
+      "tl",
+      "vi",
+      "my",
+      "ja",
+      "ko",
+      "th"
+    ],
+    "src": [
+      "sf-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sf-home",
+      "url": "https://www.sf.gov/departments--department-elections",
+      "title": "Department of Elections",
+      "publisher": "City and County of San Francisco",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sf-lang",
+      "url": "https://www.sf.gov/elections-language-access",
+      "title": "Elections language access",
+      "publisher": "City and County of San Francisco",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sf-inperson",
+      "url": "https://www.sf.gov/vote-in-person",
+      "title": "Vote in person",
+      "publisher": "San Francisco Department of Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

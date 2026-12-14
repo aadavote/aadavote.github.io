@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "ca-sacramento",
+  "election_office": {
+    "name_en": "Sacramento County Voter Registration and Elections",
+    "url": {
+      "v": "https://elections.saccounty.gov/",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": "+1-916-875-6451",
+      "src": [
+        "sac-contact"
+      ],
+      "status": "verified"
+    }
+  },
+  "links": {
+    "register": {
+      "v": "https://elections.saccounty.gov/content/vre/us/en/voting-information/registering.html",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "check_registration": {
+      "v": "https://pollingplacelookupen.saccounty.net/Language/EN",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "polling_place_lookup": {
+      "v": "https://elections.saccounty.gov/content/vre/us/en/vote-by-mail/voting-before-election-day.html",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "mail_ballot": {
+      "v": "https://elections.saccounty.gov/content/vre/us/en/vote-by-mail.html",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "early_voting": {
+      "v": "https://elections.saccounty.gov/content/vre/us/en/vote-by-mail/voting-before-election-day.html",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "language_assistance": {
+      "v": "https://elections.saccounty.gov/content/vre/us/en/election-information/language-information.html",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    },
+    "results": {
+      "v": "https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69",
+      "src": [
+        "sac-home"
+      ],
+      "status": "verified"
+    }
+  },
+  "methods": {
+    "mail": {
+      "v": "all_mail",
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "early_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "election_day_in_person": {
+      "v": true,
+      "src": [
+        "ca-sos-polling"
+      ],
+      "status": "verified"
+    },
+    "drop_boxes": {
+      "v": true,
+      "src": [
+        "ca-sos-vbm"
+      ],
+      "status": "verified"
+    },
+    "online_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    },
+    "same_day_registration": {
+      "v": true,
+      "src": [
+        "ca-sos-sdr"
+      ],
+      "status": "verified"
+    },
+    "id_rule_code": {
+      "v": "no_id_most_voters",
+      "src": [
+        "ca-sos-reg"
+      ],
+      "status": "verified"
+    }
+  },
+  "official_languages": {
+    "v": [
+      "es",
+      "zh",
+      "vi"
+    ],
+    "src": [
+      "sac-lang"
+    ],
+    "status": "verified"
+  },
+  "sources": [
+    {
+      "id": "ca-sos-polling",
+      "url": "https://www.sos.ca.gov/elections/polling-place",
+      "title": "Polling Place Lookup",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-reg",
+      "url": "https://www.sos.ca.gov/elections/voter-registration",
+      "title": "Voter Registration",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-sdr",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/same-day-reg",
+      "title": "Same Day Voter Registration (Conditional Voter Registration)",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "ca-sos-vbm",
+      "url": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "title": "Vote By Mail",
+      "publisher": "California Secretary of State",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sac-home",
+      "url": "https://elections.saccounty.gov/",
+      "title": "Voter Registration and Elections",
+      "publisher": "Sacramento County",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sac-lang",
+      "url": "https://elections.saccounty.gov/content/vre/us/en/election-information/language-information.html",
+      "title": "Assistance for Voters with Language Needs",
+      "publisher": "Sacramento County Voter Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    },
+    {
+      "id": "sac-contact",
+      "url": "https://elections.saccounty.gov/us/en/contact-us.html",
+      "title": "Contact Us",
+      "publisher": "Sacramento County Voter Registration and Elections",
+      "tier": "official",
+      "retrieved": "2026-12-13",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-13"
+}

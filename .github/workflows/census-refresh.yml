@@ -1,0 +1,57 @@
+name: Census refresh
+
+# Once a year, recompute the jurisdiction list from the latest ACS 5-year Summary File
+# and open a Pull Request if anything changed.
+
+on:
+  schedule:
+    - cron: "23 15 20 1 *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: census-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild the jurisdiction list
+        run: python -I scripts/census/build_jurisdictions.py --vintage auto
+
+      - name: Validate data
+        run: python -I scripts/validate_data.py
+
+      - name: Open a Pull Request if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="census/$(date -u +%Y%m%d%H%M)"
+          git switch -c "$branch"
+          git add -- data
+          git commit -m "Census refresh (ACS 5-year, automated)"
+          git push --set-upstream origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Census refresh $(date -u +%Y-%m-%d)" \
+            --body "Automated run of \`python scripts/census/build_jurisdictions.py --vintage auto\`. Please review the changed figures, tiers and ranks before merging."

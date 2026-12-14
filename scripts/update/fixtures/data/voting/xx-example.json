@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "xx-example",
+  "election_office": {
+    "name_en": "Example County Registrar of Voters",
+    "url": {
+      "v": "https://vote.example.gov",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    },
+    "phone": {
+      "v": null,
+      "src": [],
+      "status": "unverified"
+    }
+  },
+  "links": {
+    "results": {
+      "v": "https://vote.example.gov/results",
+      "src": [
+        "s1"
+      ],
+      "status": "verified"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://vote.example.gov",
+      "title": "Registrar of Voters",
+      "publisher": "Example County",
+      "tier": "official",
+      "retrieved": "2026-12-01",
+      "archived_url": null
+    }
+  ],
+  "last_reviewed": "2026-12-01"
+}

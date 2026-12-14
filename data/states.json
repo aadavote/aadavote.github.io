@@ -1,0 +1,2543 @@
+{
+  "schema_version": 1,
+  "states": {
+    "AR": {
+      "name_en": "Arkansas",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Arkansas Secretary of State",
+        "url": {
+          "v": "https://www.sos.arkansas.gov/elections",
+          "src": [
+            "ar-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": "https://www.voterview.ar-nova.org/voterview",
+          "src": [
+            "ar-voterview"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ar-sos-elections",
+          "url": "https://www.sos.arkansas.gov/elections",
+          "title": "Elections",
+          "publisher": "Arkansas Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ar-voterview",
+          "url": "https://www.voterview.ar-nova.org/voterview",
+          "title": "VoterView",
+          "publisher": "Arkansas Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "AZ": {
+      "name_en": "Arizona",
+      "elects_local_prosecutor": true,
+      "office_title_code": "county_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "az-const-xii-3"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Arizona Secretary of State",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "az-const-xii-3",
+          "url": "https://www.azleg.gov/const/12/3.htm",
+          "title": "Arizona Constitution, Article 12, Section 3",
+          "publisher": "Arizona State Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "CA": {
+      "name_en": "California",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "ca-lao-2013"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": false,
+        "src": [
+          "ca-const-ii-6"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "nonpartisan_majority_primary",
+        "src": [
+          "ca-elec-8140"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "nonpartisan",
+        "src": [
+          "ca-const-ii-6"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": "presidential_years",
+      "state_election_office": {
+        "name_en": "California Secretary of State",
+        "url": {
+          "v": "https://www.sos.ca.gov/elections",
+          "src": [
+            "ca-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://registertovote.ca.gov/",
+          "src": [
+            "ca-sos-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://voterstatus.sos.ca.gov/",
+          "src": [
+            "ca-sos-status"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://www.sos.ca.gov/elections/polling-place",
+          "src": [
+            "ca-sos-polling"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ca-const-ii-6",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?article=II&lawCode=CONS&sectionNum=SEC.+6.",
+          "title": "California Constitution, Article II, Section 6",
+          "publisher": "California Legislative Information",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-elec-8140",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=8.&part=1.&chapter=1.&article=8.",
+          "title": "California Elections Code, Sections 8140-8142",
+          "publisher": "California Legislative Information",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sos-elections",
+          "url": "https://www.sos.ca.gov/elections",
+          "title": "Elections and Voter Information",
+          "publisher": "California Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sos-polling",
+          "url": "https://www.sos.ca.gov/elections/polling-place",
+          "title": "Find Your Polling Place",
+          "publisher": "California Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sos-register",
+          "url": "https://registertovote.ca.gov/",
+          "title": "Online Voter Registration",
+          "publisher": "California Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-sos-status",
+          "url": "https://voterstatus.sos.ca.gov/",
+          "title": "Voter Status",
+          "publisher": "California Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ca-lao-2013",
+          "url": "https://www.lao.ca.gov/ballot/2013/130695.aspx",
+          "title": "Initiative Analysis: Term Limits for County Officers (A.G. File No. 13-0044), December 20, 2013",
+          "publisher": "California Legislative Analyst's Office",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "FL": {
+      "name_en": "Florida",
+      "elects_local_prosecutor": true,
+      "office_title_code": "state_attorney",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Florida Department of State, Division of Elections",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": []
+    },
+    "GA": {
+      "name_en": "Georgia",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "ga-const-6-8"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "g24p"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "g24p",
+          "g24g"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "open",
+        "src": [
+          "gw-voting"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Georgia Secretary of State, Elections Division",
+        "url": {
+          "v": "https://sos.ga.gov/elections-division-georgia-secretary-states-office",
+          "src": [
+            "ga-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://mvp.sos.ga.gov/s/olvr-home",
+          "src": [
+            "ga-olvr"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://mvp.sos.ga.gov/s/",
+          "src": [
+            "gw-register"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://mvp.sos.ga.gov/s/",
+          "src": [
+            "gw-register"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "g24g",
+          "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-election-summary-official-pdf",
+          "title": "November 5, 2024 General Election: Election Summary Report (Official)",
+          "publisher": "Gwinnett County Voter Registrations and Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "g24p",
+          "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/election-summary-report-rpt-2024-pdf",
+          "title": "May 21, 2024 General Primary: Election Summary Report (Official)",
+          "publisher": "Gwinnett County Voter Registrations and Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ga-elections",
+          "url": "https://sos.ga.gov/elections-division-georgia-secretary-states-office",
+          "title": "The Elections Division of the Georgia Secretary of State's Office",
+          "publisher": "Georgia Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ga-olvr",
+          "url": "https://mvp.sos.ga.gov/s/olvr-home",
+          "title": "Welcome to GA Online Voter Registration",
+          "publisher": "Georgia Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ga-const-6-8",
+          "url": "https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf",
+          "title": "Constitution of the State of Georgia, Article VI, Section VIII, Paragraph I (District attorneys)",
+          "publisher": "Georgia Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "gw-voting",
+          "url": "https://www.gwinnettcounty.gov/government/departments/elections/voting",
+          "title": "Voting",
+          "publisher": "Gwinnett County Voter Registrations and Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "gw-register",
+          "url": "https://www.gwinnettcounty.gov/government/departments/elections/register-vote",
+          "title": "Register to Vote",
+          "publisher": "Gwinnett County Voter Registrations and Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "HI": {
+      "name_en": "Hawaii",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "hi-2024-proclamation"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": false,
+        "src": [
+          "hi-manual-2026"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "nonpartisan_majority_primary",
+        "src": [
+          "hi-manual-2024"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "nonpartisan",
+        "src": [
+          "hi-manual-2026"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": "presidential_years",
+      "state_election_office": {
+        "name_en": "Hawaii Office of Elections",
+        "url": {
+          "v": "https://elections.hawaii.gov/",
+          "src": [
+            "hi-oe"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://olvr.hawaii.gov/",
+          "src": [
+            "hi-olvr"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://elections.hawaii.gov/resources/county-election-divisions/",
+          "src": [
+            "hi-oe-reg"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://elections.hawaii.gov/voter-service-centers-and-places-of-deposit/",
+          "src": [
+            "hi-vsc"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "hi-2024-proclamation",
+          "url": "https://elections.hawaii.gov/main/2024-proclamation/",
+          "title": "2024 Proclamation",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-manual-2024",
+          "url": "https://elections.hawaii.gov/wp-content/uploads/2024-Candidates-Manual.pdf",
+          "title": "Candidate's Manual, 2024 Elections",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-manual-2026",
+          "url": "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf",
+          "title": "Candidate's Manual, 2026 Elections",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-oe",
+          "url": "https://elections.hawaii.gov/",
+          "title": "Office of Elections",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-olvr",
+          "url": "https://olvr.hawaii.gov/",
+          "title": "Online Voter Registration",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-vsc",
+          "url": "https://elections.hawaii.gov/voter-service-centers-and-places-of-deposit/",
+          "title": "Voter Service Centers and Ballot Drop Boxes",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "hi-oe-reg",
+          "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+          "title": "Registration",
+          "publisher": "Hawaii Office of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "IL": {
+      "name_en": "Illinois",
+      "elects_local_prosecutor": true,
+      "office_title_code": "states_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "il-const-vi"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": "presidential_years",
+      "state_election_office": {
+        "name_en": "Illinois State Board of Elections",
+        "url": {
+          "v": "https://www.elections.il.gov/",
+          "src": [
+            "il-sbe"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://ova.elections.il.gov/",
+          "src": [
+            "il-ova"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+          "src": [
+            "il-lookup"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "il-const-vi",
+          "url": "https://lrb.ilga.gov/Commission/lrb/con6.htm",
+          "title": "Illinois Constitution, Article VI, Section 19",
+          "publisher": "Illinois General Assembly, Legislative Reference Bureau",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "il-lookup",
+          "url": "https://ova.elections.il.gov/RegistrationLookup.aspx",
+          "title": "Registration Lookup",
+          "publisher": "Illinois State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "il-ova",
+          "url": "https://ova.elections.il.gov/",
+          "title": "Illinois Online Voter Registration Application",
+          "publisher": "Illinois State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "il-sbe",
+          "url": "https://www.elections.il.gov/",
+          "title": "Illinois State Board of Elections",
+          "publisher": "Illinois State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "IN": {
+      "name_en": "Indiana",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Indiana Secretary of State, Election Division",
+        "url": {
+          "v": "https://www.in.gov/sos/elections/",
+          "src": [
+            "in-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": "https://indianavoters.in.gov/",
+          "src": [
+            "in-voters"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "in-sos-elections",
+          "url": "https://www.in.gov/sos/elections/",
+          "title": "Election Division",
+          "publisher": "Indiana Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "in-voters",
+          "url": "https://indianavoters.in.gov/",
+          "title": "Indiana Voters",
+          "publisher": "Indiana Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "MA": {
+      "name_en": "Massachusetts",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "ma-mgl-12-12"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "ma-p26"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "ma-p26",
+          "ma-g26"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "semi_closed",
+        "src": [
+          "ma-primary"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Secretary of the Commonwealth, Elections Division",
+        "url": {
+          "v": "https://www.sec.state.ma.us/divisions/elections/elections-and-voting.htm",
+          "src": [
+            "ma-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+          "src": [
+            "ma-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://www.sec.state.ma.us/voterregistrationsearch/",
+          "src": [
+            "ma-status"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://www.sec.state.ma.us/WhereDoIVoteMA/WhereDoIvote",
+          "src": [
+            "ma-wheredoivote"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ma-elections",
+          "url": "https://www.sec.state.ma.us/divisions/elections/elections-and-voting.htm",
+          "title": "Elections Division",
+          "publisher": "Secretary of the Commonwealth of Massachusetts",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-g26",
+          "url": "https://electionstats.state.ma.us/elections/view/173535/",
+          "title": "2026 District Attorney General Election, Northern District",
+          "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-mgl-12-12",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter12/Section12",
+          "title": "General Laws, Part I, Title II, Chapter 12, Section 12: District attorneys; qualifications; election; term",
+          "publisher": "The General Court of the Commonwealth of Massachusetts",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-p26",
+          "url": "https://electionstats.state.ma.us/elections/view/172913/",
+          "title": "2026 District Attorney Democratic Primary, Northern District",
+          "publisher": "Massachusetts Secretary of the Commonwealth (PD43+)",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-register",
+          "url": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+          "title": "Registering to Vote",
+          "publisher": "Secretary of the Commonwealth of Massachusetts",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-status",
+          "url": "https://www.sec.state.ma.us/voterregistrationsearch/",
+          "title": "My Voter Registration Status: Search",
+          "publisher": "Secretary of the Commonwealth of Massachusetts",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-wheredoivote",
+          "url": "https://www.sec.state.ma.us/WhereDoIVoteMA/WhereDoIvote",
+          "title": "My Election Info: Search",
+          "publisher": "Secretary of the Commonwealth of Massachusetts",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ma-primary",
+          "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-primary.htm",
+          "title": "How to Vote in a Primary",
+          "publisher": "Secretary of the Commonwealth of Massachusetts, Elections Division",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "MD": {
+      "name_en": "Maryland",
+      "elects_local_prosecutor": true,
+      "office_title_code": "states_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "md-const-v"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "md-primary"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "md-primary"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "closed",
+        "src": [
+          "md-primary"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Maryland State Board of Elections",
+        "url": {
+          "v": "https://elections.maryland.gov/",
+          "src": [
+            "md-sbe"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://voterservices.elections.maryland.gov/OnlineVoterRegistration",
+          "src": [
+            "md-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://voterservices.elections.maryland.gov/VoterSearch",
+          "src": [
+            "md-search"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://voterservices.elections.maryland.gov/PollingPlaceSearch",
+          "src": [
+            "md-where"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "md-const-v",
+          "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+          "title": "Maryland Constitution, Article V, Section 7",
+          "publisher": "Maryland State Archives",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "md-primary",
+          "url": "https://elections.maryland.gov/voting/primary.html",
+          "title": "Primary Elections",
+          "publisher": "Maryland State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "md-register",
+          "url": "https://voterservices.elections.maryland.gov/OnlineVoterRegistration",
+          "title": "Online Voter Registration",
+          "publisher": "Maryland State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "md-sbe",
+          "url": "https://elections.maryland.gov/",
+          "title": "Maryland State Board of Elections",
+          "publisher": "Maryland State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "md-search",
+          "url": "https://voterservices.elections.maryland.gov/VoterSearch",
+          "title": "Voter Search",
+          "publisher": "Maryland State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "md-where",
+          "url": "https://elections.maryland.gov/voting/where.html",
+          "title": "Voter Registration and Polling Place Look-Up",
+          "publisher": "Maryland State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "MI": {
+      "name_en": "Michigan",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "mi-const-vii-4"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Michigan Department of State, Bureau of Elections",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "mi-const-vii-4",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-4",
+          "title": "Michigan Constitution, Article VII, Section 4",
+          "publisher": "Michigan Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "MN": {
+      "name_en": "Minnesota",
+      "elects_local_prosecutor": true,
+      "office_title_code": "county_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "mn-stat-382-01"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": false,
+        "src": [
+          "mn-stat-204d"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "top_two_primary",
+        "src": [
+          "mn-stat-204d"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "nonpartisan",
+        "src": [
+          "mn-stat-204d"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Minnesota Secretary of State",
+        "url": {
+          "v": "https://www.sos.mn.gov/elections-voting/how-elections-work/primary-election/",
+          "src": [
+            "mn-sos-primary"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://mnvotes.sos.mn.gov/VoterRegistration/index",
+          "src": [
+            "mn-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://mnvotes.sos.mn.gov/voterstatuscheck/index",
+          "src": [
+            "mn-status"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://pollfinder.sos.mn.gov/",
+          "src": [
+            "mn-pollfinder"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "mn-pollfinder",
+          "url": "https://pollfinder.sos.mn.gov/",
+          "title": "Minnesota Voting Information Portal",
+          "publisher": "Minnesota Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "mn-register",
+          "url": "https://mnvotes.sos.mn.gov/VoterRegistration/index",
+          "title": "Register to Vote or Update Your Registration",
+          "publisher": "Minnesota Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "mn-sos-primary",
+          "url": "https://www.sos.mn.gov/elections-voting/how-elections-work/primary-election/",
+          "title": "Primary election",
+          "publisher": "Minnesota Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "mn-stat-204d",
+          "url": "https://www.revisor.mn.gov/statutes/cite/204D/full",
+          "title": "Minnesota Statutes, chapter 204D",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "mn-stat-382-01",
+          "url": "https://www.revisor.mn.gov/statutes/cite/382.01",
+          "title": "Minnesota Statutes, section 382.01",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "mn-status",
+          "url": "https://mnvotes.sos.mn.gov/voterstatuscheck/index",
+          "title": "Find Your Minnesota Voter Registration",
+          "publisher": "Minnesota Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "MO": {
+      "name_en": "Missouri",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "mo-rsmo-56-010"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": "midterm_years",
+      "state_election_office": {
+        "name_en": "Missouri Secretary of State, Elections Division",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "mo-rsmo-56-010",
+          "url": "https://revisor.mo.gov/main/OneSection.aspx?section=56.010",
+          "title": "RSMo 56.010 Prosecuting attorney, election, qualifications",
+          "publisher": "Missouri Revisor of Statutes",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "NC": {
+      "name_en": "North Carolina",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "nc-gs-7a-60"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "North Carolina State Board of Elections",
+        "url": {
+          "v": "https://www.ncsbe.gov/",
+          "src": [
+            "nc-sbe"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://www.ncsbe.gov/registering/how-register",
+          "src": [
+            "nc-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://vt.ncsbe.gov/RegLkup/",
+          "src": [
+            "nc-lookup"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "nc-gs-7a-60",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-60.html",
+          "title": "G.S. 7A-60 District attorneys and prosecutorial districts",
+          "publisher": "North Carolina General Assembly",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nc-lookup",
+          "url": "https://vt.ncsbe.gov/RegLkup/",
+          "title": "Voter Search",
+          "publisher": "North Carolina State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nc-register",
+          "url": "https://www.ncsbe.gov/registering/how-register",
+          "title": "How to Register",
+          "publisher": "North Carolina State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nc-sbe",
+          "url": "https://www.ncsbe.gov/",
+          "title": "North Carolina State Board of Elections",
+          "publisher": "North Carolina State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "NV": {
+      "name_en": "Nevada",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "nv-nrs-252"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "clark-2026-cands"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "clark-2026-cands"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "closed",
+        "src": [
+          "nrs-293-257"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Nevada Secretary of State, Elections Division",
+        "url": {
+          "v": "https://www.nvsos.gov/sos/elections",
+          "src": [
+            "nv-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://www.nvsos.gov/elections/voters/registering-to-vote",
+          "src": [
+            "nv-sos-voters"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://nvsos.gov/votersearch/",
+          "src": [
+            "nv-sos-voters"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://nvsos.gov/votersearch/",
+          "src": [
+            "nv-sos-voters"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "clark-2026-cands",
+          "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:fe5dbe41-e2b2-402e-a651-cbe5e6ea53bc/original/as/Contests-Candidates-All-26.pdf",
+          "title": "2026 Contests and Candidates",
+          "publisher": "Clark County Election Department",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nv-nrs-252",
+          "url": "https://www.leg.state.nv.us/NRS/NRS-252.html",
+          "title": "NRS Chapter 252, District Attorneys (NRS 252.020)",
+          "publisher": "Nevada Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nv-sos-elections",
+          "url": "https://www.nvsos.gov/sos/elections",
+          "title": "Elections",
+          "publisher": "Nevada Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nv-sos-voters",
+          "url": "https://www.nvsos.gov/sos/elections/voters",
+          "title": "Voters",
+          "publisher": "Nevada Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "nrs-293-257",
+          "url": "https://www.leg.state.nv.us/nrs/nrs-293.html#NRS293Sec257",
+          "title": "NRS 293.257 (separate primary ballots; party affiliation required to vote a major party primary ballot)",
+          "publisher": "Nevada Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "NY": {
+      "name_en": "New York",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "ny-county-law-400",
+          "ny-county-law-926"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "q23p"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "q23p"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "closed",
+        "src": [
+          "ny-dos-handbook"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "New York State Board of Elections",
+        "url": {
+          "v": "https://elections.ny.gov/",
+          "src": [
+            "ny-boe-register"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://elections.ny.gov/register-vote",
+          "src": [
+            "ny-boe-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://voterlookup.elections.ny.gov/",
+          "src": [
+            "ny-boe-lookup"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://voterlookup.elections.ny.gov/",
+          "src": [
+            "ny-boe-lookup"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ny-boe-lookup",
+          "url": "https://voterlookup.elections.ny.gov/",
+          "title": "Poll Site Search, Voter Registration, and Mail Ballot Tracker",
+          "publisher": "New York State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ny-boe-register",
+          "url": "https://elections.ny.gov/register-vote",
+          "title": "Register to Vote",
+          "publisher": "New York State Board of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ny-county-law-400",
+          "url": "https://www.nysenate.gov/legislation/laws/CNT/400",
+          "title": "New York County Law, Section 400",
+          "publisher": "New York State Senate",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ny-county-law-926",
+          "url": "https://www.nysenate.gov/legislation/laws/CNT/926",
+          "title": "New York County Law, Section 926",
+          "publisher": "New York State Senate",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ny-dos-handbook",
+          "url": "https://video.dos.ny.gov/lg/handbook/html/citizen_participation_and_involvement.html",
+          "title": "Local Government Handbook: Citizen Participation and Involvement",
+          "publisher": "New York Department of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "q23p",
+          "url": "https://vote.nyc/sites/default/files/pdf/election_results/2023/20230627Primary%20Election/01401400013Queens%20Democratic%20District%20Attorney%20Queens%20Recap.csv",
+          "title": "Certified results: Democratic Primary, District Attorney (Queens), June 27, 2023",
+          "publisher": "Board of Elections in the City of New York",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "OH": {
+      "name_en": "Ohio",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "oh-orc-309-01"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Ohio Secretary of State, Elections Division",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "oh-orc-309-01",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-309.01",
+          "title": "Ohio Revised Code 309.01 Election of prosecuting attorney",
+          "publisher": "Ohio Laws",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "OK": {
+      "name_en": "Oklahoma",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Oklahoma State Election Board",
+        "url": {
+          "v": "https://oklahoma.gov/elections.html",
+          "src": [
+            "ok-seb"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ok-seb",
+          "url": "https://oklahoma.gov/elections.html",
+          "title": "Oklahoma State Election Board",
+          "publisher": "Oklahoma State Election Board",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "OR": {
+      "name_en": "Oregon",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "or-ors-8"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": false,
+        "src": [
+          "or-ors-249"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Oregon Secretary of State, Elections Division",
+        "url": {
+          "v": "https://sos.oregon.gov/elections/Pages/default.aspx",
+          "src": [
+            "or-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://sos.oregon.gov/voting/Pages/registration.aspx",
+          "src": [
+            "or-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://sos.oregon.gov/voting/Pages/myvote.aspx",
+          "src": [
+            "or-myvote"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "or-ors-249",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors249.html",
+          "title": "ORS Chapter 249 (ORS 249.002 Definitions: nonpartisan office)",
+          "publisher": "Oregon State Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "or-myvote",
+          "url": "https://sos.oregon.gov/voting/Pages/myvote.aspx",
+          "title": "My Vote",
+          "publisher": "Oregon Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "or-ors-8",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors008.html",
+          "title": "ORS Chapter 8 (ORS 8.610 Election and term of office)",
+          "publisher": "Oregon State Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "or-register",
+          "url": "https://sos.oregon.gov/voting/Pages/registration.aspx",
+          "title": "Oregon Online Voter Registration",
+          "publisher": "Oregon Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "or-sos-elections",
+          "url": "https://sos.oregon.gov/elections/Pages/default.aspx",
+          "title": "Voting & Elections",
+          "publisher": "Oregon Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "PA": {
+      "name_en": "Pennsylvania",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "pa-const-ix"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": "odd_years",
+      "state_election_office": {
+        "name_en": "Pennsylvania Department of State",
+        "url": {
+          "v": "https://www.pa.gov/agencies/dos/programs/voting-and-elections",
+          "src": [
+            "pa-dos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": "https://www.pavoterservices.pa.gov/pages/voterregistrationstatus.aspx",
+          "src": [
+            "pa-status"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://www.pavoterservices.pa.gov/pages/pollingplaceinfo.aspx",
+          "src": [
+            "pa-polling"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "pa-const-ix",
+          "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.009..HTM",
+          "title": "Pennsylvania Constitution, Article IX, Section 4",
+          "publisher": "Pennsylvania General Assembly",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "pa-dos-elections",
+          "url": "https://www.pa.gov/agencies/dos/programs/voting-and-elections",
+          "title": "Voting & Elections",
+          "publisher": "Pennsylvania Department of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "pa-polling",
+          "url": "https://www.pavoterservices.pa.gov/pages/pollingplaceinfo.aspx",
+          "title": "Polling Place Search",
+          "publisher": "Pennsylvania Department of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "pa-status",
+          "url": "https://www.pavoterservices.pa.gov/pages/voterregistrationstatus.aspx",
+          "title": "Voter Registration Status",
+          "publisher": "Pennsylvania Department of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "TN": {
+      "name_en": "Tennessee",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney_general",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Tennessee Secretary of State, Division of Elections",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://ovr.govote.tn.gov/",
+          "src": [
+            "tn-ovr"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://tnmap.tn.gov/voterlookup/",
+          "src": [
+            "tn-lookup"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "tn-lookup",
+          "url": "https://tnmap.tn.gov/voterlookup/",
+          "title": "TN Voter Registration Information Lookup",
+          "publisher": "Tennessee Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tn-ovr",
+          "url": "https://ovr.govote.tn.gov/",
+          "title": "Tennessee Election Division online voter registration",
+          "publisher": "Tennessee Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "TX": {
+      "name_en": "Texas",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "tx-const-5"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "tx-elec-172"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "partisan_primary_general",
+        "src": [
+          "tx-elec-172"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "open",
+        "src": [
+          "tx-elec-162"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Texas Secretary of State, Elections Division",
+        "url": {
+          "v": "https://www.sos.texas.gov/elections",
+          "src": [
+            "tx-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://www.votetexas.gov/register-to-vote/",
+          "src": [
+            "tx-votetexas-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://goelect.txelections.civixapps.com/ivis-mvp-ui/#/login",
+          "src": [
+            "tx-votetexas"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://goelect.txelections.civixapps.com/ivis-mvp-ui/#/login",
+          "src": [
+            "tx-votetexas"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "tx-sos-elections",
+          "url": "https://www.sos.texas.gov/elections",
+          "title": "Elections",
+          "publisher": "Texas Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tx-votetexas",
+          "url": "https://www.votetexas.gov/",
+          "title": "Your Guide to Voting in Texas",
+          "publisher": "Texas Secretary of State (VoteTexas.gov)",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tx-votetexas-register",
+          "url": "https://www.votetexas.gov/register-to-vote/",
+          "title": "Register to Vote in Texas",
+          "publisher": "Texas Secretary of State (VoteTexas.gov)",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tx-const-5",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm",
+          "title": "Texas Constitution, Article 5, Section 21 (County Attorneys; District Attorneys)",
+          "publisher": "Texas Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tx-elec-162",
+          "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.162.htm",
+          "title": "Texas Election Code, Chapter 162, Section 162.003 (Affiliation by voting in primary)",
+          "publisher": "Texas Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "tx-elec-172",
+          "url": "https://statutes.capitol.texas.gov/Docs/EL/htm/EL.172.htm",
+          "title": "Texas Election Code, Chapter 172, Section 172.001 (Nominating by primary election required)",
+          "publisher": "Texas Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "UT": {
+      "name_en": "Utah",
+      "elects_local_prosecutor": true,
+      "office_title_code": "county_attorney",
+      "term_years": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Utah Lieutenant Governor, Office of Elections",
+        "url": {
+          "v": "https://vote.utah.gov/",
+          "src": [
+            "ut-vote"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://secure.utah.gov/voterreg/index.html",
+          "src": [
+            "ut-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": "https://votesearch.utah.gov/voter-search/search/search-by-address/how-and-where-can-i-vote",
+          "src": [
+            "ut-search"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "ut-register",
+          "url": "https://secure.utah.gov/voterreg/index.html",
+          "title": "Utah Voter Registration",
+          "publisher": "Utah Lieutenant Governor",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ut-search",
+          "url": "https://votesearch.utah.gov/voter-search/search/search-by-address/how-and-where-can-i-vote",
+          "title": "Voter Search: how and where can I vote",
+          "publisher": "Utah Lieutenant Governor",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "ut-vote",
+          "url": "https://vote.utah.gov/",
+          "title": "Utah Voter Information",
+          "publisher": "Utah Lieutenant Governor",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "VA": {
+      "name_en": "Virginia",
+      "elects_local_prosecutor": true,
+      "office_title_code": "commonwealths_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "va-code-15-2-1626"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "va-509"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "other",
+        "src": [
+          "va-509"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "open",
+        "src": [
+          "va-530"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": "odd_years",
+      "state_election_office": {
+        "name_en": "Virginia Department of Elections",
+        "url": {
+          "v": "https://www.elections.virginia.gov/",
+          "src": [
+            "va-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://vote.elections.virginia.gov/Registration/Eligibility",
+          "src": [
+            "va-register"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://vote.elections.virginia.gov/VoterInformation",
+          "src": [
+            "va-portal"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://www.elections.virginia.gov/casting-a-ballot/polling-place-lookup/",
+          "src": [
+            "va-elect-home"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "va-509",
+          "url": "https://law.lis.virginia.gov/vacode/24.2-509/",
+          "title": "Code of Virginia § 24.2-509",
+          "publisher": "Virginia General Assembly",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-530",
+          "url": "https://law.lis.virginia.gov/vacode/24.2-530/",
+          "title": "Code of Virginia § 24.2-530",
+          "publisher": "Virginia General Assembly",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-code-15-2-1626",
+          "url": "https://law.lis.virginia.gov/vacode/15.2-1626/",
+          "title": "Code of Virginia 15.2-1626 Attorney for the Commonwealth",
+          "publisher": "Virginia General Assembly",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-elections",
+          "url": "https://www.elections.virginia.gov/",
+          "title": "Virginia Department of Elections",
+          "publisher": "Virginia Department of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-portal",
+          "url": "https://vote.elections.virginia.gov/VoterInformation",
+          "title": "Virginia Voter Information Citizen Portal",
+          "publisher": "Virginia Department of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-register",
+          "url": "https://vote.elections.virginia.gov/Registration/Eligibility",
+          "title": "Register to Vote Online: Requirements",
+          "publisher": "Virginia Department of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "va-elect-home",
+          "url": "https://www.elections.virginia.gov/",
+          "title": "Virginia Department of Elections",
+          "publisher": "Virginia Department of Elections",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "WA": {
+      "name_en": "Washington",
+      "elects_local_prosecutor": true,
+      "office_title_code": "prosecuting_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "wa-rcw-36-16-020"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": true,
+        "src": [
+          "wa-lawbook-2026"
+        ],
+        "status": "verified"
+      },
+      "election_system": {
+        "v": "top_two_primary",
+        "src": [
+          "wa-top2-faq"
+        ],
+        "status": "verified"
+      },
+      "primary_access": {
+        "v": "top_two",
+        "src": [
+          "wa-top2-faq"
+        ],
+        "status": "verified"
+      },
+      "cycle_note_code": null,
+      "state_election_office": {
+        "name_en": "Washington Secretary of State, Elections Division",
+        "url": {
+          "v": "https://www.sos.wa.gov/elections",
+          "src": [
+            "wa-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": "https://voter.votewa.gov/",
+          "src": [
+            "wa-votewa"
+          ],
+          "status": "verified"
+        },
+        "check_registration": {
+          "v": "https://voter.votewa.gov/",
+          "src": [
+            "wa-votewa"
+          ],
+          "status": "verified"
+        },
+        "polling_place_lookup": {
+          "v": "https://www.sos.wa.gov/elections/voters/voter-registration/drop-box-and-voting-center-locations",
+          "src": [
+            "wa-sos-elections"
+          ],
+          "status": "verified"
+        }
+      },
+      "sources": [
+        {
+          "id": "wa-lawbook-2026",
+          "url": "https://www.sos.wa.gov/sites/default/files/2026-09/2026%20Law%20Book%20-%2009222026.pdf",
+          "title": "Washington Election Law Book 2026 (RCW 29A.04.110)",
+          "publisher": "Washington Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "wa-rcw-36-16-020",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.16.020",
+          "title": "RCW 36.16.020: Term of county and precinct officers",
+          "publisher": "Washington State Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "wa-sos-elections",
+          "url": "https://www.sos.wa.gov/elections",
+          "title": "Elections",
+          "publisher": "Washington Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "wa-top2-faq",
+          "url": "https://www.sos.wa.gov/elections/voters/helpful-information/top-two-primary-faqs-voters",
+          "title": "Top Two Primary: FAQs for Voters",
+          "publisher": "Washington Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        },
+        {
+          "id": "wa-votewa",
+          "url": "https://voter.votewa.gov/",
+          "title": "VoteWA Voter Portal",
+          "publisher": "Washington Secretary of State",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    },
+    "WI": {
+      "name_en": "Wisconsin",
+      "elects_local_prosecutor": true,
+      "office_title_code": "district_attorney",
+      "term_years": {
+        "v": 4,
+        "src": [
+          "wi-stat-978-01"
+        ],
+        "status": "verified"
+      },
+      "partisan": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "election_system": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "primary_access": {
+        "v": null,
+        "src": [],
+        "status": "unverified"
+      },
+      "cycle_note_code": "presidential_years",
+      "state_election_office": {
+        "name_en": "Wisconsin Elections Commission",
+        "url": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "links": {
+        "register": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "check_registration": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        },
+        "polling_place_lookup": {
+          "v": null,
+          "src": [],
+          "status": "unverified"
+        }
+      },
+      "sources": [
+        {
+          "id": "wi-stat-978-01",
+          "url": "https://docs.legis.wisconsin.gov/statutes/statutes/978/01",
+          "title": "Wis. Stat. 978.01 Number of district attorneys; election; term",
+          "publisher": "Wisconsin State Legislature",
+          "tier": "official",
+          "retrieved": "2026-12-13",
+          "archived_url": null
+        }
+      ]
+    }
+  }
+}

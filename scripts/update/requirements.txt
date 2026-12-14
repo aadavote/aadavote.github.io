@@ -1,0 +1,2 @@
+# Installed only in CI by .github/workflows/monthly-update.yml (never into the project folder).
+anthropic>=2.20,<3
